@@ -3,6 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#121620" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="ညီအစ်ကို ငွေစာရင်း" />
+  <link
+    id="appFavicon"
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='38' fill='%23181d29'/%3E%3Crect x='6' y='6' width='168' height='168' rx='34' fill='none' stroke='%23f59e0b' stroke-width='4'/%3E%3Ctext x='90' y='96' text-anchor='middle' font-size='64'%3E%F0%9F%92%B0%3C/text%3E%3Crect x='34' y='118' width='112' height='26' rx='6' fill='%23082f49' stroke='%2338bdf8' stroke-width='2'/%3E%3Ctext x='90' y='136' text-anchor='middle' fill='%237dd3fc' font-family='sans-serif' font-size='13' font-weight='800'%3ETHAN ZAW%3C/text%3E%3C/svg%3E"
+  />
+  <link
+    id="appleTouchIcon"
+    rel="apple-touch-icon"
+    sizes="180x180"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='38' fill='%23181d29'/%3E%3Crect x='6' y='6' width='168' height='168' rx='34' fill='none' stroke='%23f59e0b' stroke-width='4'/%3E%3Ctext x='90' y='96' text-anchor='middle' font-size='64'%3E%F0%9F%92%B0%3C/text%3E%3Crect x='34' y='118' width='112' height='26' rx='6' fill='%23082f49' stroke='%2338bdf8' stroke-width='2'/%3E%3Ctext x='90' y='136' text-anchor='middle' fill='%237dd3fc' font-family='sans-serif' font-size='13' font-weight='800'%3ETHAN ZAW%3C/text%3E%3C/svg%3E"
+  />
   <title>ညီအစ်ကို ငွေစာရင်း — tz-ylh</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
@@ -41,7 +57,7 @@
 
         <!-- Brand Logo Card -->
         <div class="flex justify-center mb-5">
-          <div class="w-24 h-24 rounded-2xl bg-[#181d29] border border-amber-500/40 shadow-[0_0_25px_rgba(245,158,11,0.18)] flex flex-col items-center justify-center p-2">
+          <div id="brandLogoCard" class="w-24 h-24 rounded-2xl bg-[#181d29] border border-amber-500/40 shadow-[0_0_25px_rgba(245,158,11,0.18)] flex flex-col items-center justify-center p-2">
             <div class="text-3xl leading-none mb-1.5">💰</div>
             <span class="text-[9px] font-extrabold tracking-wider uppercase px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-500/40">
               THAN ZAW
@@ -133,7 +149,7 @@
       <!-- Top Header -->
       <header class="px-3 py-2.5 bg-[#151924] border-b border-slate-800/90 flex items-center justify-between gap-1.5 sticky top-0 z-20">
         <div class="flex items-center gap-2 min-w-0">
-          <div class="w-9 h-9 rounded-xl bg-[#1e2536] border border-amber-500/40 flex flex-col items-center justify-center shrink-0">
+          <div id="headerLogoBox" class="w-9 h-9 rounded-xl bg-[#1e2536] border border-amber-500/40 flex flex-col items-center justify-center shrink-0">
             <span class="text-sm leading-none">💰</span>
             <span class="text-[6px] font-bold text-sky-300 leading-none mt-0.5">THAN ZAW</span>
           </div>
@@ -407,12 +423,22 @@
 
         <div>
           <label id="newEntryNoteLabel" class="block text-xs text-slate-300 mb-1">အကြောင်းအရာ</label>
-          <input id="newEntryNote" type="text" value="ကိုကြီး လွဲငွေ" placeholder="ဥပမာ - ကိုကြီး လွဲငွေ / မုန့်ဖိုး / ဆန်ဝယ်" required class="w-full rounded-xl bg-[#161b26] border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none" />
+          <input id="newEntryNote" type="text" inputmode="text" value="ကိုကြီး လွဲငွေ" placeholder="ဥပမာ - ကိုကြီး လွဲငွေ / မုန့်ဖိုး / ဆန်ဝယ်" required class="w-full rounded-xl bg-[#161b26] border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none" />
         </div>
 
         <div>
           <label class="block text-xs text-slate-300 mb-1">ပမာဏ (ကျပ်)</label>
-          <input id="newEntryAmount" type="number" min="1" step="any" placeholder="ဥပမာ - 500000" required class="w-full rounded-xl bg-[#161b26] border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none" />
+          <input
+            id="newEntryAmount"
+            type="number"
+            inputmode="numeric"
+            pattern="[0-9]*"
+            min="1"
+            step="1"
+            placeholder="ဥပမာ - 500000"
+            required
+            class="w-full rounded-xl bg-[#161b26] border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none"
+          />
         </div>
 
         <div class="grid grid-cols-2 gap-2.5 pt-2">
@@ -561,6 +587,50 @@
       let currentRole = "guest";
       let activeCategory = "all";
       let pendingDeleteId = null;
+
+      // Render crisp PNG icon for iOS Home Screen / Browser Icon
+      function syncAppIconDataUrl() {
+        try {
+          const c = document.createElement("canvas");
+          c.width = 180;
+          c.height = 180;
+          const ctx = c.getContext("2d");
+
+          ctx.fillStyle = "#181d29";
+          ctx.fillRect(0, 0, 180, 180);
+
+          ctx.strokeStyle = "#f59e0b";
+          ctx.lineWidth = 6;
+          ctx.strokeRect(6, 6, 168, 168);
+
+          ctx.font = "68px sans-serif";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText("💰", 90, 82);
+
+          ctx.fillStyle = "#082f49";
+          ctx.fillRect(30, 122, 120, 28);
+          ctx.strokeStyle = "#38bdf8";
+          ctx.lineWidth = 2;
+          ctx.strokeRect(30, 122, 120, 28);
+
+          ctx.fillStyle = "#7dd3fc";
+          ctx.font = "bold 13px sans-serif";
+          ctx.fillText("THAN ZAW", 90, 137);
+
+          const pngUrl = c.toDataURL("image/png");
+          const appleLink = document.getElementById("appleTouchIcon");
+          const favLink = document.getElementById("appFavicon");
+          if (appleLink) {
+            appleLink.setAttribute("href", pngUrl);
+            appleLink.setAttribute("type", "image/png");
+          }
+          if (favLink) {
+            favLink.setAttribute("href", pngUrl);
+            favLink.setAttribute("type", "image/png");
+          }
+        } catch (e) {}
+      }
 
       function readPersistedValue(key) {
         try {
@@ -737,6 +807,7 @@
         document.getElementById("heroExpenseText").textContent = formatKyat(totals.totalExpense);
         document.getElementById("loginAppTitlePill").textContent = appSettings.orgName;
         document.getElementById("headerOrgName").textContent = appSettings.orgName;
+        document.title = appSettings.orgName + " — tz-ylh";
 
         const isAdmin = currentRole === "admin";
         document.getElementById("adminQuickActionsCard").classList.toggle("hidden", !isAdmin);
@@ -811,6 +882,9 @@
         const dateInp = document.getElementById("newEntryDate");
         const amtInp = document.getElementById("newEntryAmount");
         const titleEl = document.getElementById("addModalTitle");
+
+        amtInp.setAttribute("inputmode", "numeric");
+        amtInp.setAttribute("pattern", "[0-9]*");
 
         if (existingItem) {
           editIdInp.value = existingItem.id;
@@ -945,7 +1019,6 @@
 
       // Generate Crisp Table PDF Blob
       function buildReceiptPdfBlob() {
-        const typeVal = document.getElementById("receiptTypeSelect").value;
         const monthVal = document.getElementById("receiptMonthSelect").value;
         const items = getFilteredReceiptEntries();
         const totals = computeTotals(items);
@@ -1442,6 +1515,7 @@
         getSettings: function () { return Object.assign({}, appSettings); }
       };
 
+      syncAppIconDataUrl();
       ensureInitialAutoSave();
       renderDashboard();
     })();
