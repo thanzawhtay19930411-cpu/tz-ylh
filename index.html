@@ -11,13 +11,13 @@
     id="appFavicon"
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='38' fill='%23181d29'/%3E%3Crect x='6' y='6' width='168' height='168' rx='34' fill='none' stroke='%23f59e0b' stroke-width='4'/%3E%3Ctext x='90' y='96' text-anchor='middle' font-size='64'%3E%F0%9F%92%B0%3C/text%3E%3Crect x='34' y='118' width='112' height='26' rx='6' fill='%23082f49' stroke='%2338bdf8' stroke-width='2'/%3E%3Ctext x='90' y='136' text-anchor='middle' fill='%237dd3fc' font-family='sans-serif' font-size='13' font-weight='800'%3ETHAN ZAW%3C/text%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='38' fill='%23181d29'/%3E%3Crect x='6' y='6' width='168' height='168' rx='34' fill='none' stroke='%23f59e0b' stroke-width='5'/%3E%3Cpath d='M72 34 L108 34 L100 50 L80 50 Z' fill='%23f59e0b'/%3E%3Crect x='76' y='48' width='28' height='7' rx='3.5' fill='%23b45309'/%3E%3Cpath d='M78 55 C54 64 48 94 60 106 C68 113 112 113 120 106 C132 94 126 64 102 55 Z' fill='%23fbbf24' stroke='%23d97706' stroke-width='2.5'/%3E%3Ctext x='90' y='92' text-anchor='middle' fill='%2378350f' font-family='sans-serif' font-size='28' font-weight='900'%3E%24%3C/text%3E%3Crect x='30' y='122' width='120' height='28' rx='7' fill='%23082f49' stroke='%2338bdf8' stroke-width='2.5'/%3E%3Ctext x='90' y='141' text-anchor='middle' fill='%237dd3fc' font-family='sans-serif' font-size='14' font-weight='800'%3ETHAN ZAW%3C/text%3E%3C/svg%3E"
   />
   <link
     id="appleTouchIcon"
     rel="apple-touch-icon"
     sizes="180x180"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='38' fill='%23181d29'/%3E%3Crect x='6' y='6' width='168' height='168' rx='34' fill='none' stroke='%23f59e0b' stroke-width='4'/%3E%3Ctext x='90' y='96' text-anchor='middle' font-size='64'%3E%F0%9F%92%B0%3C/text%3E%3Crect x='34' y='118' width='112' height='26' rx='6' fill='%23082f49' stroke='%2338bdf8' stroke-width='2'/%3E%3Ctext x='90' y='136' text-anchor='middle' fill='%237dd3fc' font-family='sans-serif' font-size='13' font-weight='800'%3ETHAN ZAW%3C/text%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='38' fill='%23181d29'/%3E%3Crect x='6' y='6' width='168' height='168' rx='34' fill='none' stroke='%23f59e0b' stroke-width='5'/%3E%3Cpath d='M72 34 L108 34 L100 50 L80 50 Z' fill='%23f59e0b'/%3E%3Crect x='76' y='48' width='28' height='7' rx='3.5' fill='%23b45309'/%3E%3Cpath d='M78 55 C54 64 48 94 60 106 C68 113 112 113 120 106 C132 94 126 64 102 55 Z' fill='%23fbbf24' stroke='%23d97706' stroke-width='2.5'/%3E%3Ctext x='90' y='92' text-anchor='middle' fill='%2378350f' font-family='sans-serif' font-size='28' font-weight='900'%3E%24%3C/text%3E%3Crect x='30' y='122' width='120' height='28' rx='7' fill='%23082f49' stroke='%2338bdf8' stroke-width='2.5'/%3E%3Ctext x='90' y='141' text-anchor='middle' fill='%237dd3fc' font-family='sans-serif' font-size='14' font-weight='800'%3ETHAN ZAW%3C/text%3E%3C/svg%3E"
   />
   <title>ညီအစ်ကို ငွေစာရင်း — tz-ylh</title>
   <script src="https://cdn.tailwindcss.com"></script>
@@ -40,17 +40,17 @@
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col items-center py-0 sm:py-5 px-0 sm:px-4">
-  <!-- Main App Shell -->
-  <div class="w-full max-w-[440px] min-h-screen sm:min-h-[820px] bg-[#1e2433] sm:rounded-[28px] shadow-2xl border border-slate-800/80 overflow-hidden flex flex-col">
+<body class="min-h-screen flex flex-col items-center justify-center py-0 md:py-4 lg:py-6 px-0 md:px-4 lg:px-6">
+  <!-- Main App Shell (Mobile Full Width -> PC Full Responsive Screen) -->
+  <div class="w-full md:max-w-4xl lg:max-w-6xl xl:max-w-7xl min-h-screen md:min-h-[calc(100vh-3rem)] bg-[#1e2433] md:rounded-[28px] shadow-2xl border border-slate-800/80 overflow-hidden flex flex-col">
 
     <!-- ==================== LOGIN SCREEN ==================== -->
-    <div id="loginScreen" class="flex-1 flex flex-col justify-between px-6 py-8 bg-gradient-to-b from-[#232a3b] via-[#1f2534] to-[#191e2b]">
-      <div>
+    <div id="loginScreen" class="flex-1 flex flex-col justify-between px-6 py-8 md:px-10 md:py-10 bg-gradient-to-b from-[#232a3b] via-[#1f2534] to-[#191e2b]">
+      <div class="w-full max-w-[440px] mx-auto my-auto">
         <!-- Top Title Pill -->
         <div class="flex justify-center mb-6">
           <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#2a3142] border border-amber-500/30 text-amber-300 text-xs font-semibold shadow-sm">
-            <span>📊</span>
+            <span class="text-amber-400 font-bold">◈</span>
             <span id="loginAppTitlePill">ညီအစ်ကို ငွေစာရင်း</span>
           </div>
         </div>
@@ -58,7 +58,19 @@
         <!-- Brand Logo Card -->
         <div class="flex justify-center mb-5">
           <div id="brandLogoCard" class="w-24 h-24 rounded-2xl bg-[#181d29] border border-amber-500/40 shadow-[0_0_25px_rgba(245,158,11,0.18)] flex flex-col items-center justify-center p-2">
-            <div class="text-3xl leading-none mb-1.5">💰</div>
+            <svg viewBox="0 0 64 64" class="w-11 h-11 mb-1 drop-shadow" aria-hidden="true">
+              <defs>
+                <linearGradient id="goldBagGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#fde047" />
+                  <stop offset="55%" stop-color="#f59e0b" />
+                  <stop offset="100%" stop-color="#b45309" />
+                </linearGradient>
+              </defs>
+              <path d="M23 9 L41 9 L37 18 L27 18 Z" fill="#f59e0b" />
+              <rect x="25" y="17" width="14" height="4" rx="2" fill="#92400e" />
+              <path d="M26 21 C13 26 10 45 17 53 C22 57 42 57 47 53 C54 45 51 26 38 21 Z" fill="url(#goldBagGrad)" stroke="#d97706" stroke-width="1.5" />
+              <text x="32" y="45" text-anchor="middle" fill="#78350f" font-family="sans-serif" font-size="18" font-weight="900">$</text>
+            </svg>
             <span class="text-[9px] font-extrabold tracking-wider uppercase px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-500/40">
               THAN ZAW
             </span>
@@ -130,7 +142,7 @@
           type="button"
           class="mt-3.5 w-full py-3 rounded-xl bg-[#161b26] hover:bg-[#1c2331] border border-slate-700/80 text-emerald-400 font-bold text-xs flex items-center justify-center gap-2 transition"
         >
-          <span>👀</span>
+          <span>◉</span>
           <span id="viewerQuickBtnText">ကိုကြီးကြည့်ရန် (Live Viewer)</span>
         </button>
       </div>
@@ -147,19 +159,24 @@
     <!-- ==================== MAIN DASHBOARD SCREEN ==================== -->
     <div id="mainScreen" class="hidden flex-1 flex flex-col bg-[#1b202d]">
       <!-- Top Header -->
-      <header class="px-3 py-2.5 bg-[#151924] border-b border-slate-800/90 flex items-center justify-between gap-1.5 sticky top-0 z-20">
-        <div class="flex items-center gap-2 min-w-0">
-          <div id="headerLogoBox" class="w-9 h-9 rounded-xl bg-[#1e2536] border border-amber-500/40 flex flex-col items-center justify-center shrink-0">
-            <span class="text-sm leading-none">💰</span>
-            <span class="text-[6px] font-bold text-sky-300 leading-none mt-0.5">THAN ZAW</span>
+      <header class="px-3.5 md:px-6 py-2.5 md:py-3.5 bg-[#151924] border-b border-slate-800/90 flex items-center justify-between gap-2 sticky top-0 z-20">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div id="headerLogoBox" class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-[#1e2536] border border-amber-500/40 flex flex-col items-center justify-center shrink-0 p-0.5">
+            <svg viewBox="0 0 64 64" class="w-5 h-5" aria-hidden="true">
+              <path d="M23 9 L41 9 L37 18 L27 18 Z" fill="#f59e0b" />
+              <rect x="25" y="17" width="14" height="4" rx="2" fill="#92400e" />
+              <path d="M26 21 C13 26 10 45 17 53 C22 57 42 57 47 53 C54 45 51 26 38 21 Z" fill="#fbbf24" />
+              <text x="32" y="45" text-anchor="middle" fill="#78350f" font-family="sans-serif" font-size="18" font-weight="900">$</text>
+            </svg>
+            <span class="text-[5.5px] font-bold text-sky-300 leading-none mt-0.5">THAN ZAW</span>
           </div>
           <div class="min-w-0">
-            <p id="headerOrgName" class="text-xs font-bold text-amber-300 truncate">ညီအစ်ကို ငွေစာရင်း</p>
-            <p id="headerRouteText" class="text-[10px] text-slate-400 truncate">မလေးရှား → မြန်မာ</p>
+            <p id="headerOrgName" class="text-xs md:text-sm font-bold text-amber-300 truncate">ညီအစ်ကို ငွေစာရင်း</p>
+            <p id="headerRouteText" class="text-[10px] md:text-xs text-slate-400 truncate">မလေးရှား → မြန်မာ</p>
           </div>
         </div>
 
-        <div class="flex items-center gap-1.5 shrink-0">
+        <div class="flex items-center gap-1.5 md:gap-2.5 shrink-0">
           <!-- Live Badge -->
           <div id="liveStatusBadge" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-800 border border-slate-600 text-slate-300 text-[11px] font-bold">
             <span id="liveDot" class="w-2 h-2 rounded-full bg-slate-400"></span>
@@ -171,8 +188,8 @@
             id="langSelect"
             class="bg-[#23293a] border border-slate-700 text-slate-200 text-[11px] font-semibold rounded-full px-2.5 py-1 focus:outline-none focus:border-amber-400"
           >
-            <option value="my">🇲🇲 မြန်မာ</option>
-            <option value="en">🌐 EN</option>
+            <option value="my">MM မြန်မာ</option>
+            <option value="en">EN English</option>
           </select>
 
           <!-- Settings Button (Admin only) -->
@@ -180,9 +197,9 @@
             id="settingsGearBtn"
             type="button"
             title="Settings"
-            class="hidden w-7 h-7 rounded-full bg-[#23293a] hover:bg-[#2c3448] border border-slate-700 text-slate-300 text-xs flex items-center justify-center transition"
+            class="hidden w-7 h-7 md:w-8 md:h-8 rounded-full bg-[#23293a] hover:bg-[#2c3448] border border-slate-700 text-slate-300 text-xs flex items-center justify-center transition"
           >
-            ⚙️
+            ⚙
           </button>
 
           <!-- Role Switch / Logout -->
@@ -192,155 +209,162 @@
             title="ပြောင်းရန် / ထွက်ရန်"
             class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-950/70 border border-amber-500/40 text-amber-300 text-[11px] font-bold"
           >
-            <span id="roleIcon">👀</span>
+            <span id="roleIcon">◉</span>
             <span id="roleLabel">Viewer</span>
           </button>
         </div>
       </header>
 
-      <!-- Scrollable Body -->
-      <div class="flex-1 p-3.5 space-y-3.5 overflow-y-auto">
-        <!-- Balance Summary Card -->
-        <div class="rounded-2xl bg-[#242b3d] border border-slate-700/70 p-4 shadow-lg">
-          <div class="flex items-center justify-between gap-2 mb-2.5">
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#2e364c] border border-amber-500/25 text-amber-300 text-[11px] font-bold">
-              <span>🇲🇾 MY → 🇲🇲 MM</span>
-            </span>
-            <span id="viewerLiveHintText" class="text-[11px] text-slate-400">ညီလေး ပြင်တိုင်း: Live ကြည့်နိုင်သည်</span>
+      <!-- Scrollable Responsive Body (1-Col on Phone, 2-Col Full Screen on PC) -->
+      <div class="flex-1 p-3.5 md:p-6 overflow-y-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-start">
+
+          <!-- Left Column (Summary + Admin Quick Actions + Categories) -->
+          <div class="lg:col-span-5 space-y-3.5 md:space-y-4">
+            <!-- Balance Summary Card -->
+            <div class="rounded-2xl bg-[#242b3d] border border-slate-700/70 p-4 md:p-5 shadow-lg">
+              <div class="flex items-center justify-between gap-2 mb-2.5">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#2e364c] border border-amber-500/25 text-amber-300 text-[11px] font-bold">
+                  <span>MY → MM</span>
+                </span>
+                <span id="viewerLiveHintText" class="text-[11px] text-slate-400">ညီလေး ပြင်တိုင်း: Live ကြည့်နိုင်သည်</span>
+              </div>
+
+              <p id="currentBalanceLabel" class="text-xs text-slate-300 font-medium">လက်ရှိ လက်ကျန်ငွေ (Balance)</p>
+              <p id="heroBalanceText" class="text-3xl md:text-4xl font-extrabold text-amber-400 tracking-tight mt-1">3,360,000 ကျပ်</p>
+
+              <div class="grid grid-cols-2 gap-2.5 mt-4">
+                <div class="rounded-xl bg-[#181d29] border border-slate-800 p-3">
+                  <p id="totalSentLabel" class="text-[11px] text-slate-400">စုစုပေါင်း လွှဲပို့ငွေ</p>
+                  <p id="heroSentText" class="text-sm sm:text-base font-extrabold text-emerald-400 mt-1">3,800,000 ကျပ်</p>
+                </div>
+                <div class="rounded-xl bg-[#181d29] border border-slate-800 p-3">
+                  <p id="totalExpenseLabel" class="text-[11px] text-slate-400">စုစုပေါင်း သုံးစွဲငွေ</p>
+                  <p id="heroExpenseText" class="text-sm sm:text-base font-extrabold text-rose-400 mt-1">440,000 ကျပ်</p>
+                </div>
+              </div>
+
+              <button
+                id="viewDetailsBtn"
+                type="button"
+                class="w-full mt-3.5 py-3 rounded-xl gold-btn text-slate-950 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition active:scale-[0.99]"
+              >
+                <span>☰</span>
+                <span id="viewDetailsBtnText">အသုံးစရိတ် စာရင်းအသေးစိတ် ကြည့်ရန်</span>
+              </button>
+
+              <button
+                id="openReceiptBtn"
+                type="button"
+                class="w-full mt-2.5 py-2.5 rounded-xl bg-[#191e2b] hover:bg-[#202738] border border-slate-700/80 text-slate-200 font-semibold text-xs flex items-center justify-center gap-2 transition"
+              >
+                <span>▤</span>
+                <span id="receiptBtnText">ပြေစာ ထုတ်ရန် / ပို့ရန် (Receipt)</span>
+              </button>
+            </div>
+
+            <!-- Admin Quick Actions -->
+            <div id="adminQuickActionsCard" class="hidden rounded-2xl bg-[#272d3d] border border-slate-700/70 p-3.5 md:p-4 shadow">
+              <div class="flex items-center justify-between mb-3">
+                <div class="flex items-center gap-1.5 text-xs font-bold text-amber-300">
+                  <span>⚡</span>
+                  <span id="adminPanelTitle">စာရင်းထည့်သွင်း / စီမံခန့်ခွဲရန်</span>
+                </div>
+                <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-amber-950/80 text-amber-300 border border-amber-500/30">
+                  Edit Access
+                </span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-2.5">
+                <button
+                  id="addTransferBtn"
+                  type="button"
+                  class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-slate-700/80 text-emerald-400 font-bold text-xs flex items-center justify-center gap-1.5 transition"
+                >
+                  <span>+</span>
+                  <span>ငွေလွှဲထည့်ရန်</span>
+                </button>
+                <button
+                  id="addExpenseBtn"
+                  type="button"
+                  class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-slate-700/80 text-rose-400 font-bold text-xs flex items-center justify-center gap-1.5 transition"
+                >
+                  <span>+</span>
+                  <span>အသုံးစရိတ်ထည့်ရန်</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Category Buttons -->
+            <div class="space-y-2.5">
+              <button
+                type="button"
+                data-cat="transfer"
+                class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
+              >
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-11 h-11 rounded-xl bg-emerald-950/80 border border-emerald-500/30 text-emerald-400 font-extrabold text-sm flex items-center justify-center shrink-0">
+                    IN
+                  </div>
+                  <div class="min-w-0">
+                    <p id="catTitleTransfer" class="text-sm font-bold text-emerald-400 truncate">မလေးရှားမှ ငွေလွှဲမှတ်တမ်းများ</p>
+                    <p id="catDescTransfer" class="text-[11px] text-slate-400 truncate mt-0.5">ပို့ပေးခဲ့သည့် ငွေစာရင်းများ ကြည့်ရှုရန်</p>
+                  </div>
+                </div>
+                <span class="text-emerald-400 text-lg font-bold shrink-0">→</span>
+              </button>
+
+              <button
+                type="button"
+                data-cat="brothers"
+                class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
+              >
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-11 h-11 rounded-xl bg-sky-950/80 border border-sky-500/30 text-sky-400 font-extrabold text-sm flex items-center justify-center shrink-0">
+                    BR
+                  </div>
+                  <div class="min-w-0">
+                    <p id="catTitleBrothers" class="text-sm font-bold text-sky-400 truncate">ညီနှစ်ယောက် မုန့်ဖိုး နှင့် အသုံးစရိတ်</p>
+                    <p id="catDescBrothers" class="text-[11px] text-slate-400 truncate mt-0.5">မုန့်ဖိုးနှင့် ဝယ်ပေးရသည့် အသုံးစရိတ် ခွဲခြမ်းစိတ်ဖြာချက်</p>
+                  </div>
+                </div>
+                <span class="text-sky-400 text-lg font-bold shrink-0">→</span>
+              </button>
+
+              <button
+                type="button"
+                data-cat="household"
+                class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
+              >
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-11 h-11 rounded-xl bg-amber-950/80 border border-amber-500/30 text-amber-300 font-extrabold text-sm flex items-center justify-center shrink-0">
+                    HM
+                  </div>
+                  <div class="min-w-0">
+                    <p id="catTitleHousehold" class="text-sm font-bold text-amber-300 truncate">မိဘ နှင့် အိမ်သုံး အသုံးစရိတ်ချုပ်</p>
+                    <p id="catDescHousehold" class="text-[11px] text-slate-400 truncate mt-0.5">ဆန်၊ ဈေးဖိုး၊ ဆေးဖိုး နှင့် လိုအပ်ချက်များ</p>
+                  </div>
+                </div>
+                <span class="text-amber-300 text-lg font-bold shrink-0">→</span>
+              </button>
+            </div>
           </div>
 
-          <p id="currentBalanceLabel" class="text-xs text-slate-300 font-medium">လက်ရှိ လက်ကျန်ငွေ (Balance)</p>
-          <p id="heroBalanceText" class="text-3xl font-extrabold text-amber-400 tracking-tight mt-1">3,360,000 ကျပ်</p>
-
-          <div class="grid grid-cols-2 gap-2.5 mt-4">
-            <div class="rounded-xl bg-[#181d29] border border-slate-800 p-3">
-              <p id="totalSentLabel" class="text-[11px] text-slate-400">စုစုပေါင်း လွှဲပို့ငွေ</p>
-              <p id="heroSentText" class="text-sm sm:text-base font-extrabold text-emerald-400 mt-1">3,800,000 ကျပ်</p>
+          <!-- Right Column (Ledger Details — Visible Automatically on PC, Expandable on Phone) -->
+          <div id="detailsSection" class="hidden lg:block lg:col-span-7 rounded-2xl bg-[#242b3d] border border-slate-700/70 p-4 md:p-5 space-y-3 shadow-lg">
+            <div class="flex items-center justify-between border-b border-slate-700/60 pb-2.5">
+              <h3 id="detailsHeading" class="text-xs md:text-sm font-bold text-amber-300">စာရင်းမှတ်တမ်းများ</h3>
+              <button
+                id="showAllEntriesBtn"
+                type="button"
+                class="text-[11px] md:text-xs text-slate-300 hover:text-white underline"
+              >
+                အားလုံးပြရန်
+              </button>
             </div>
-            <div class="rounded-xl bg-[#181d29] border border-slate-800 p-3">
-              <p id="totalExpenseLabel" class="text-[11px] text-slate-400">စုစုပေါင်း သုံးစွဲငွေ</p>
-              <p id="heroExpenseText" class="text-sm sm:text-base font-extrabold text-rose-400 mt-1">440,000 ကျပ်</p>
-            </div>
+            <div id="ledgerList" class="space-y-2 md:space-y-2.5 max-h-[600px] overflow-y-auto pr-0.5"></div>
           </div>
 
-          <button
-            id="viewDetailsBtn"
-            type="button"
-            class="w-full mt-3.5 py-3 rounded-xl gold-btn text-slate-950 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition active:scale-[0.99]"
-          >
-            <span>🧾</span>
-            <span id="viewDetailsBtnText">အသုံးစရိတ် စာရင်းအသေးစိတ် ကြည့်ရန်</span>
-          </button>
-
-          <button
-            id="openReceiptBtn"
-            type="button"
-            class="w-full mt-2.5 py-2.5 rounded-xl bg-[#191e2b] hover:bg-[#202738] border border-slate-700/80 text-slate-200 font-semibold text-xs flex items-center justify-center gap-2 transition"
-          >
-            <span>📩</span>
-            <span id="receiptBtnText">ပြေစာ ထုတ်ရန် / ပို့ရန် (Receipt)</span>
-          </button>
-        </div>
-
-        <!-- Admin Quick Actions -->
-        <div id="adminQuickActionsCard" class="hidden rounded-2xl bg-[#272d3d] border border-slate-700/70 p-3.5 shadow">
-          <div class="flex items-center justify-between mb-3">
-            <div class="flex items-center gap-1.5 text-xs font-bold text-amber-300">
-              <span>⚡</span>
-              <span id="adminPanelTitle">စာရင်းထည့်သွင်း / စီမံခန့်ခွဲရန်</span>
-            </div>
-            <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-amber-950/80 text-amber-300 border border-amber-500/30">
-              Edit Access
-            </span>
-          </div>
-
-          <div class="grid grid-cols-2 gap-2.5">
-            <button
-              id="addTransferBtn"
-              type="button"
-              class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-slate-700/80 text-emerald-400 font-bold text-xs flex items-center justify-center gap-1.5 transition"
-            >
-              <span>+</span>
-              <span>ငွေလွှဲထည့်ရန်</span>
-            </button>
-            <button
-              id="addExpenseBtn"
-              type="button"
-              class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-slate-700/80 text-rose-400 font-bold text-xs flex items-center justify-center gap-1.5 transition"
-            >
-              <span>🧾</span>
-              <span>အသုံးစရိတ်ထည့်ရန်</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Category Buttons -->
-        <div class="space-y-2.5">
-          <button
-            type="button"
-            data-cat="transfer"
-            class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
-          >
-            <div class="flex items-center gap-3 min-w-0">
-              <div class="w-11 h-11 rounded-xl bg-emerald-950/80 border border-emerald-500/30 flex items-center justify-center text-xl shrink-0">
-                💵
-              </div>
-              <div class="min-w-0">
-                <p id="catTitleTransfer" class="text-sm font-bold text-emerald-400 truncate">မလေးရှားမှ ငွေလွှဲမှတ်တမ်းများ</p>
-                <p id="catDescTransfer" class="text-[11px] text-slate-400 truncate mt-0.5">ပို့ပေးခဲ့သည့် ငွေစာရင်းများ ကြည့်ရှုရန်</p>
-              </div>
-            </div>
-            <span class="text-emerald-400 text-lg font-bold shrink-0">→</span>
-          </button>
-
-          <button
-            type="button"
-            data-cat="brothers"
-            class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
-          >
-            <div class="flex items-center gap-3 min-w-0">
-              <div class="w-11 h-11 rounded-xl bg-sky-950/80 border border-sky-500/30 flex items-center justify-center text-xl shrink-0">
-                👦🏻
-              </div>
-              <div class="min-w-0">
-                <p id="catTitleBrothers" class="text-sm font-bold text-sky-400 truncate">ညီနှစ်ယောက် မုန့်ဖိုး နှင့် အသုံးစရိတ်</p>
-                <p id="catDescBrothers" class="text-[11px] text-slate-400 truncate mt-0.5">မုန့်ဖိုးနှင့် ဝယ်ပေးရသည့် အသုံးစရိတ် ခွဲခြမ်းစိတ်ဖြာချက်</p>
-              </div>
-            </div>
-            <span class="text-sky-400 text-lg font-bold shrink-0">→</span>
-          </button>
-
-          <button
-            type="button"
-            data-cat="household"
-            class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
-          >
-            <div class="flex items-center gap-3 min-w-0">
-              <div class="w-11 h-11 rounded-xl bg-amber-950/80 border border-amber-500/30 flex items-center justify-center text-xl shrink-0">
-                🏠
-              </div>
-              <div class="min-w-0">
-                <p id="catTitleHousehold" class="text-sm font-bold text-amber-300 truncate">မိဘ နှင့် အိမ်သုံး အသုံးစရိတ်ချုပ်</p>
-                <p id="catDescHousehold" class="text-[11px] text-slate-400 truncate mt-0.5">ဆန်၊ ဈေးဖိုး၊ ဆေးဖိုး နှင့် လိုအပ်ချက်များ</p>
-              </div>
-            </div>
-            <span class="text-amber-300 text-lg font-bold shrink-0">→</span>
-          </button>
-        </div>
-
-        <!-- Ledger Details Section -->
-        <div id="detailsSection" class="hidden rounded-2xl bg-[#242b3d] border border-slate-700/70 p-4 space-y-3">
-          <div class="flex items-center justify-between">
-            <h3 id="detailsHeading" class="text-xs font-bold text-amber-300">စာရင်းမှတ်တမ်းများ</h3>
-            <button
-              id="showAllEntriesBtn"
-              type="button"
-              class="text-[11px] text-slate-300 hover:text-white underline"
-            >
-              အားလုံးပြရန်
-            </button>
-          </div>
-          <div id="ledgerList" class="space-y-2"></div>
         </div>
       </div>
     </div>
@@ -558,28 +582,27 @@
         type="button"
         class="w-full py-3 rounded-xl gold-btn text-slate-950 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition active:scale-[0.99]"
       >
-        <span>📄</span>
-        <span>PDF ဖိုင် ပို့မည်</span>
+        <span>📤</span>
+        <span>PDF ပြေစာ ပို့မည် / သိမ်းမည်</span>
       </button>
     </div>
   </div>
 
-  <!-- Core App Logic (Non-module so UI & Login always initialize immediately) -->
+  <!-- Main Offline-First UI & Local Persistence Script -->
   <script>
     (function () {
       const APP_NAMESPACE = "tz-ylh";
       const DEFAULT_SETTINGS = {
         orgName: "ညီအစ်ကို ငွေစာရင်း",
-        username: "tz1234",
+        username: "thanzaw",
         password: "1234",
         lang: "my"
       };
 
       const DEFAULT_ENTRIES = [
-        { id: "seed-1", kind: "transfer", category: "transfer", note: "မလေးရှားမှ လွှဲပို့ငွေ (ပထမအကြိမ်)", entryDate: "2026-12-01", amount: 2000000, createdAt: 1733011200000 },
-        { id: "seed-2", kind: "transfer", category: "transfer", note: "မလေးရှားမှ လွှဲပို့ငွေ (ဒုတိယအကြိမ်)", entryDate: "2026-12-03", amount: 1800000, createdAt: 1733184000000 },
-        { id: "seed-3", kind: "expense", category: "brothers", note: "ညီနှစ်ယောက် မုန့်ဖိုး", entryDate: "2026-12-05", amount: 240000, createdAt: 1733356800000 },
-        { id: "seed-4", kind: "expense", category: "household", note: "မိဘ နှင့် အိမ်သုံး စရိတ်", entryDate: "2026-12-08", amount: 200000, createdAt: 1733616000000 }
+        { id: "seed-1", kind: "transfer", category: "transfer", note: "ကိုကြီး လွဲငွေ (မလေးရှား)", entryDate: "2026-12-01", amount: 3800000, createdAt: 1733011200000 },
+        { id: "seed-2", kind: "expense", category: "brothers", note: "ညီလေး မုန့်ဖိုး", entryDate: "2026-12-03", amount: 140000, createdAt: 1733184000000 },
+        { id: "seed-3", kind: "expense", category: "household", note: "အိမ်သုံး ဆန်နှင့် ဈေးဖိုး", entryDate: "2026-12-05", amount: 300000, createdAt: 1733356800000 }
       ];
 
       let appSettings = loadSettings();
@@ -588,7 +611,7 @@
       let activeCategory = "all";
       let pendingDeleteId = null;
 
-      // Render crisp PNG icon for iOS Home Screen / Browser Icon
+      // Render crisp PNG icon with Gold Money Bag + THAN ZAW for Phone Home Screen
       function syncAppIconDataUrl() {
         try {
           const c = document.createElement("canvas");
@@ -596,27 +619,58 @@
           c.height = 180;
           const ctx = c.getContext("2d");
 
+          // Dark background & gold border
           ctx.fillStyle = "#181d29";
           ctx.fillRect(0, 0, 180, 180);
-
           ctx.strokeStyle = "#f59e0b";
           ctx.lineWidth = 6;
           ctx.strokeRect(6, 6, 168, 168);
 
-          ctx.font = "68px sans-serif";
+          // Draw Gold Money Bag vector directly so it never turns into blank box
+          ctx.fillStyle = "#f59e0b";
+          ctx.beginPath();
+          ctx.moveTo(72, 30);
+          ctx.lineTo(108, 30);
+          ctx.lineTo(100, 46);
+          ctx.lineTo(80, 46);
+          ctx.closePath();
+          ctx.fill();
+
+          ctx.fillStyle = "#92400e";
+          ctx.fillRect(76, 44, 28, 7);
+
+          const bagGrad = ctx.createLinearGradient(0, 50, 0, 112);
+          bagGrad.addColorStop(0, "#fde047");
+          bagGrad.addColorStop(0.55, "#f59e0b");
+          bagGrad.addColorStop(1, "#b45309");
+          ctx.fillStyle = bagGrad;
+          ctx.beginPath();
+          ctx.moveTo(78, 51);
+          ctx.bezierCurveTo(52, 60, 46, 94, 60, 107);
+          ctx.bezierCurveTo(68, 114, 112, 114, 120, 107);
+          ctx.bezierCurveTo(134, 94, 128, 60, 102, 51);
+          ctx.closePath();
+          ctx.fill();
+          ctx.strokeStyle = "#d97706";
+          ctx.lineWidth = 2.5;
+          ctx.stroke();
+
+          ctx.fillStyle = "#78350f";
+          ctx.font = "900 30px sans-serif";
           ctx.textAlign = "center";
           ctx.textBaseline = "middle";
-          ctx.fillText("💰", 90, 82);
+          ctx.fillText("$", 90, 84);
 
+          // THAN ZAW Pill Badge
           ctx.fillStyle = "#082f49";
-          ctx.fillRect(30, 122, 120, 28);
+          ctx.fillRect(28, 123, 124, 28);
           ctx.strokeStyle = "#38bdf8";
-          ctx.lineWidth = 2;
-          ctx.strokeRect(30, 122, 120, 28);
+          ctx.lineWidth = 2.5;
+          ctx.strokeRect(28, 123, 124, 28);
 
           ctx.fillStyle = "#7dd3fc";
-          ctx.font = "bold 13px sans-serif";
-          ctx.fillText("THAN ZAW", 90, 137);
+          ctx.font = "800 14px sans-serif";
+          ctx.fillText("THAN ZAW", 90, 138);
 
           const pngUrl = c.toDataURL("image/png");
           const appleLink = document.getElementById("appleTouchIcon");
@@ -812,7 +866,7 @@
         const isAdmin = currentRole === "admin";
         document.getElementById("adminQuickActionsCard").classList.toggle("hidden", !isAdmin);
         document.getElementById("settingsGearBtn").classList.toggle("hidden", !isAdmin);
-        document.getElementById("roleIcon").textContent = isAdmin ? "🔒" : "👀";
+        document.getElementById("roleIcon").textContent = isAdmin ? "★" : "◉";
         document.getElementById("roleLabel").textContent = isAdmin ? "Admin" : "Viewer";
 
         renderLedgerList();
