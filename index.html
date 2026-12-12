@@ -2,474 +2,535 @@
 <html lang="my">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <meta name="theme-color" content="#121620" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="apple-mobile-web-app-title" content="ညီအစ်ကို ငွေစာရင်း" />
-  <link
-    id="appFavicon"
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='38' fill='%23181d29'/%3E%3Crect x='6' y='6' width='168' height='168' rx='34' fill='none' stroke='%23f59e0b' stroke-width='5'/%3E%3Cpath d='M72 34 L108 34 L100 50 L80 50 Z' fill='%23f59e0b'/%3E%3Crect x='76' y='48' width='28' height='7' rx='3.5' fill='%23b45309'/%3E%3Cpath d='M78 55 C54 64 48 94 60 106 C68 113 112 113 120 106 C132 94 126 64 102 55 Z' fill='%23fbbf24' stroke='%23d97706' stroke-width='2.5'/%3E%3Ctext x='90' y='92' text-anchor='middle' fill='%2378350f' font-family='sans-serif' font-size='28' font-weight='900'%3E%24%3C/text%3E%3Crect x='30' y='122' width='120' height='28' rx='7' fill='%23082f49' stroke='%2338bdf8' stroke-width='2.5'/%3E%3Ctext x='90' y='141' text-anchor='middle' fill='%237dd3fc' font-family='sans-serif' font-size='14' font-weight='800'%3ETHAN ZAW%3C/text%3E%3C/svg%3E"
-  />
-  <link
-    id="appleTouchIcon"
-    rel="apple-touch-icon"
-    sizes="180x180"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='38' fill='%23181d29'/%3E%3Crect x='6' y='6' width='168' height='168' rx='34' fill='none' stroke='%23f59e0b' stroke-width='5'/%3E%3Cpath d='M72 34 L108 34 L100 50 L80 50 Z' fill='%23f59e0b'/%3E%3Crect x='76' y='48' width='28' height='7' rx='3.5' fill='%23b45309'/%3E%3Cpath d='M78 55 C54 64 48 94 60 106 C68 113 112 113 120 106 C132 94 126 64 102 55 Z' fill='%23fbbf24' stroke='%23d97706' stroke-width='2.5'/%3E%3Ctext x='90' y='92' text-anchor='middle' fill='%2378350f' font-family='sans-serif' font-size='28' font-weight='900'%3E%24%3C/text%3E%3Crect x='30' y='122' width='120' height='28' rx='7' fill='%23082f49' stroke='%2338bdf8' stroke-width='2.5'/%3E%3Ctext x='90' y='141' text-anchor='middle' fill='%237dd3fc' font-family='sans-serif' font-size='14' font-weight='800'%3ETHAN ZAW%3C/text%3E%3C/svg%3E"
-  />
+  <meta name="apple-mobile-web-app-title" content="THAN ZAW" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="application-name" content="THAN ZAW" />
   <title>ညီအစ်ကို ငွေစာရင်း — tz-ylh</title>
+
+  <!-- App Icon & Home Screen Logo (Gold Money Bag + THAN ZAW) -->
+  <link id="appleTouchIcon" rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%23121620'/%3E%3Crect x='10' y='10' width='160' height='160' rx='32' fill='%231b2130' stroke='%23f59e0b' stroke-width='4'/%3E%3Cpath d='M76 34 C72 26, 84 22, 90 28 C96 22, 108 26, 104 34 L100 44 L80 44 Z' fill='%23f59e0b'/%3E%3Crect x='76' y='43' width='28' height='6' rx='3' fill='%23b45309'/%3E%3Cpath d='M78 49 C54 58, 48 86, 54 104 C60 116, 74 120, 90 120 C106 120, 120 116, 126 104 C132 86, 126 58, 102 49 Z' fill='%23fbbf24'/%3E%3Ctext x='90' y='96' text-anchor='middle' font-family='Arial, sans-serif' font-weight='900' font-size='34' fill='%2378350f'%3E%24%3C/text%3E%3Crect x='30' y='130' width='120' height='26' rx='7' fill='%230c233a' stroke='%230284c7' stroke-width='2'/%3E%3Ctext x='90' y='148' text-anchor='middle' font-family='Arial, sans-serif' font-weight='800' font-size='14' letter-spacing='1' fill='%2338bdf8'%3ETHAN ZAW%3C/text%3E%3C/svg%3E" />
+  <link id="faviconIcon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%23121620'/%3E%3Crect x='10' y='10' width='160' height='160' rx='32' fill='%231b2130' stroke='%23f59e0b' stroke-width='4'/%3E%3Cpath d='M76 34 C72 26, 84 22, 90 28 C96 22, 108 26, 104 34 L100 44 L80 44 Z' fill='%23f59e0b'/%3E%3Crect x='76' y='43' width='28' height='6' rx='3' fill='%23b45309'/%3E%3Cpath d='M78 49 C54 58, 48 86, 54 104 C60 116, 74 120, 90 120 C106 120, 120 116, 126 104 C132 86, 126 58, 102 49 Z' fill='%23fbbf24'/%3E%3Ctext x='90' y='96' text-anchor='middle' font-family='Arial, sans-serif' font-weight='900' font-size='34' fill='%2378350f'%3E%24%3C/text%3E%3Crect x='30' y='130' width='120' height='26' rx='7' fill='%230c233a' stroke='%230284c7' stroke-width='2'/%3E%3Ctext x='90' y='148' text-anchor='middle' font-family='Arial, sans-serif' font-weight='800' font-size='14' letter-spacing='1' fill='%2338bdf8'%3ETHAN ZAW%3C/text%3E%3C/svg%3E" />
+
   <script src="https://cdn.tailwindcss.com"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Padauk:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Padauk:wght@400;700&display=swap" rel="stylesheet" />
+
   <style>
     body {
       font-family: 'Padauk', 'Inter', sans-serif;
       background-color: #121620;
       color: #f8fafc;
+      margin: 0;
     }
     .gold-btn {
-      background: linear-gradient(180deg, #f59e0b 0%, #d97706 100%);
-      box-shadow: 0 6px 20px rgba(245, 158, 11, 0.35);
+      background: linear-gradient(180deg, #f5b027 0%, #e08e0b 100%);
+      box-shadow: 0 6px 20px rgba(245, 158, 11, 0.28);
     }
     .gold-btn:hover {
-      background: linear-gradient(180deg, #fbbf24 0%, #f59e0b 100%);
+      background: linear-gradient(180deg, #f8bc3c 0%, #eb9914 100%);
+    }
+    .logo-glow {
+      box-shadow: 0 0 28px rgba(245, 158, 11, 0.16);
+    }
+    .card-surface {
+      background: linear-gradient(180deg, #1b2130 0%, #161b28 100%);
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #121620;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2c354b;
+      border-radius: 999px;
     }
   </style>
 </head>
-<body class="min-h-screen flex flex-col items-center justify-center py-0 md:py-4 lg:py-6 px-0 md:px-4 lg:px-6">
-  <!-- Main App Shell (Mobile Full Width -> PC Full Responsive Screen) -->
-  <div class="w-full md:max-w-4xl lg:max-w-6xl xl:max-w-7xl min-h-screen md:min-h-[calc(100vh-3rem)] bg-[#1e2433] md:rounded-[28px] shadow-2xl border border-slate-800/80 overflow-hidden flex flex-col">
+<body class="min-h-screen flex flex-col justify-between selection:bg-amber-500/30">
+  <!-- ===================== SCREEN 1: LOGIN SCREEN ===================== -->
+  <section id="loginScreen" class="min-h-screen flex items-center justify-center p-4 sm:p-6">
+    <div class="w-full max-w-[440px] rounded-3xl card-surface border border-slate-800/90 p-6 sm:p-8 shadow-2xl">
+      <!-- Top Pill -->
+      <div class="flex justify-center">
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#242328] border border-amber-500/40 text-amber-300 text-xs font-bold">
+          <span>💰</span>
+          <span id="loginAppTitlePill">ညီအစ်ကို ငွေစာရင်း</span>
+        </div>
+      </div>
 
-    <!-- ==================== LOGIN SCREEN ==================== -->
-    <div id="loginScreen" class="flex-1 flex flex-col justify-between px-6 py-8 md:px-10 md:py-10 bg-gradient-to-b from-[#232a3b] via-[#1f2534] to-[#191e2b]">
-      <div class="w-full max-w-[440px] mx-auto my-auto">
-        <!-- Top Title Pill -->
-        <div class="flex justify-center mb-6">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#2a3142] border border-amber-500/30 text-amber-300 text-xs font-semibold shadow-sm">
-            <span class="text-amber-400 font-bold">◈</span>
-            <span id="loginAppTitlePill">ညီအစ်ကို ငွေစာရင်း</span>
+      <!-- Gold Money Bag + THAN ZAW Logo Card -->
+      <div class="mt-5 flex justify-center">
+        <div class="w-32 h-32 rounded-2xl bg-[#181d2a] border border-amber-500/45 logo-glow flex flex-col items-center justify-center p-2.5">
+          <svg class="w-14 h-14 drop-shadow" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M26 12C24 8 30 6 32 9C34 6 40 8 38 12L36 17H28L26 12Z" fill="#F59E0B"/>
+            <rect x="26" y="16" width="12" height="3" rx="1.5" fill="#B45309"/>
+            <path d="M27 19C16 23 13 37 16 46C19 52 25 54 32 54C39 54 45 52 48 46C51 37 48 23 37 19H27Z" fill="url(#bagGradLogin)"/>
+            <text x="32" y="42" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="17" fill="#78350F">$</text>
+            <defs>
+              <linearGradient id="bagGradLogin" x1="16" y1="19" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FDE047"/>
+                <stop offset="0.5" stop-color="#F59E0B"/>
+                <stop offset="1" stop-color="#D97706"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="mt-1 px-2.5 py-0.5 rounded-md bg-[#0c233a] border border-sky-600/60 text-sky-300 font-extrabold text-[11px] tracking-wider">
+            THAN ZAW
+          </span>
+        </div>
+      </div>
+
+      <!-- Title & Subtitle -->
+      <div class="text-center mt-5">
+        <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">စနစ်သို့ ဝင်ရောက်ရန်</h1>
+        <p class="text-xs sm:text-sm text-slate-400 mt-1.5">
+          Admin အဖြစ် ပြင်ဆင်ရန် Username နှင့် Password ထည့်ပါ
+        </p>
+      </div>
+
+      <!-- Login Form -->
+      <form id="loginForm" class="mt-6 space-y-4">
+        <div>
+          <label for="usernameInput" class="block text-xs font-semibold text-slate-300 mb-1.5">Username</label>
+          <div class="relative">
+            <span class="absolute inset-y-0 left-3.5 flex items-center text-sky-400 text-sm">👤</span>
+            <input
+              id="usernameInput"
+              type="text"
+              autocomplete="username"
+              placeholder="Username ရိုက်ထည့်ပါ"
+              class="w-full rounded-xl bg-[#1a202e] border border-slate-700/80 pl-10 pr-4 py-3 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none transition"
+            />
           </div>
         </div>
 
-        <!-- Brand Logo Card -->
-        <div class="flex justify-center mb-5">
-          <div id="brandLogoCard" class="w-24 h-24 rounded-2xl bg-[#181d29] border border-amber-500/40 shadow-[0_0_25px_rgba(245,158,11,0.18)] flex flex-col items-center justify-center p-2">
-            <svg viewBox="0 0 64 64" class="w-11 h-11 mb-1 drop-shadow" aria-hidden="true">
-              <defs>
-                <linearGradient id="goldBagGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#fde047" />
-                  <stop offset="55%" stop-color="#f59e0b" />
-                  <stop offset="100%" stop-color="#b45309" />
-                </linearGradient>
-              </defs>
-              <path d="M23 9 L41 9 L37 18 L27 18 Z" fill="#f59e0b" />
-              <rect x="25" y="17" width="14" height="4" rx="2" fill="#92400e" />
-              <path d="M26 21 C13 26 10 45 17 53 C22 57 42 57 47 53 C54 45 51 26 38 21 Z" fill="url(#goldBagGrad)" stroke="#d97706" stroke-width="1.5" />
-              <text x="32" y="45" text-anchor="middle" fill="#78350f" font-family="sans-serif" font-size="18" font-weight="900">$</text>
-            </svg>
-            <span class="text-[9px] font-extrabold tracking-wider uppercase px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-500/40">
-              THAN ZAW
-            </span>
+        <div>
+          <label for="passwordInput" class="block text-xs font-semibold text-slate-300 mb-1.5">Password</label>
+          <div class="relative">
+            <span class="absolute inset-y-0 left-3.5 flex items-center text-amber-400 text-sm">🔑</span>
+            <input
+              id="passwordInput"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Password ရိုက်ထည့်ပါ"
+              class="w-full rounded-xl bg-[#1a202e] border border-slate-700/80 pl-10 pr-11 py-3 text-sm text-white placeholder-slate-500 focus:border-amber-400 focus:outline-none transition"
+            />
+            <button
+              id="togglePwdBtn"
+              type="button"
+              aria-label="Toggle password visibility"
+              class="absolute inset-y-0 right-3 flex items-center text-slate-400 hover:text-amber-300 text-sm px-1"
+            >
+              👁️
+            </button>
           </div>
         </div>
 
-        <!-- Heading -->
-        <div class="text-center mb-6">
-          <h1 id="loginTitleText" class="text-2xl font-bold text-white tracking-tight">စနစ်သို့ ဝင်ရောက်ရန်</h1>
-          <p id="loginSubtitleText" class="text-xs text-slate-400 mt-1.5">Admin အဖြစ် ပြင်ဆင်ရန် Username နှင့် Password ထည့်ပါ</p>
-        </div>
+        <p id="loginErrorMsg" class="hidden text-xs text-rose-400 bg-rose-950/50 border border-rose-800/60 rounded-xl px-3 py-2 text-center"></p>
 
-        <!-- Login Error Alert -->
-        <div id="loginError" class="hidden mb-4 text-xs text-rose-300 bg-rose-950/70 border border-rose-700/60 rounded-xl px-3.5 py-2.5"></div>
-
-        <!-- Login Form -->
-        <form id="loginForm" class="space-y-4">
-          <div>
-            <label id="loginUsernameLabel" class="block text-xs font-medium text-slate-300 mb-1.5">Username</label>
-            <div class="relative flex items-center">
-              <span class="absolute left-3.5 text-sky-400 text-sm pointer-events-none">👤</span>
-              <input
-                id="loginUsername"
-                type="text"
-                value=""
-                autocomplete="off"
-                placeholder="Username ရိုက်ထည့်ပါ"
-                class="w-full rounded-xl bg-[#141923] border border-slate-700/90 focus:border-amber-400 focus:outline-none pl-10 pr-4 py-3 text-sm text-white placeholder-slate-500"
-              />
-            </div>
-          </div>
-
-          <div>
-            <label id="loginPasswordLabel" class="block text-xs font-medium text-slate-300 mb-1.5">Password</label>
-            <div class="relative flex items-center">
-              <span class="absolute left-3.5 text-amber-400 text-sm pointer-events-none">🔑</span>
-              <input
-                id="loginPassword"
-                type="password"
-                value=""
-                autocomplete="new-password"
-                placeholder="Password ရိုက်ထည့်ပါ"
-                class="w-full rounded-xl bg-[#141923] border border-slate-700/90 focus:border-amber-400 focus:outline-none pl-10 pr-11 py-3 text-sm text-white placeholder-slate-500"
-              />
-              <button
-                id="togglePasswordBtn"
-                type="button"
-                aria-label="Toggle Password"
-                class="absolute right-3 text-slate-400 hover:text-slate-200 text-sm px-1"
-              >
-                👁
-              </button>
-            </div>
-          </div>
-
-          <button
-            id="loginSubmitBtn"
-            type="submit"
-            class="w-full py-3.5 rounded-xl gold-btn text-slate-950 font-extrabold text-sm flex items-center justify-center gap-2 transition active:scale-[0.99] mt-2"
-          >
-            <span id="loginBtnText">Admin ဝင်ရောက်မည် (Login)</span>
-            <span>→</span>
-          </button>
-        </form>
-
-        <!-- Viewer Quick Button -->
         <button
-          id="viewerQuickBtn"
-          type="button"
-          class="mt-3.5 w-full py-3 rounded-xl bg-[#161b26] hover:bg-[#1c2331] border border-slate-700/80 text-emerald-400 font-bold text-xs flex items-center justify-center gap-2 transition"
+          type="submit"
+          class="w-full py-3.5 rounded-xl gold-btn text-slate-950 font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 transition active:scale-[0.99]"
         >
-          <span>◉</span>
-          <span id="viewerQuickBtnText">ကိုကြီးကြည့်ရန် (Live Viewer)</span>
+          <span>Admin ဝင်ရောက်မည် (Login)</span>
+          <span>→</span>
+        </button>
+      </form>
+
+      <!-- Live Viewer Button -->
+      <div class="mt-3.5">
+        <button
+          id="viewerLoginBtn"
+          type="button"
+          class="w-full py-3 rounded-xl bg-[#181e2c] hover:bg-[#1f2637] border border-slate-700/80 text-slate-200 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition"
+        >
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 inline-block"></span>
+          <span>ကိုကြီးကြည့်ရန် (Live Viewer)</span>
         </button>
       </div>
 
-      <!-- Footer Sync Status -->
-      <div class="pt-6 text-center">
-        <div id="loginSyncFooter" class="inline-flex items-center gap-1.5 text-xs text-slate-400">
-          <span id="loginSyncDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
-          <span id="loginSyncText">Auto-Save Ready • tz-ylh</span>
-        </div>
+      <!-- Cloud Status -->
+      <div class="mt-5 flex items-center justify-center gap-2 text-xs text-slate-400">
+        <span id="loginStatusDot" class="w-2 h-2 rounded-full bg-amber-400 inline-block"></span>
+        <span id="loginStatusText">Cloud Live Connected • tz-ylh</span>
       </div>
     </div>
+  </section>
 
-    <!-- ==================== MAIN DASHBOARD SCREEN ==================== -->
-    <div id="mainScreen" class="hidden flex-1 flex flex-col bg-[#1b202d]">
-      <!-- Top Header -->
-      <header class="px-3.5 md:px-6 py-2.5 md:py-3.5 bg-[#151924] border-b border-slate-800/90 flex items-center justify-between gap-2 sticky top-0 z-20">
-        <div class="flex items-center gap-2.5 min-w-0">
-          <div id="headerLogoBox" class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-[#1e2536] border border-amber-500/40 flex flex-col items-center justify-center shrink-0 p-0.5">
-            <svg viewBox="0 0 64 64" class="w-5 h-5" aria-hidden="true">
-              <path d="M23 9 L41 9 L37 18 L27 18 Z" fill="#f59e0b" />
-              <rect x="25" y="17" width="14" height="4" rx="2" fill="#92400e" />
-              <path d="M26 21 C13 26 10 45 17 53 C22 57 42 57 47 53 C54 45 51 26 38 21 Z" fill="#fbbf24" />
-              <text x="32" y="45" text-anchor="middle" fill="#78350f" font-family="sans-serif" font-size="18" font-weight="900">$</text>
+  <!-- ===================== SCREEN 2: MAIN DASHBOARD (RESPONSIVE MOBILE & PC) ===================== -->
+  <section id="mainScreen" class="hidden min-h-screen flex-col">
+    <div class="w-full max-w-md md:max-w-3xl lg:max-w-6xl xl:max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8 pt-4 pb-8 flex-1">
+      <!-- Top Bar -->
+      <header class="flex items-center justify-between gap-2 py-2 border-b border-slate-800/80 pb-3.5">
+        <div class="flex items-center gap-3 min-w-0">
+          <!-- Gold Money Bag + THAN ZAW Logo Badge -->
+          <div class="w-12 h-12 rounded-xl bg-[#181d2a] border border-amber-500/45 flex flex-col items-center justify-center shrink-0 p-1">
+            <svg class="w-6 h-6" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M26 12C24 8 30 6 32 9C34 6 40 8 38 12L36 17H28L26 12Z" fill="#F59E0B"/>
+              <rect x="26" y="16" width="12" height="3" rx="1.5" fill="#B45309"/>
+              <path d="M27 19C16 23 13 37 16 46C19 52 25 54 32 54C39 54 45 52 48 46C51 37 48 23 37 19H27Z" fill="url(#bagGradTop)"/>
+              <text x="32" y="42" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="18" fill="#78350F">$</text>
+              <defs>
+                <linearGradient id="bagGradTop" x1="16" y1="19" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FDE047"/>
+                  <stop offset="0.5" stop-color="#F59E0B"/>
+                  <stop offset="1" stop-color="#D97706"/>
+                </linearGradient>
+              </defs>
             </svg>
-            <span class="text-[5.5px] font-bold text-sky-300 leading-none mt-0.5">THAN ZAW</span>
+            <span class="text-[7px] font-extrabold text-sky-300 bg-[#0c233a] border border-sky-700/50 px-1 rounded leading-tight mt-0.5">
+              THAN ZAW
+            </span>
           </div>
           <div class="min-w-0">
-            <p id="headerOrgName" class="text-xs md:text-sm font-bold text-amber-300 truncate">ညီအစ်ကို ငွေစာရင်း</p>
-            <p id="headerRouteText" class="text-[10px] md:text-xs text-slate-400 truncate">မလေးရှား → မြန်မာ</p>
+            <h2 id="headerOrgName" class="text-sm sm:text-base lg:text-lg font-extrabold text-white truncate">ညီအစ်ကို ငွေစာရင်း</h2>
+            <p class="text-[11px] sm:text-xs text-slate-400">မလေးရှား → မြန်မာ • Live Sync</p>
           </div>
         </div>
 
-        <div class="flex items-center gap-1.5 md:gap-2.5 shrink-0">
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
           <!-- Live Badge -->
-          <div id="liveStatusBadge" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-800 border border-slate-600 text-slate-300 text-[11px] font-bold">
-            <span id="liveDot" class="w-2 h-2 rounded-full bg-slate-400"></span>
-            <span id="liveBadgeText">Local</span>
-          </div>
+          <span id="liveSyncBadge" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-950/90 border border-emerald-500/40 text-emerald-300 text-[11px] font-bold">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+            <span id="liveSyncLabel">Live</span>
+          </span>
 
-          <!-- Language Selector -->
+          <!-- Language Dropdown -->
           <select
             id="langSelect"
-            class="bg-[#23293a] border border-slate-700 text-slate-200 text-[11px] font-semibold rounded-full px-2.5 py-1 focus:outline-none focus:border-amber-400"
+            aria-label="Language"
+            class="rounded-full bg-[#1e2536] border border-slate-700 px-2.5 py-1 text-[11px] font-bold text-slate-200 focus:outline-none focus:border-amber-400"
           >
-            <option value="my">MM မြန်မာ</option>
-            <option value="en">EN English</option>
+            <option value="my">🇲🇲 မြန်မာ</option>
+            <option value="en">🇬🇧 EN</option>
           </select>
 
-          <!-- Settings Button (Admin only) -->
+          <!-- Role / Logout Pill -->
           <button
-            id="settingsGearBtn"
+            id="roleLogoutBtn"
             type="button"
-            title="Settings"
-            class="hidden w-7 h-7 md:w-8 md:h-8 rounded-full bg-[#23293a] hover:bg-[#2c3448] border border-slate-700 text-slate-300 text-xs flex items-center justify-center transition"
+            title="ထွက်ရန် / Role ပြောင်းရန်"
+            class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#242328] hover:bg-[#2f2d35] border border-amber-500/40 text-amber-300 text-[11px] font-bold transition"
           >
-            ⚙
-          </button>
-
-          <!-- Role Switch / Logout -->
-          <button
-            id="roleSwitchPill"
-            type="button"
-            title="ပြောင်းရန် / ထွက်ရန်"
-            class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-950/70 border border-amber-500/40 text-amber-300 text-[11px] font-bold"
-          >
-            <span id="roleIcon">◉</span>
+            <span id="roleIcon">👁️</span>
             <span id="roleLabel">Viewer</span>
           </button>
         </div>
       </header>
 
-      <!-- Scrollable Responsive Body (1-Col on Phone, 2-Col Full Screen on PC) -->
-      <div class="flex-1 p-3.5 md:p-6 overflow-y-auto">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-start">
+      <!-- Responsive Grid: 1 column on Phone, 12-column Split on PC -->
+      <div class="mt-4 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <!-- LEFT COLUMN (Summary, Monk Savings, Admin Quick Actions, Categories) -->
+        <div class="lg:col-span-5 space-y-3.5">
+          <!-- Balance Hero Card -->
+          <div class="rounded-3xl bg-gradient-to-br from-[#23293a] via-[#1d2333] to-[#181d2b] border border-slate-700/80 p-4 sm:p-5 shadow-xl relative overflow-hidden">
+            <div class="absolute -right-8 -top-8 w-28 h-28 rounded-full bg-amber-500/10 blur-2xl pointer-events-none"></div>
 
-          <!-- Left Column (Summary + Admin Quick Actions + Categories) -->
-          <div class="lg:col-span-5 space-y-3.5 md:space-y-4">
-            <!-- Balance Summary Card -->
-            <div class="rounded-2xl bg-[#242b3d] border border-slate-700/70 p-4 md:p-5 shadow-lg">
-              <div class="flex items-center justify-between gap-2 mb-2.5">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#2e364c] border border-amber-500/25 text-amber-300 text-[11px] font-bold">
-                  <span>MY → MM</span>
-                </span>
-                <span id="viewerLiveHintText" class="text-[11px] text-slate-400">ညီလေး ပြင်တိုင်း: Live ကြည့်နိုင်သည်</span>
-              </div>
-
-              <p id="currentBalanceLabel" class="text-xs text-slate-300 font-medium">လက်ရှိ လက်ကျန်ငွေ (Balance)</p>
-              <p id="heroBalanceText" class="text-3xl md:text-4xl font-extrabold text-amber-400 tracking-tight mt-1">3,360,000 ကျပ်</p>
-
-              <div class="grid grid-cols-2 gap-2.5 mt-4">
-                <div class="rounded-xl bg-[#181d29] border border-slate-800 p-3">
-                  <p id="totalSentLabel" class="text-[11px] text-slate-400">စုစုပေါင်း လွှဲပို့ငွေ</p>
-                  <p id="heroSentText" class="text-sm sm:text-base font-extrabold text-emerald-400 mt-1">3,800,000 ကျပ်</p>
-                </div>
-                <div class="rounded-xl bg-[#181d29] border border-slate-800 p-3">
-                  <p id="totalExpenseLabel" class="text-[11px] text-slate-400">စုစုပေါင်း သုံးစွဲငွေ</p>
-                  <p id="heroExpenseText" class="text-sm sm:text-base font-extrabold text-rose-400 mt-1">440,000 ကျပ်</p>
-                </div>
-              </div>
-
-              <button
-                id="viewDetailsBtn"
-                type="button"
-                class="w-full mt-3.5 py-3 rounded-xl gold-btn text-slate-950 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition active:scale-[0.99]"
-              >
-                <span>☰</span>
-                <span id="viewDetailsBtnText">အသုံးစရိတ် စာရင်းအသေးစိတ် ကြည့်ရန်</span>
-              </button>
-
-              <button
-                id="openReceiptBtn"
-                type="button"
-                class="w-full mt-2.5 py-2.5 rounded-xl bg-[#191e2b] hover:bg-[#202738] border border-slate-700/80 text-slate-200 font-semibold text-xs flex items-center justify-center gap-2 transition"
-              >
-                <span>▤</span>
-                <span id="receiptBtnText">ပြေစာ ထုတ်ရန် / ပို့ရန် (Receipt)</span>
-              </button>
+            <div class="flex items-center justify-between gap-2 text-[11px]">
+              <span class="px-2.5 py-1 rounded-full bg-[#27272c] border border-amber-500/35 text-amber-300 font-bold">
+                🇲🇾 MY → 🇲🇲 MM
+              </span>
+              <span id="viewerHintText" class="text-slate-400">ညီလေး ပြင်တိုင်း Live ကြည့်နိုင်သည်</span>
             </div>
 
-            <!-- Admin Quick Actions -->
-            <div id="adminQuickActionsCard" class="hidden rounded-2xl bg-[#272d3d] border border-slate-700/70 p-3.5 md:p-4 shadow">
-              <div class="flex items-center justify-between mb-3">
-                <div class="flex items-center gap-1.5 text-xs font-bold text-amber-300">
-                  <span>⚡</span>
-                  <span id="adminPanelTitle">စာရင်းထည့်သွင်း / စီမံခန့်ခွဲရန်</span>
-                </div>
-                <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-amber-950/80 text-amber-300 border border-amber-500/30">
-                  Edit Access
-                </span>
-              </div>
+            <div class="mt-3.5">
+              <p id="balanceTitleLabel" class="text-xs text-slate-300 font-medium">လက်ရှိ လက်ကျန်ငွေ (Balance)</p>
+              <p id="heroBalanceText" class="text-3xl sm:text-4xl font-extrabold text-amber-400 tracking-tight mt-0.5">
+                0 ကျပ်
+              </p>
+            </div>
 
-              <div class="grid grid-cols-2 gap-2.5">
-                <button
-                  id="addTransferBtn"
-                  type="button"
-                  class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-slate-700/80 text-emerald-400 font-bold text-xs flex items-center justify-center gap-1.5 transition"
-                >
-                  <span>+</span>
-                  <span>ငွေလွှဲထည့်ရန်</span>
-                </button>
-                <button
-                  id="addExpenseBtn"
-                  type="button"
-                  class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-slate-700/80 text-rose-400 font-bold text-xs flex items-center justify-center gap-1.5 transition"
-                >
-                  <span>+</span>
-                  <span>အသုံးစရိတ်ထည့်ရန်</span>
-                </button>
+            <!-- Sent & Expense Sub Cards -->
+            <div class="grid grid-cols-2 gap-2.5 mt-4">
+              <div class="rounded-xl bg-[#181d29] border border-slate-800 p-3">
+                <p id="totalSentLabel" class="text-[11px] text-slate-400">စုစုပေါင်း လွှဲပို့ငွေ</p>
+                <p id="heroSentText" class="text-sm sm:text-base font-extrabold text-emerald-400 mt-1">0 ကျပ်</p>
+              </div>
+              <div class="rounded-xl bg-[#181d29] border border-slate-800 p-3">
+                <p id="totalExpenseLabel" class="text-[11px] text-slate-400">စုစုပေါင်း သုံးစွဲငွေ</p>
+                <p id="heroExpenseText" class="text-sm sm:text-base font-extrabold text-rose-400 mt-1">0 ကျပ်</p>
               </div>
             </div>
 
-            <!-- Category Buttons -->
-            <div class="space-y-2.5">
+            <!-- Separate Monk Savings Card (ဦးဇင်း အတွက် လစဉ်စုငွေ) -->
+            <div class="mt-2.5 rounded-xl bg-gradient-to-r from-amber-950/60 via-[#1b2232] to-orange-950/50 border border-amber-500/35 p-3 flex items-center justify-between gap-2">
+              <div class="min-w-0">
+                <p id="monkFundTitleLabel" class="text-[11px] font-bold text-amber-300 flex items-center gap-1.5">
+                  <span>🪷</span>
+                  <span>ဦးဇင်း အတွက် လစဉ်စုငွေ (သီးသန့်)</span>
+                </p>
+                <p id="heroMonkFundText" class="text-lg sm:text-xl font-extrabold text-amber-400 mt-0.5">0 ကျပ်</p>
+              </div>
+              <button
+                type="button"
+                data-cat="monk"
+                class="cat-filter-btn shrink-0 px-3 py-1.5 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/40 text-amber-200 text-[11px] font-bold transition"
+              >
+                စာရင်းကြည့် →
+              </button>
+            </div>
+
+            <button
+              id="viewDetailsBtn"
+              type="button"
+              class="w-full mt-3.5 py-3 rounded-xl gold-btn text-slate-950 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition active:scale-[0.99]"
+            >
+              <span>☰</span>
+              <span id="viewDetailsBtnText">အသုံးစရိတ် စာရင်းအသေးစိတ် ကြည့်ရန်</span>
+            </button>
+
+            <button
+              id="openReceiptBtn"
+              type="button"
+              class="w-full mt-2 py-2.5 rounded-xl bg-[#252c3f] hover:bg-[#2d364d] border border-slate-700/80 text-slate-200 font-bold text-xs flex items-center justify-center gap-2 transition"
+            >
+              <span>📄</span>
+              <span id="receiptBtnText">ပြေစာ ထုတ်ရန် / ပို့ရန် (Receipt)</span>
+            </button>
+          </div>
+
+          <!-- Admin Quick Action Bar (Hidden in Viewer Mode) -->
+          <div id="adminQuickBar" class="hidden rounded-2xl bg-[#1e2434] border border-amber-500/35 p-3.5 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-amber-300">🛠️ Admin စီမံခန့်ခွဲရန်</span>
+              <button
+                id="openSettingsBtn"
+                type="button"
+                class="text-[11px] px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700"
+              >
+                ⚙️ Settings
+              </button>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5">
+              <button
+                id="addTransferBtn"
+                type="button"
+                class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-slate-700/80 text-emerald-400 font-bold text-xs flex items-center justify-center gap-1.5 transition"
+              >
+                <span>+</span>
+                <span>ငွေလွှဲထည့်ရန်</span>
+              </button>
+              <button
+                id="addExpenseBtn"
+                type="button"
+                class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-slate-700/80 text-rose-400 font-bold text-xs flex items-center justify-center gap-1.5 transition"
+              >
+                <span>+</span>
+                <span>အသုံးစရိတ်ထည့်ရန်</span>
+              </button>
+              <button
+                id="addMonkInBtn"
+                type="button"
+                class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-amber-500/35 text-amber-300 font-bold text-xs flex items-center justify-center gap-1.5 transition"
+              >
+                <span>+</span>
+                <span>ဦးဇင်းစုငွေ ထည့်ရန်</span>
+              </button>
+              <button
+                id="addMonkOutBtn"
+                type="button"
+                class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-orange-500/35 text-orange-300 font-bold text-xs flex items-center justify-center gap-1.5 transition"
+              >
+                <span>-</span>
+                <span>ဦးဇင်းစုငွေ ထုတ်ရန်</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Category Buttons -->
+          <div class="space-y-2.5">
+            <button
+              type="button"
+              data-cat="monk"
+              class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-amber-500/35 p-3.5 flex items-center justify-between gap-3 transition"
+            >
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-11 h-11 rounded-xl bg-amber-950/90 border border-amber-500/40 text-amber-300 font-extrabold text-base flex items-center justify-center shrink-0">
+                  🪷
+                </div>
+                <div class="min-w-0">
+                  <p id="catTitleMonk" class="text-sm font-bold text-amber-300 truncate">ဦးဇင်း အတွက် လစဉ်စုငွေ</p>
+                  <p id="catDescMonk" class="text-[11px] text-slate-400 truncate mt-0.5">သီးသန့် စုဆောင်းငွေ အဝင်/အထွက် မှတ်တမ်း</p>
+                </div>
+              </div>
+              <span class="text-amber-300 text-lg font-bold shrink-0">→</span>
+            </button>
+
+            <button
+              type="button"
+              data-cat="transfer"
+              class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
+            >
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-11 h-11 rounded-xl bg-emerald-950/90 border border-emerald-700/40 text-emerald-300 font-extrabold text-sm flex items-center justify-center shrink-0">
+                  MY
+                </div>
+                <div class="min-w-0">
+                  <p id="catTitleTransfer" class="text-sm font-bold text-emerald-400 truncate">မလေးရှားမှ ငွေလွှဲမှတ်တမ်းများ</p>
+                  <p id="catDescTransfer" class="text-[11px] text-slate-400 truncate mt-0.5">ပို့ပေးခဲ့သည့် ငွေစာရင်းများ ကြည့်ရန်</p>
+                </div>
+              </div>
+              <span class="text-slate-400 text-lg font-bold shrink-0">→</span>
+            </button>
+
+            <button
+              type="button"
+              data-cat="brothers"
+              class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
+            >
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-11 h-11 rounded-xl bg-sky-950/90 border border-sky-700/40 text-sky-300 font-extrabold text-sm flex items-center justify-center shrink-0">
+                  BR
+                </div>
+                <div class="min-w-0">
+                  <p id="catTitleBrothers" class="text-sm font-bold text-sky-400 truncate">ညီနှစ်ယောက် မုန့်ဖိုး နှင့် အသုံးစရိတ်</p>
+                  <p id="catDescBrothers" class="text-[11px] text-slate-400 truncate mt-0.5">မုန့်ဖိုးနှင့် ဝယ်ပေးရသည့် အသုံးစရိတ် ခွဲခြမ်းစိတ်ဖြာချက်</p>
+                </div>
+              </div>
+              <span class="text-slate-400 text-lg font-bold shrink-0">→</span>
+            </button>
+
+            <button
+              type="button"
+              data-cat="household"
+              class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
+            >
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-11 h-11 rounded-xl bg-rose-950/90 border border-rose-700/40 text-rose-300 font-extrabold text-sm flex items-center justify-center shrink-0">
+                  HM
+                </div>
+                <div class="min-w-0">
+                  <p id="catTitleHousehold" class="text-sm font-bold text-rose-400 truncate">မိဘ နှင့် အိမ်သုံး အသုံးစရိတ်ချုပ်</p>
+                  <p id="catDescHousehold" class="text-[11px] text-slate-400 truncate mt-0.5">ဆန်၊ ဈေးဖိုး၊ ဆေးဖိုး နှင့် လိုအပ်ချက်များ</p>
+                </div>
+              </div>
+              <span class="text-slate-400 text-lg font-bold shrink-0">→</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN (Full Ledger History List - Always Visible on PC & Mobile) -->
+        <div id="ledgerDetailsPanel" class="lg:col-span-7 rounded-3xl bg-[#1e2434] border border-slate-700/80 p-4 sm:p-5 space-y-3.5 shadow-xl">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+            <div>
+              <h3 id="detailsPanelTitle" class="text-sm sm:text-base font-extrabold text-amber-300">စာရင်းမှတ်တမ်း အပြည့်အစုံ</h3>
+              <p class="text-[11px] text-slate-400 mt-0.5">ကဏ္ဍအလိုက် စစ်ထုတ်ကြည့်ရှုနိုင်ပါသည်</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-1.5">
+              <button
+                type="button"
+                data-cat="all"
+                class="cat-filter-btn text-[11px] px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 border border-amber-500/40 font-bold"
+              >
+                အားလုံး
+              </button>
+              <button
+                type="button"
+                data-cat="monk"
+                class="cat-filter-btn text-[11px] px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-200 border border-amber-500/30 font-semibold"
+              >
+                🪷 ဦးဇင်းစုငွေ
+              </button>
               <button
                 type="button"
                 data-cat="transfer"
-                class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
+                class="cat-filter-btn text-[11px] px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700"
               >
-                <div class="flex items-center gap-3 min-w-0">
-                  <div class="w-11 h-11 rounded-xl bg-emerald-950/80 border border-emerald-500/30 text-emerald-400 font-extrabold text-sm flex items-center justify-center shrink-0">
-                    IN
-                  </div>
-                  <div class="min-w-0">
-                    <p id="catTitleTransfer" class="text-sm font-bold text-emerald-400 truncate">မလေးရှားမှ ငွေလွှဲမှတ်တမ်းများ</p>
-                    <p id="catDescTransfer" class="text-[11px] text-slate-400 truncate mt-0.5">ပို့ပေးခဲ့သည့် ငွေစာရင်းများ ကြည့်ရှုရန်</p>
-                  </div>
-                </div>
-                <span class="text-emerald-400 text-lg font-bold shrink-0">→</span>
+                လွှဲငွေ
               </button>
-
               <button
                 type="button"
                 data-cat="brothers"
-                class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
+                class="cat-filter-btn text-[11px] px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700"
               >
-                <div class="flex items-center gap-3 min-w-0">
-                  <div class="w-11 h-11 rounded-xl bg-sky-950/80 border border-sky-500/30 text-sky-400 font-extrabold text-sm flex items-center justify-center shrink-0">
-                    BR
-                  </div>
-                  <div class="min-w-0">
-                    <p id="catTitleBrothers" class="text-sm font-bold text-sky-400 truncate">ညီနှစ်ယောက် မုန့်ဖိုး နှင့် အသုံးစရိတ်</p>
-                    <p id="catDescBrothers" class="text-[11px] text-slate-400 truncate mt-0.5">မုန့်ဖိုးနှင့် ဝယ်ပေးရသည့် အသုံးစရိတ် ခွဲခြမ်းစိတ်ဖြာချက်</p>
-                  </div>
-                </div>
-                <span class="text-sky-400 text-lg font-bold shrink-0">→</span>
+                ညီစရိတ်
               </button>
-
               <button
                 type="button"
                 data-cat="household"
-                class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
+                class="cat-filter-btn text-[11px] px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700"
               >
-                <div class="flex items-center gap-3 min-w-0">
-                  <div class="w-11 h-11 rounded-xl bg-amber-950/80 border border-amber-500/30 text-amber-300 font-extrabold text-sm flex items-center justify-center shrink-0">
-                    HM
-                  </div>
-                  <div class="min-w-0">
-                    <p id="catTitleHousehold" class="text-sm font-bold text-amber-300 truncate">မိဘ နှင့် အိမ်သုံး အသုံးစရိတ်ချုပ်</p>
-                    <p id="catDescHousehold" class="text-[11px] text-slate-400 truncate mt-0.5">ဆန်၊ ဈေးဖိုး၊ ဆေးဖိုး နှင့် လိုအပ်ချက်များ</p>
-                  </div>
-                </div>
-                <span class="text-amber-300 text-lg font-bold shrink-0">→</span>
+                အိမ်သုံး
               </button>
             </div>
           </div>
 
-          <!-- Right Column (Ledger Details — Visible Automatically on PC, Expandable on Phone) -->
-          <div id="detailsSection" class="hidden lg:block lg:col-span-7 rounded-2xl bg-[#242b3d] border border-slate-700/70 p-4 md:p-5 space-y-3 shadow-lg">
-            <div class="flex items-center justify-between border-b border-slate-700/60 pb-2.5">
-              <h3 id="detailsHeading" class="text-xs md:text-sm font-bold text-amber-300">စာရင်းမှတ်တမ်းများ</h3>
-              <button
-                id="showAllEntriesBtn"
-                type="button"
-                class="text-[11px] md:text-xs text-slate-300 hover:text-white underline"
-              >
-                အားလုံးပြရန်
-              </button>
-            </div>
-            <div id="ledgerList" class="space-y-2 md:space-y-2.5 max-h-[600px] overflow-y-auto pr-0.5"></div>
-          </div>
-
+          <div id="ledgerEntriesList" class="space-y-2 max-h-[540px] overflow-y-auto pr-1"></div>
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- ==================== SETTINGS MODAL ==================== -->
-  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
-    <div class="w-full max-w-[400px] rounded-2xl bg-[#22293a] border border-slate-700 p-5 shadow-2xl space-y-4">
-      <div class="flex items-center justify-between pb-2.5 border-b border-slate-700/70">
-        <div class="flex items-center gap-2 text-sm font-bold text-white">
-          <span>⚙️</span>
-          <span>အဖွဲ့ &amp; လော့ခ်အင် ပြင်ဆင်ရန်</span>
-        </div>
-        <button id="closeSettingsBtn" type="button" class="w-7 h-7 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs flex items-center justify-center">✕</button>
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="w-full py-3.5 text-center text-[11px] text-slate-500 border-t border-slate-900/80">
+    Developed by <span class="text-slate-300 font-semibold">Than Zaw Htay</span> (tz-ylh)
+  </footer>
+
+  <!-- ===================== MODAL: ADD / EDIT ENTRY ===================== -->
+  <div id="addEntryModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-md rounded-2xl bg-[#1b2130] border border-slate-700 p-5 shadow-2xl">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-800">
+        <h3 id="addEntryModalTitle" class="text-sm font-extrabold text-white">စာရင်းအသစ် ထည့်ရန်</h3>
+        <button id="closeAddEntryBtn" type="button" class="text-slate-400 hover:text-white text-lg">✕</button>
       </div>
-
-      <div>
-        <label class="block text-xs text-slate-300 mb-1">အဖွဲ့/အစည်း အမည်</label>
-        <input id="cfgOrgName" type="text" class="w-full rounded-xl bg-[#161b26] border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none" />
-      </div>
-
-      <div>
-        <label class="block text-xs text-slate-300 mb-1">Username အသစ်</label>
-        <input id="cfgUsername" type="text" class="w-full rounded-xl bg-[#161b26] border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none" />
-      </div>
-
-      <div>
-        <label class="block text-xs text-slate-300 mb-1">Password အသစ်</label>
-        <input id="cfgPassword" type="text" class="w-full rounded-xl bg-[#161b26] border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none" />
-      </div>
-
-      <div class="pt-1">
-        <p class="text-xs font-bold text-amber-300 mb-2 flex items-center gap-1.5">
-          <span>💾</span>
-          <span>စာရင်းများ Backup သိမ်းရန် / ပြန်ထည့်ရန်</span>
-        </p>
-        <div class="grid grid-cols-2 gap-2.5">
-          <button id="exportBackupBtn" type="button" class="rounded-xl bg-emerald-950/80 hover:bg-emerald-900/80 border border-emerald-500/40 p-3 text-center transition">
-            <div class="text-base mb-1">📥</div>
-            <div class="text-xs font-bold text-emerald-300 leading-snug">စာရင်း Backup ထုတ်သိမ်းရန်</div>
-          </button>
-
-          <label class="rounded-xl bg-indigo-950/80 hover:bg-indigo-900/80 border border-indigo-500/40 p-3 text-center cursor-pointer transition">
-            <div class="text-base mb-1">📤</div>
-            <div class="text-xs font-bold text-indigo-300 leading-snug">Backup စာရင်း ပြန်ထည့်ရန်</div>
-            <input id="importBackupInput" type="file" accept=".json,application/json" class="hidden" />
-          </label>
-        </div>
-      </div>
-
-      <div id="settingsFeedback" class="hidden text-xs text-emerald-300 bg-emerald-950/60 border border-emerald-700/60 rounded-xl px-3 py-2"></div>
-
-      <div class="grid grid-cols-2 gap-2.5 pt-2">
-        <button id="cancelSettingsBtn" type="button" class="py-2.5 rounded-xl bg-[#181d29] hover:bg-slate-800 border border-slate-700 text-xs font-bold text-slate-200">
-          မလုပ်တော့ပါ
-        </button>
-        <button id="saveSettingsBtn" type="button" class="py-2.5 rounded-xl gold-btn text-xs font-extrabold text-slate-950">
-          သိမ်းဆည်းမည်
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- ==================== ADD / EDIT ENTRY MODAL ==================== -->
-  <div id="addEntryModal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
-    <div class="w-full max-w-[400px] rounded-2xl bg-[#22293a] border border-slate-700 p-5 shadow-2xl space-y-3.5">
-      <div class="flex items-center justify-between pb-2 border-b border-slate-700/70">
-        <h3 id="addModalTitle" class="text-sm font-bold text-amber-300">စာရင်းအသစ်ထည့်ရန်</h3>
-        <button id="closeAddEntryBtn" type="button" class="text-slate-400 hover:text-white text-sm">✕</button>
-      </div>
-
-      <form id="entryForm" class="space-y-3">
+      <form id="entryForm" class="mt-4 space-y-3">
         <input id="editingEntryId" type="hidden" value="" />
-        <input id="newEntryKind" type="hidden" value="transfer" />
+        <input id="newEntryKind" type="hidden" value="expense" />
 
         <div>
-          <label class="block text-xs text-slate-300 mb-1">ရက်စွဲ (Date)</label>
-          <input id="newEntryDate" type="date" required class="w-full rounded-xl bg-[#161b26] border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none" />
-        </div>
-
-        <div>
-          <label id="newEntryNoteLabel" class="block text-xs text-slate-300 mb-1">အကြောင်းအရာ</label>
-          <input id="newEntryNote" type="text" inputmode="text" value="ကိုကြီး လွဲငွေ" placeholder="ဥပမာ - ကိုကြီး လွဲငွေ / မုန့်ဖိုး / ဆန်ဝယ်" required class="w-full rounded-xl bg-[#161b26] border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none" />
-        </div>
-
-        <div>
-          <label class="block text-xs text-slate-300 mb-1">ပမာဏ (ကျပ်)</label>
+          <label for="newEntryDate" class="block text-xs text-slate-300 mb-1">ရက်စွဲ (Date)</label>
           <input
-            id="newEntryAmount"
-            type="number"
-            inputmode="numeric"
-            pattern="[0-9]*"
-            min="1"
-            step="1"
-            placeholder="ဥပမာ - 500000"
+            id="newEntryDate"
+            type="date"
             required
-            class="w-full rounded-xl bg-[#161b26] border border-slate-700 px-3.5 py-2.5 text-sm text-white focus:border-amber-400 focus:outline-none"
+            class="w-full rounded-xl bg-[#131823] border border-slate-700 px-3 py-2 text-xs text-white focus:border-amber-400 focus:outline-none"
           />
         </div>
 
-        <div class="grid grid-cols-2 gap-2.5 pt-2">
-          <button id="cancelAddEntryBtn" type="button" class="py-2.5 rounded-xl bg-[#181d29] border border-slate-700 text-xs font-bold text-slate-300">
+        <div>
+          <label id="newEntryNoteLabel" for="newEntryNote" class="block text-xs text-slate-300 mb-1">အကြောင်းအရာ</label>
+          <input
+            id="newEntryNote"
+            type="text"
+            inputmode="text"
+            required
+            placeholder="ဥပမာ - ညီလေး မုန့်ဖိုး / ဆန်ဝယ်"
+            class="w-full rounded-xl bg-[#131823] border border-slate-700 px-3 py-2 text-xs text-white focus:border-amber-400 focus:outline-none"
+          />
+        </div>
+
+        <div>
+          <label for="newEntryAmount" class="block text-xs text-slate-300 mb-1">ပမာဏ (ကျပ်)</label>
+          <input
+            id="newEntryAmount"
+            type="text"
+            inputmode="numeric"
+            pattern="[0-9]*"
+            required
+            placeholder="50000"
+            class="w-full rounded-xl bg-[#131823] border border-slate-700 px-3 py-2.5 text-sm font-bold text-amber-300 focus:border-amber-400 focus:outline-none"
+          />
+        </div>
+
+        <div class="pt-2 flex justify-end gap-2">
+          <button
+            id="cancelAddEntryBtn"
+            type="button"
+            class="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold"
+          >
             မလုပ်တော့ပါ
           </button>
-          <button id="submitEntryBtn" type="submit" class="py-2.5 rounded-xl gold-btn text-xs font-extrabold text-slate-950">
+          <button
+            type="submit"
+            class="px-5 py-2 rounded-xl gold-btn text-slate-950 text-xs font-extrabold"
+          >
             သိမ်းဆည်းမည်
           </button>
         </div>
@@ -477,1192 +538,1066 @@
     </div>
   </div>
 
-  <!-- ==================== DELETE CONFIRM MODAL ==================== -->
-  <div id="deleteConfirmModal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
-    <div class="w-full max-w-[380px] rounded-2xl bg-[#22293a] border border-rose-500/40 p-5 shadow-2xl space-y-4">
-      <div class="flex items-center justify-between pb-2 border-b border-slate-700/70">
-        <h3 class="text-sm font-bold text-rose-400 flex items-center gap-1.5">
-          <span>⚠️</span>
-          <span>စာရင်းဖျက်ရန် အတည်ပြုပါ</span>
-        </h3>
-        <button id="closeDeleteModalBtn" type="button" class="text-slate-400 hover:text-white text-sm">✕</button>
-      </div>
-      <p class="text-xs text-slate-300 leading-relaxed">ဤစာရင်းကို အမှန်တကယ် ဖျက်လိုပါသလား?</p>
-      <div id="deleteConfirmPreview" class="rounded-xl bg-[#161b26] border border-slate-800 px-3.5 py-2.5 text-xs text-white font-semibold"></div>
-      <div class="grid grid-cols-2 gap-2.5 pt-1">
-        <button id="cancelDeleteBtn" type="button" class="py-2.5 rounded-xl bg-[#181d29] hover:bg-slate-800 border border-slate-700 text-xs font-bold text-slate-200">
+  <!-- ===================== MODAL: DELETE CONFIRMATION ===================== -->
+  <div id="deleteConfirmModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-sm rounded-2xl bg-[#1b2130] border border-rose-500/40 p-5 shadow-2xl">
+      <h3 class="text-sm font-extrabold text-rose-400">🗑️ စာရင်းဖျက်ရန် သေချာပါသလား?</h3>
+      <p id="deleteConfirmPreview" class="text-xs text-slate-300 mt-2 bg-[#131823] border border-slate-800 rounded-xl p-3"></p>
+      <div class="mt-4 flex justify-end gap-2">
+        <button id="cancelDeleteBtn" type="button" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold">
           မဖျက်တော့ပါ
         </button>
-        <button id="confirmDeleteBtn" type="button" class="py-2.5 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs font-extrabold shadow-lg">
-          ဟုတ်ကဲ့၊ ဖျက်မည်
+        <button id="confirmDeleteBtn" type="button" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs font-extrabold">
+          ဖျက်မည်
         </button>
       </div>
     </div>
   </div>
 
-  <!-- ==================== RECEIPT MODAL (TABLE DESIGN + MONTHLY FILTER + SINGLE PDF SHARE BTN) ==================== -->
-  <div id="receiptModal" class="hidden fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
-    <div class="w-full max-w-[430px] rounded-2xl bg-[#1a2030] border border-slate-700 p-4 sm:p-5 shadow-2xl space-y-3.5 my-auto">
-      <div class="flex items-center justify-between border-b border-slate-700/70 pb-2.5">
-        <h3 class="text-sm font-bold text-amber-300 flex items-center gap-1.5">
-          <span>🧾</span>
-          <span>ငွေစာရင်း ပြေစာ (Receipt)</span>
-        </h3>
-        <button id="closeReceiptBtn" type="button" class="w-7 h-7 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs flex items-center justify-center">✕</button>
+  <!-- ===================== MODAL: ADMIN SETTINGS ===================== -->
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-md rounded-2xl bg-[#1b2130] border border-slate-700 p-5 shadow-2xl">
+      <div class="flex items-center justify-between pb-3 border-b border-slate-800">
+        <h3 class="text-sm font-extrabold text-amber-300">⚙️ Admin Settings</h3>
+        <button id="closeSettingsBtn" type="button" class="text-slate-400 hover:text-white text-lg">✕</button>
+      </div>
+      <form id="settingsForm" class="mt-4 space-y-3">
+        <div>
+          <label for="settingOrgName" class="block text-xs text-slate-300 mb-1">ခေါင်းစဉ် အမည်</label>
+          <input id="settingOrgName" type="text" required class="w-full rounded-xl bg-[#131823] border border-slate-700 px-3 py-2 text-xs text-white" />
+        </div>
+        <div>
+          <label for="settingAdminUser" class="block text-xs text-slate-300 mb-1">Admin Username</label>
+          <input id="settingAdminUser" type="text" required class="w-full rounded-xl bg-[#131823] border border-slate-700 px-3 py-2 text-xs text-white" />
+        </div>
+        <div>
+          <label for="settingAdminPass" class="block text-xs text-slate-300 mb-1">Admin Password</label>
+          <input id="settingAdminPass" type="text" required class="w-full rounded-xl bg-[#131823] border border-slate-700 px-3 py-2 text-xs text-white" />
+        </div>
+        <div class="pt-2 flex justify-end gap-2">
+          <button id="cancelSettingsBtn" type="button" class="px-4 py-2 rounded-xl bg-slate-800 text-slate-300 text-xs font-bold">
+            ပိတ်မည်
+          </button>
+          <button type="submit" class="px-5 py-2 rounded-xl gold-btn text-slate-950 text-xs font-extrabold">
+            ပြောင်းလဲသိမ်းဆည်းမည်
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== MODAL: RECEIPT GENERATOR ===================== -->
+  <div id="receiptModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-3 sm:p-4">
+    <div class="w-full max-w-lg rounded-2xl bg-[#1b2130] border border-slate-700 p-4 sm:p-5 shadow-2xl max-h-[92vh] overflow-y-auto space-y-3">
+      <div class="flex items-center justify-between pb-2.5 border-b border-slate-800">
+        <h3 class="text-sm font-extrabold text-amber-300">📄 ငွေစာရင်း ပြေစာ (PDF Receipt)</h3>
+        <button id="closeReceiptBtn" type="button" class="text-slate-400 hover:text-white text-lg">✕</button>
       </div>
 
-      <!-- Receipt Type & Month Selector -->
-      <div class="grid grid-cols-2 gap-2.5">
+      <!-- Filter Controls -->
+      <div class="grid grid-cols-2 gap-2">
         <div>
-          <label class="block text-[11px] text-slate-300 mb-1">ပြေစာ အမျိုးအစား</label>
+          <label for="receiptTypeSelect" class="block text-[11px] text-slate-400 mb-1">စာရင်းအမျိုးအစား</label>
           <select id="receiptTypeSelect" class="w-full rounded-xl bg-[#121722] border border-slate-700 px-2.5 py-2 text-xs text-white focus:border-amber-400 focus:outline-none">
-            <option value="all">စာရင်းအပြည့်အစုံ (Full)</option>
+            <option value="all">ပင်မစာရင်း အပြည့်အစုံ</option>
+            <option value="monk">ဦးဇင်း အတွက် လစဉ်စုငွေ သီးသန့်</option>
             <option value="transfer">ငွေလွှဲမှတ်တမ်း သီးသန့်</option>
             <option value="brothers">ညီနှစ်ယောက် စရိတ်</option>
             <option value="household">မိဘ/အိမ်သုံး စရိတ်</option>
           </select>
         </div>
-
         <div>
-          <label class="block text-[11px] text-slate-300 mb-1">လအလိုက် ရွေးချယ်ရန်</label>
+          <label for="receiptMonthSelect" class="block text-[11px] text-slate-400 mb-1">လအလိုက် ရွေးရန်</label>
           <select id="receiptMonthSelect" class="w-full rounded-xl bg-[#121722] border border-slate-700 px-2.5 py-2 text-xs text-white focus:border-amber-400 focus:outline-none">
             <option value="all">လအားလုံး (All Months)</option>
           </select>
         </div>
       </div>
 
-      <!-- Visual Receipt Preview Card matching Table Receipt style -->
-      <div id="receiptVisualCard" class="rounded-2xl bg-white text-slate-900 p-3.5 shadow-inner border border-slate-300 space-y-2.5 max-h-[370px] overflow-y-auto">
+      <!-- Receipt Preview Sheet -->
+      <div class="rounded-xl bg-white text-slate-900 p-3.5 shadow-inner space-y-2.5">
         <div class="text-center border-b border-slate-200 pb-2">
-          <p id="rcOrgTitle" class="text-sm font-extrabold text-indigo-950">ညီအစ်ကို ငွေစာရင်း</p>
+          <p id="rcOrgTitle" class="text-base font-extrabold text-slate-900">ညီအစ်ကို ငွေစာရင်း</p>
           <p id="rcSubTitle" class="text-[11px] font-bold text-amber-700">🇲🇾 MY → 🇲🇲 MM ငွေစာရင်း ပြေစာ</p>
           <p id="rcMetaLine" class="text-[10px] text-slate-500 mt-0.5"></p>
         </div>
 
         <div class="grid grid-cols-3 gap-1.5 text-center">
           <div class="rounded-lg bg-emerald-50 border border-emerald-200 p-1.5">
-            <p class="text-[9px] text-emerald-800 font-bold">စုစုပေါင်း လွှဲငွေ</p>
+            <p id="rcBox1Label" class="text-[9px] text-emerald-800 font-bold">စုစုပေါင်း လွှဲငွေ</p>
             <p id="rcTotalSent" class="text-[11px] font-extrabold text-emerald-700 mt-0.5">0</p>
           </div>
           <div class="rounded-lg bg-rose-50 border border-rose-200 p-1.5">
-            <p class="text-[9px] text-rose-800 font-bold">စုစုပေါင်း သုံးငွေ</p>
+            <p id="rcBox2Label" class="text-[9px] text-rose-800 font-bold">စုစုပေါင်း သုံးငွေ</p>
             <p id="rcTotalExpense" class="text-[11px] font-extrabold text-rose-700 mt-0.5">0</p>
           </div>
           <div class="rounded-lg bg-amber-50 border border-amber-300 p-1.5">
-            <p class="text-[9px] text-amber-900 font-bold">လက်ကျန်ငွေ</p>
+            <p id="rcBox3Label" class="text-[9px] text-amber-900 font-bold">လက်ကျန်ငွေ</p>
             <p id="rcBalance" class="text-[11px] font-extrabold text-amber-800 mt-0.5">0</p>
           </div>
         </div>
 
-        <div class="overflow-x-auto rounded-lg border border-slate-200">
-          <table class="w-full text-left border-collapse text-[10px]">
+        <div class="overflow-x-auto border border-slate-200 rounded-lg">
+          <table class="w-full text-left border-collapse text-[11px]">
             <thead>
-              <tr class="bg-indigo-950 text-white">
-                <th class="py-1.5 px-2 font-bold">စဉ်</th>
-                <th class="py-1.5 px-2 font-bold">ရက်စွဲ / အကြောင်းအရာ</th>
-                <th class="py-1.5 px-2 font-bold">ကဏ္ဍ</th>
-                <th class="py-1.5 px-2 font-bold text-right">ပမာဏ</th>
+              <tr class="bg-slate-900 text-white">
+                <th class="py-1.5 px-2 w-8">စဉ်</th>
+                <th class="py-1.5 px-2">အကြောင်းအရာ</th>
+                <th class="py-1.5 px-2">အမျိုးအစား</th>
+                <th class="py-1.5 px-2 text-right">ပမာဏ (ကျပ်)</th>
               </tr>
             </thead>
             <tbody id="rcTableBody" class="divide-y divide-slate-200"></tbody>
-            <tfoot id="rcTableFoot" class="bg-emerald-50 font-extrabold text-slate-900 border-t-2 border-slate-300"></tfoot>
+            <tfoot id="rcTableFoot" class="bg-emerald-50 font-extrabold text-slate-900 border-t-2 border-emerald-600"></tfoot>
           </table>
         </div>
-
-        <p class="text-[9px] text-center text-slate-500 pt-1">
-          ဤစာရင်းဇယားသည် စနစ်မှ စာရင်းများအတိုင်း အလိုအလျောက် ထုတ်ပေးခြင်း ဖြစ်ပါသည်။
-        </p>
       </div>
 
-      <div id="receiptStatusMsg" class="hidden text-xs text-amber-200 bg-amber-950/70 border border-amber-600/50 rounded-xl px-3 py-2"></div>
+      <p id="receiptFeedbackMsg" class="hidden text-xs text-center text-emerald-300 bg-emerald-950/70 border border-emerald-700/50 rounded-xl py-2 px-3"></p>
 
-      <!-- Single PDF Share Button Only -->
-      <button
-        id="sharePdfBtn"
-        type="button"
-        class="w-full py-3 rounded-xl gold-btn text-slate-950 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 transition active:scale-[0.99]"
-      >
-        <span>📤</span>
-        <span>PDF ပြေစာ ပို့မည် / သိမ်းမည်</span>
-      </button>
+      <div class="grid grid-cols-2 gap-2.5 pt-1">
+        <button
+          id="downloadReceiptPdfBtn"
+          type="button"
+          class="py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold text-xs flex items-center justify-center gap-1.5"
+        >
+          <span>⬇️</span>
+          <span>PDF သိမ်းမည်</span>
+        </button>
+        <button
+          id="shareReceiptPdfBtn"
+          type="button"
+          class="py-2.5 px-3 rounded-xl gold-btn text-slate-950 font-extrabold text-xs flex items-center justify-center gap-1.5"
+        >
+          <span>📤</span>
+          <span>ပေးပို့မည် (Share PDF)</span>
+        </button>
+      </div>
     </div>
   </div>
 
-  <!-- Main Offline-First UI & Local Persistence Script -->
-  <script>
-    (function () {
-      const APP_NAMESPACE = "tz-ylh";
-      const DEFAULT_SETTINGS = {
-        orgName: "ညီအစ်ကို ငွေစာရင်း",
-        username: "thanzaw",
-        password: "1234",
-        lang: "my"
-      };
+  <!-- ===================== APPLICATION SCRIPT ===================== -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import {
+      getFirestore,
+      collection,
+      doc,
+      setDoc,
+      updateDoc,
+      deleteDoc,
+      onSnapshot
+    } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-      const DEFAULT_ENTRIES = [
-        { id: "seed-1", kind: "transfer", category: "transfer", note: "ကိုကြီး လွဲငွေ (မလေးရှား)", entryDate: "2026-12-01", amount: 3800000, createdAt: 1733011200000 },
-        { id: "seed-2", kind: "expense", category: "brothers", note: "ညီလေး မုန့်ဖိုး", entryDate: "2026-12-03", amount: 140000, createdAt: 1733184000000 },
-        { id: "seed-3", kind: "expense", category: "household", note: "အိမ်သုံး ဆန်နှင့် ဈေးဖိုး", entryDate: "2026-12-05", amount: 300000, createdAt: 1733356800000 }
-      ];
+    const DEFAULT_SETTINGS = {
+      orgName: "ညီအစ်ကို ငွေစာရင်း",
+      adminUser: "tz123",
+      adminPass: "1234"
+    };
 
-      let appSettings = loadSettings();
-      let ledgerEntries = loadEntriesLocal();
-      let currentRole = "guest";
-      let activeCategory = "all";
-      let pendingDeleteId = null;
-
-      // Render crisp PNG icon with Gold Money Bag + THAN ZAW for Phone Home Screen
-      function syncAppIconDataUrl() {
-        try {
-          const c = document.createElement("canvas");
-          c.width = 180;
-          c.height = 180;
-          const ctx = c.getContext("2d");
-
-          // Dark background & gold border
-          ctx.fillStyle = "#181d29";
-          ctx.fillRect(0, 0, 180, 180);
-          ctx.strokeStyle = "#f59e0b";
-          ctx.lineWidth = 6;
-          ctx.strokeRect(6, 6, 168, 168);
-
-          // Draw Gold Money Bag vector directly so it never turns into blank box
-          ctx.fillStyle = "#f59e0b";
-          ctx.beginPath();
-          ctx.moveTo(72, 30);
-          ctx.lineTo(108, 30);
-          ctx.lineTo(100, 46);
-          ctx.lineTo(80, 46);
-          ctx.closePath();
-          ctx.fill();
-
-          ctx.fillStyle = "#92400e";
-          ctx.fillRect(76, 44, 28, 7);
-
-          const bagGrad = ctx.createLinearGradient(0, 50, 0, 112);
-          bagGrad.addColorStop(0, "#fde047");
-          bagGrad.addColorStop(0.55, "#f59e0b");
-          bagGrad.addColorStop(1, "#b45309");
-          ctx.fillStyle = bagGrad;
-          ctx.beginPath();
-          ctx.moveTo(78, 51);
-          ctx.bezierCurveTo(52, 60, 46, 94, 60, 107);
-          ctx.bezierCurveTo(68, 114, 112, 114, 120, 107);
-          ctx.bezierCurveTo(134, 94, 128, 60, 102, 51);
-          ctx.closePath();
-          ctx.fill();
-          ctx.strokeStyle = "#d97706";
-          ctx.lineWidth = 2.5;
-          ctx.stroke();
-
-          ctx.fillStyle = "#78350f";
-          ctx.font = "900 30px sans-serif";
-          ctx.textAlign = "center";
-          ctx.textBaseline = "middle";
-          ctx.fillText("$", 90, 84);
-
-          // THAN ZAW Pill Badge
-          ctx.fillStyle = "#082f49";
-          ctx.fillRect(28, 123, 124, 28);
-          ctx.strokeStyle = "#38bdf8";
-          ctx.lineWidth = 2.5;
-          ctx.strokeRect(28, 123, 124, 28);
-
-          ctx.fillStyle = "#7dd3fc";
-          ctx.font = "800 14px sans-serif";
-          ctx.fillText("THAN ZAW", 90, 138);
-
-          const pngUrl = c.toDataURL("image/png");
-          const appleLink = document.getElementById("appleTouchIcon");
-          const favLink = document.getElementById("appFavicon");
-          if (appleLink) {
-            appleLink.setAttribute("href", pngUrl);
-            appleLink.setAttribute("type", "image/png");
-          }
-          if (favLink) {
-            favLink.setAttribute("href", pngUrl);
-            favLink.setAttribute("type", "image/png");
-          }
-        } catch (e) {}
+    const DEFAULT_ENTRIES = [
+      {
+        id: "seed_1",
+        kind: "transfer",
+        category: "transfer",
+        note: "ကိုကြီး လွဲငွေ",
+        amount: 34100000,
+        entryDate: "2026-12-01",
+        createdAt: 1733011200000
+      },
+      {
+        id: "seed_2",
+        kind: "expense",
+        category: "household",
+        note: "အိမ်သုံးစရိတ်",
+        amount: 100000,
+        entryDate: "2026-12-05",
+        createdAt: 1733356800000
       }
+    ];
 
-      function readPersistedValue(key) {
-        try {
-          const val = window.localStorage.getItem(key);
-          if (val !== null) return val;
-        } catch (e) {}
-        try {
-          const winName = window.name || "";
-          if (winName.indexOf("TZ_YLH_AUTO_SAVE:") === 0) {
-            const parsedWin = JSON.parse(winName.slice("TZ_YLH_AUTO_SAVE:".length));
-            if (parsedWin && parsedWin[key] !== undefined) {
-              return JSON.stringify(parsedWin[key]);
-            }
-          }
-        } catch (e) {}
-        return null;
+    const LOCAL_ENTRIES_KEY = "tz_ylh_entries_v2";
+    const LOCAL_SETTINGS_KEY = "tz_ylh_settings_v2";
+    const LOCAL_ROLE_KEY = "tz_ylh_role_v2";
+    const LOCAL_LANG_KEY = "tz_ylh_lang_v2";
+
+    let appSettings = loadLocalSettings();
+    let ledgerEntries = loadLocalEntries();
+    let currentRole = localStorage.getItem(LOCAL_ROLE_KEY) || "";
+    let currentLang = localStorage.getItem(LOCAL_LANG_KEY) || "my";
+    let activeCategory = "all";
+    let pendingDeleteId = "";
+
+    let db = null;
+    let isCloudConnected = false;
+
+    function loadLocalSettings() {
+      try {
+        const raw = localStorage.getItem(LOCAL_SETTINGS_KEY);
+        if (!raw) return { ...DEFAULT_SETTINGS };
+        return { ...DEFAULT_SETTINGS, ...JSON.parse(raw) };
+      } catch (e) {
+        return { ...DEFAULT_SETTINGS };
       }
+    }
 
-      function writePersistedValue(key, rawString) {
-        try {
-          window.localStorage.setItem(key, rawString);
-        } catch (e) {}
-        try {
-          let bag = {};
-          if ((window.name || "").indexOf("TZ_YLH_AUTO_SAVE:") === 0) {
-            bag = JSON.parse(window.name.slice("TZ_YLH_AUTO_SAVE:".length)) || {};
-          }
-          bag[key] = JSON.parse(rawString);
-          window.name = "TZ_YLH_AUTO_SAVE:" + JSON.stringify(bag);
-        } catch (e) {}
+    function saveLocalSettings() {
+      try {
+        localStorage.setItem(LOCAL_SETTINGS_KEY, JSON.stringify(appSettings));
+      } catch (e) {}
+    }
+
+    function loadLocalEntries() {
+      try {
+        const raw = localStorage.getItem(LOCAL_ENTRIES_KEY);
+        if (!raw) return [...DEFAULT_ENTRIES];
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) ? parsed : [...DEFAULT_ENTRIES];
+      } catch (e) {
+        return [...DEFAULT_ENTRIES];
       }
+    }
 
-      function loadSettings() {
-        try {
-          const raw = readPersistedValue("tz_ylh_settings_v1");
-          return raw ? Object.assign({}, DEFAULT_SETTINGS, JSON.parse(raw)) : Object.assign({}, DEFAULT_SETTINGS);
-        } catch (e) {
-          return Object.assign({}, DEFAULT_SETTINGS);
-        }
+    function saveLocalEntries() {
+      try {
+        localStorage.setItem(LOCAL_ENTRIES_KEY, JSON.stringify(ledgerEntries));
+      } catch (e) {}
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function formatKyat(num) {
+      const val = Number(num || 0);
+      return val.toLocaleString("en-US") + (currentLang === "en" ? " MMK" : " ကျပ်");
+    }
+
+    function getMonthKey(item) {
+      if (item.entryDate && item.entryDate.length >= 7) {
+        return item.entryDate.slice(0, 7);
       }
+      const d = new Date(Number(item.createdAt || Date.now()));
+      return d.toISOString().slice(0, 7);
+    }
 
-      function saveSettingsLocal(next) {
-        appSettings = Object.assign({}, appSettings, next);
-        writePersistedValue("tz_ylh_settings_v1", JSON.stringify(appSettings));
-      }
-
-      function saveSettingsAndSync(next) {
-        saveSettingsLocal(next);
-        window.dispatchEvent(new CustomEvent("tz-ylh-push-settings", { detail: Object.assign({}, appSettings) }));
-      }
-
-      function loadEntriesLocal() {
-        try {
-          const raw = readPersistedValue("tz_ylh_entries_v1");
-          if (raw !== null) {
-            const parsed = JSON.parse(raw);
-            if (Array.isArray(parsed)) return parsed;
-          }
-        } catch (e) {}
-        return DEFAULT_ENTRIES.slice();
-      }
-
-      function saveEntriesLocal(list) {
-        const cleanList = Array.isArray(list) ? list : [];
-        writePersistedValue("tz_ylh_entries_v1", JSON.stringify(cleanList));
-      }
-
-      function saveEntriesAndSync(list) {
-        saveEntriesLocal(list);
-        window.dispatchEvent(new CustomEvent("tz-ylh-push-entries", { detail: list.slice() }));
-      }
-
-      function ensureInitialAutoSave() {
-        if (readPersistedValue("tz_ylh_entries_v1") === null) {
-          saveEntriesLocal(ledgerEntries);
-        }
-        if (readPersistedValue("tz_ylh_settings_v1") === null) {
-          saveSettingsLocal(appSettings);
-        }
-      }
-
-      function formatKyat(num) {
-        const val = Number(num || 0);
-        return val.toLocaleString("en-US") + " ကျပ်";
-      }
-
-      function computeTotals(list) {
-        const source = Array.isArray(list) ? list : ledgerEntries;
-        let totalSent = 0;
-        let totalExpense = 0;
-        for (let i = 0; i < source.length; i++) {
-          const item = source[i];
-          const amt = Number(item.amount || 0);
+    function computeTotals(list) {
+      const source = Array.isArray(list) ? list : ledgerEntries;
+      let totalSent = 0;
+      let totalExpense = 0;
+      let monkIn = 0;
+      let monkOut = 0;
+      for (let i = 0; i < source.length; i++) {
+        const item = source[i];
+        const amt = Number(item.amount || 0);
+        if (item.category === "monk" || item.kind === "monk_in" || item.kind === "monk_out") {
+          if (item.kind === "monk_out") monkOut += amt;
+          else monkIn += amt;
+        } else {
           if (item.kind === "transfer") totalSent += amt;
           else totalExpense += amt;
         }
-        return { balance: totalSent - totalExpense, totalSent, totalExpense };
+      }
+      return {
+        balance: totalSent - totalExpense,
+        totalSent,
+        totalExpense,
+        monkBalance: monkIn - monkOut,
+        monkIn,
+        monkOut
+      };
+    }
+
+    function categoryName(cat) {
+      if (cat === "monk") return "ဦးဇင်း အတွက် လစဉ်စုငွေ";
+      if (cat === "transfer") return "မလေးရှားမှ ငွေလွှဲမှတ်တမ်းများ";
+      if (cat === "brothers") return "ညီနှစ်ယောက် မုန့်ဖိုး နှင့် အသုံးစရိတ်";
+      if (cat === "household") return "မိဘ နှင့် အိမ်သုံး အသုံးစရိတ်ချုပ်";
+      return "အထွေထွေ";
+    }
+
+    function applyLanguageLabels() {
+      const isEn = currentLang === "en";
+      document.getElementById("langSelect").value = currentLang;
+      document.getElementById("balanceTitleLabel").textContent = isEn
+        ? "Current Balance"
+        : "လက်ရှိ လက်ကျန်ငွေ (Balance)";
+      document.getElementById("totalSentLabel").textContent = isEn ? "Total Sent" : "စုစုပေါင်း လွှဲပို့ငွေ";
+      document.getElementById("totalExpenseLabel").textContent = isEn ? "Total Expense" : "စုစုပေါင်း သုံးစွဲငွေ";
+      document.getElementById("monkFundTitleLabel").innerHTML = isEn
+        ? "<span>🪷</span><span>Uzin Monthly Savings (Separate)</span>"
+        : "<span>🪷</span><span>ဦးဇင်း အတွက် လစဉ်စုငွေ (သီးသန့်)</span>";
+      document.getElementById("viewDetailsBtnText").textContent = isEn
+        ? "View Expense & Transfer Details"
+        : "အသုံးစရိတ် စာရင်းအသေးစိတ် ကြည့်ရန်";
+      document.getElementById("receiptBtnText").textContent = isEn
+        ? "Generate / Send Receipt (PDF)"
+        : "ပြေစာ ထုတ်ရန် / ပို့ရန် (Receipt)";
+    }
+
+    function renderDashboard() {
+      applyLanguageLabels();
+      const totals = computeTotals(ledgerEntries);
+      document.getElementById("heroBalanceText").textContent = formatKyat(totals.balance);
+      document.getElementById("heroSentText").textContent = formatKyat(totals.totalSent);
+      document.getElementById("heroExpenseText").textContent = formatKyat(totals.totalExpense);
+      document.getElementById("heroMonkFundText").textContent = formatKyat(totals.monkBalance);
+      document.getElementById("loginAppTitlePill").textContent = appSettings.orgName;
+      document.getElementById("headerOrgName").textContent = appSettings.orgName;
+      document.title = appSettings.orgName + " — tz-ylh";
+
+      const isAdmin = currentRole === "admin";
+      document.getElementById("roleIcon").textContent = isAdmin ? "🛡️" : "👁️";
+      document.getElementById("roleLabel").textContent = isAdmin ? "Admin" : "Viewer";
+      if (isAdmin) {
+        document.getElementById("adminQuickBar").classList.remove("hidden");
+      } else {
+        document.getElementById("adminQuickBar").classList.add("hidden");
       }
 
-      function categoryName(cat) {
-        if (cat === "transfer") return "မလေးရှားမှ ငွေလွှဲမှတ်တမ်းများ";
-        if (cat === "brothers") return "ညီနှစ်ယောက် မုန့်ဖိုး နှင့် အသုံးစရိတ်";
-        if (cat === "household") return "မိဘ နှင့် အိမ်သုံး အသုံးစရိတ်ချုပ်";
-        return "အထွေထွေ";
+      renderLedgerList();
+    }
+
+    function renderLedgerList() {
+      const listEl = document.getElementById("ledgerEntriesList");
+      const titleEl = document.getElementById("detailsPanelTitle");
+      if (activeCategory === "all") {
+        titleEl.textContent = "စာရင်းမှတ်တမ်း အပြည့်အစုံ";
+      } else {
+        titleEl.textContent = categoryName(activeCategory);
       }
 
-      function escapeHtml(str) {
-        return String(str || "")
-          .replace(/&/g, "&amp;")
-          .replace(/</g, "&lt;")
-          .replace(/>/g, "&gt;")
-          .replace(/"/g, "&quot;");
+      const sorted = [...ledgerEntries].sort((a, b) => Number(b.createdAt || 0) - Number(a.createdAt || 0));
+      const filtered = activeCategory === "all"
+        ? sorted
+        : sorted.filter((item) => item.category === activeCategory);
+
+      if (filtered.length === 0) {
+        listEl.innerHTML = '<div class="rounded-xl bg-[#181d29] border border-slate-800 p-6 text-center text-xs text-slate-400">စာရင်းမှတ်တမ်း မရှိသေးပါ။</div>';
+        return;
       }
 
-      function setCloudStatusUi(mode, labelText) {
-        const badge = document.getElementById("liveStatusBadge");
-        const dot = document.getElementById("liveDot");
-        const badgeText = document.getElementById("liveBadgeText");
-        const footerText = document.getElementById("loginSyncText");
-        const footerDot = document.getElementById("loginSyncDot");
+      const isAdmin = currentRole === "admin";
+      listEl.innerHTML = filtered
+        .map(function (item) {
+          const isPositive = item.kind === "transfer" || item.kind === "monk_in";
+          const isMonk = item.category === "monk" || item.kind === "monk_in" || item.kind === "monk_out";
+          const amountColor = isMonk
+            ? (isPositive ? "text-amber-300" : "text-orange-400")
+            : (isPositive ? "text-emerald-400" : "text-rose-400");
+          return (
+            '<div class="flex items-center justify-between gap-2 rounded-xl bg-[#181d29] border ' + (isMonk ? "border-amber-500/30" : "border-slate-800") + ' px-3.5 py-2.5">' +
+              '<div class="min-w-0">' +
+                '<p class="text-xs font-bold text-white truncate">' + escapeHtml(item.note || "") + "</p>" +
+                '<p class="text-[10px] text-slate-400">' +
+                  (item.entryDate ? escapeHtml(item.entryDate) + " • " : "") +
+                  escapeHtml(categoryName(item.category)) +
+                "</p>" +
+              "</div>" +
+              '<div class="flex items-center gap-1.5 shrink-0">' +
+                '<span class="text-xs font-extrabold ' + amountColor + '">' +
+                  (isPositive ? "+" : "-") + formatKyat(item.amount) +
+                "</span>" +
+                (isAdmin
+                  ? '<button type="button" data-edit-id="' + escapeHtml(item.id) + '" class="edit-entry-btn text-[10px] px-2 py-1 rounded bg-sky-950/80 text-sky-300 border border-sky-700/40">ပြင်</button>' +
+                    '<button type="button" data-del-id="' + escapeHtml(item.id) + '" class="del-entry-btn text-[10px] px-2 py-1 rounded bg-rose-950/80 text-rose-300 border border-rose-700/40">ဖျက်</button>'
+                  : "") +
+              "</div>" +
+            "</div>"
+          );
+        })
+        .join("");
+    }
 
-        if (mode === "live") {
-          if (badge) badge.className = "inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/40 text-emerald-400 text-[11px] font-bold";
-          if (dot) dot.className = "w-2 h-2 rounded-full bg-emerald-400 animate-pulse";
-          if (badgeText) badgeText.textContent = "Live";
-          if (footerText) footerText.textContent = labelText || "Cloud Live Connected • tz-ylh";
-          if (footerDot) footerDot.className = "w-2 h-2 rounded-full bg-emerald-400 animate-pulse";
-        } else if (mode === "syncing") {
-          if (badge) badge.className = "inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-950/80 border border-amber-500/40 text-amber-300 text-[11px] font-bold";
-          if (dot) dot.className = "w-2 h-2 rounded-full bg-amber-400 animate-ping";
-          if (badgeText) badgeText.textContent = "Syncing";
-          if (footerText) footerText.textContent = labelText || "Syncing Cloud • tz-ylh";
-          if (footerDot) footerDot.className = "w-2 h-2 rounded-full bg-amber-400";
-        } else {
-          if (badge) badge.className = "inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-slate-800 border border-slate-600 text-slate-300 text-[11px] font-bold";
-          if (dot) dot.className = "w-2 h-2 rounded-full bg-slate-400";
-          if (badgeText) badgeText.textContent = "Local";
-          if (footerText) footerText.textContent = labelText || "Auto-Save Local • tz-ylh";
-          if (footerDot) footerDot.className = "w-2 h-2 rounded-full bg-amber-400";
-        }
-      }
+    function showMainScreen() {
+      document.getElementById("loginScreen").classList.add("hidden");
+      const mainEl = document.getElementById("mainScreen");
+      mainEl.classList.remove("hidden");
+      mainEl.classList.add("flex");
+      renderDashboard();
+    }
 
-      function applyLanguageLabels() {
-        const isEn = appSettings.lang === "en";
-        const langSel = document.getElementById("langSelect");
-        if (langSel && langSel.value !== appSettings.lang) langSel.value = appSettings.lang;
+    function showLoginScreen() {
+      currentRole = "";
+      localStorage.removeItem(LOCAL_ROLE_KEY);
+      const mainEl = document.getElementById("mainScreen");
+      mainEl.classList.add("hidden");
+      mainEl.classList.remove("flex");
+      document.getElementById("loginScreen").classList.remove("hidden");
+    }
 
-        document.getElementById("loginTitleText").textContent = isEn ? "Sign In to System" : "စနစ်သို့ ဝင်ရောက်ရန်";
-        document.getElementById("loginSubtitleText").textContent = isEn
-          ? "Enter Admin Username & Password to edit"
-          : "Admin အဖြစ် ပြင်ဆင်ရန် Username နှင့် Password ထည့်ပါ";
-        document.getElementById("loginBtnText").textContent = isEn ? "Admin Login" : "Admin ဝင်ရောက်မည် (Login)";
-        document.getElementById("viewerQuickBtnText").textContent = isEn ? "Viewer Mode (Live Watch)" : "ကိုကြီးကြည့်ရန် (Live Viewer)";
-        document.getElementById("headerRouteText").textContent = isEn ? "Malaysia → Myanmar" : "မလေးရှား → မြန်မာ";
-        document.getElementById("viewerLiveHintText").textContent = isEn
-          ? "Live updates when Admin edits"
-          : "ညီလေး ပြင်တိုင်း: Live ကြည့်နိုင်သည်";
-        document.getElementById("currentBalanceLabel").textContent = isEn ? "Current Balance" : "လက်ရှိ လက်ကျန်ငွေ (Balance)";
-        document.getElementById("totalSentLabel").textContent = isEn ? "Total Sent" : "စုစုပေါင်း လွှဲပို့ငွေ";
-        document.getElementById("totalExpenseLabel").textContent = isEn ? "Total Expense" : "စုစုပေါင်း သုံးစွဲငွေ";
-        document.getElementById("viewDetailsBtnText").textContent = isEn
-          ? "View Expense & Transfer Details"
-          : "အသုံးစရိတ် စာရင်းအသေးစိတ် ကြည့်ရန်";
-        document.getElementById("receiptBtnText").textContent = isEn
-          ? "Generate / Send Receipt (PDF)"
-          : "ပြေစာ ထုတ်ရန် / ပို့ရန် (Receipt)";
-      }
+    function openAddOrEditModal(presetKind, existingItem) {
+      const modal = document.getElementById("addEntryModal");
+      const titleEl = document.getElementById("addEntryModalTitle");
+      const editIdInp = document.getElementById("editingEntryId");
+      const kindInp = document.getElementById("newEntryKind");
+      const dateInp = document.getElementById("newEntryDate");
+      const noteInp = document.getElementById("newEntryNote");
+      const noteLabel = document.getElementById("newEntryNoteLabel");
+      const amtInp = document.getElementById("newEntryAmount");
 
-      function renderDashboard() {
-        applyLanguageLabels();
-        const totals = computeTotals(ledgerEntries);
-        document.getElementById("heroBalanceText").textContent = formatKyat(totals.balance);
-        document.getElementById("heroSentText").textContent = formatKyat(totals.totalSent);
-        document.getElementById("heroExpenseText").textContent = formatKyat(totals.totalExpense);
-        document.getElementById("loginAppTitlePill").textContent = appSettings.orgName;
-        document.getElementById("headerOrgName").textContent = appSettings.orgName;
-        document.title = appSettings.orgName + " — tz-ylh";
-
-        const isAdmin = currentRole === "admin";
-        document.getElementById("adminQuickActionsCard").classList.toggle("hidden", !isAdmin);
-        document.getElementById("settingsGearBtn").classList.toggle("hidden", !isAdmin);
-        document.getElementById("roleIcon").textContent = isAdmin ? "★" : "◉";
-        document.getElementById("roleLabel").textContent = isAdmin ? "Admin" : "Viewer";
-
-        renderLedgerList();
-      }
-
-      function renderLedgerList() {
-        const listEl = document.getElementById("ledgerList");
-        if (!listEl) return;
-
-        const filtered = activeCategory === "all"
-          ? ledgerEntries
-          : ledgerEntries.filter(function (item) {
-              return item.category === activeCategory;
-            });
-
-        if (filtered.length === 0) {
-          listEl.innerHTML = '<p class="text-xs text-slate-400 text-center py-4">စာရင်းမှတ်တမ်း မရှိသေးပါ။</p>';
-          return;
-        }
-
-        const isAdmin = currentRole === "admin";
-        listEl.innerHTML = filtered
-          .map(function (item) {
-            const isTransfer = item.kind === "transfer";
-            return (
-              '<div class="flex items-center justify-between gap-2 rounded-xl bg-[#181d29] border border-slate-800 px-3.5 py-2.5">' +
-                '<div class="min-w-0">' +
-                  '<p class="text-xs font-bold text-white truncate">' + escapeHtml(item.note || "") + "</p>" +
-                  '<p class="text-[10px] text-slate-400">' +
-                    (item.entryDate ? escapeHtml(item.entryDate) + " • " : "") +
-                    escapeHtml(categoryName(item.category)) +
-                  "</p>" +
-                "</div>" +
-                '<div class="flex items-center gap-1.5 shrink-0">' +
-                  '<span class="text-xs font-extrabold ' + (isTransfer ? "text-emerald-400" : "text-rose-400") + '">' +
-                    (isTransfer ? "+" : "-") + formatKyat(item.amount) +
-                  "</span>" +
-                  (isAdmin
-                    ? '<button type="button" data-edit-id="' + escapeHtml(item.id) + '" class="edit-entry-btn text-[10px] px-2 py-1 rounded bg-sky-950/80 text-sky-300 border border-sky-700/40">ပြင်</button>' +
-                      '<button type="button" data-del-id="' + escapeHtml(item.id) + '" class="del-entry-btn text-[10px] px-2 py-1 rounded bg-rose-950/80 text-rose-300 border border-rose-700/40">ဖျက်</button>'
-                    : "") +
-                "</div>" +
-              "</div>"
-            );
-          })
-          .join("");
-      }
-
-      function showMainScreen() {
-        document.getElementById("loginScreen").classList.add("hidden");
-        document.getElementById("mainScreen").classList.remove("hidden");
-        renderDashboard();
-      }
-
-      function showLoginScreen() {
-        currentRole = "guest";
-        document.getElementById("mainScreen").classList.add("hidden");
-        document.getElementById("loginScreen").classList.remove("hidden");
-      }
-
-      function openAddOrEditModal(presetKind, existingItem) {
-        const modal = document.getElementById("addEntryModal");
-        const editIdInp = document.getElementById("editingEntryId");
-        const kindInp = document.getElementById("newEntryKind");
-        const noteInp = document.getElementById("newEntryNote");
-        const noteLabel = document.getElementById("newEntryNoteLabel");
-        const dateInp = document.getElementById("newEntryDate");
-        const amtInp = document.getElementById("newEntryAmount");
-        const titleEl = document.getElementById("addModalTitle");
-
-        amtInp.setAttribute("inputmode", "numeric");
-        amtInp.setAttribute("pattern", "[0-9]*");
-
-        if (existingItem) {
-          editIdInp.value = existingItem.id;
-          kindInp.value = existingItem.kind;
-          dateInp.value = existingItem.entryDate || new Date().toISOString().slice(0, 10);
-          amtInp.value = String(existingItem.amount || "");
-          noteInp.value = existingItem.note || "";
-          if (existingItem.kind === "transfer") {
-            noteLabel.textContent = "လွှဲငွေ အကြောင်းအရာ";
-            titleEl.textContent = "✏️ ငွေလွှဲစာရင်း ပြင်ဆင်ရန်";
-          } else {
-            noteLabel.textContent = "အသုံးစရိတ် အကြောင်းအရာ";
-            titleEl.textContent = "✏️ အသုံးစရိတ်စာရင်း ပြင်ဆင်ရန်";
-          }
-          modal.classList.remove("hidden");
-          return;
-        }
-
-        editIdInp.value = "";
-        dateInp.value = new Date().toISOString().slice(0, 10);
-        amtInp.value = "";
-
-        if (presetKind === "transfer") {
-          kindInp.value = "transfer";
+      if (existingItem) {
+        editIdInp.value = existingItem.id;
+        kindInp.value = existingItem.kind;
+        dateInp.value = existingItem.entryDate || new Date().toISOString().slice(0, 10);
+        amtInp.value = String(existingItem.amount || "");
+        noteInp.value = existingItem.note || "";
+        if (existingItem.kind === "transfer") {
           noteLabel.textContent = "လွှဲငွေ အကြောင်းအရာ";
-          noteInp.value = "ကိုကြီး လွဲငွေ";
-          titleEl.textContent = "+ ငွေလွှဲထည့်ရန်";
+          titleEl.textContent = "✏️ ငွေလွှဲစာရင်း ပြင်ဆင်ရန်";
+        } else if (existingItem.kind === "monk_in") {
+          noteLabel.textContent = "ဦးဇင်းစုငွေ အကြောင်းအရာ";
+          titleEl.textContent = "✏️ ဦးဇင်းစုငွေ အဝင် ပြင်ဆင်ရန်";
+        } else if (existingItem.kind === "monk_out") {
+          noteLabel.textContent = "ဦးဇင်းစုငွေ ထုတ်ပေးမှု အကြောင်းအရာ";
+          titleEl.textContent = "✏️ ဦးဇင်းစုငွေ အထွက် ပြင်ဆင်ရန်";
         } else {
-          kindInp.value = "expense";
           noteLabel.textContent = "အသုံးစရိတ် အကြောင်းအရာ";
-          noteInp.value = "";
-          noteInp.placeholder = "ဥပမာ - ညီလေး မုန့်ဖိုး / ဆန်ဝယ်";
-          titleEl.textContent = "🧾 အသုံးစရိတ်ထည့်ရန်";
+          titleEl.textContent = "✏️ အသုံးစရိတ်စာရင်း ပြင်ဆင်ရန်";
         }
         modal.classList.remove("hidden");
+        return;
       }
 
-      // Receipt Month & Filter Helpers
-      function getMonthKey(item) {
-        if (item.entryDate && /^\d{4}-\d{2}/.test(item.entryDate)) {
-          return item.entryDate.slice(0, 7);
+      editIdInp.value = "";
+      dateInp.value = new Date().toISOString().slice(0, 10);
+      amtInp.value = "";
+
+      if (presetKind === "transfer") {
+        kindInp.value = "transfer";
+        noteLabel.textContent = "လွှဲငွေ အကြောင်းအရာ";
+        noteInp.value = "ကိုကြီး လွဲငွေ";
+        titleEl.textContent = "+ ငွေလွှဲထည့်ရန်";
+      } else if (presetKind === "monk_in") {
+        kindInp.value = "monk_in";
+        noteLabel.textContent = "ဦးဇင်း လစဉ်စုငွေ အကြောင်းအရာ";
+        noteInp.value = "ဦးဇင်း လစဉ်စုငွေ";
+        titleEl.textContent = "🪷 + ဦးဇင်းစုငွေ ထည့်ရန်";
+      } else if (presetKind === "monk_out") {
+        kindInp.value = "monk_out";
+        noteLabel.textContent = "ဦးဇင်းစုငွေ ထုတ်ပေးမှု အကြောင်းအရာ";
+        noteInp.value = "";
+        noteInp.placeholder = "ဥပမာ - သင်္ကန်း/ဆွမ်း/ဆေးဖိုး လှူဒါန်းငွေ";
+        titleEl.textContent = "🪷 - ဦးဇင်းစုငွေ ထုတ်ရန်";
+      } else {
+        kindInp.value = "expense";
+        noteLabel.textContent = "အသုံးစရိတ် အကြောင်းအရာ";
+        noteInp.value = "";
+        noteInp.placeholder = "ဥပမာ - ညီလေး မုန့်ဖိုး / ဆန်ဝယ်";
+        titleEl.textContent = "🧾 အသုံးစရိတ်ထည့်ရန်";
+      }
+      modal.classList.remove("hidden");
+    }
+
+    function populateReceiptMonths() {
+      const select = document.getElementById("receiptMonthSelect");
+      const currentVal = select.value;
+      const monthsSet = new Set();
+      ledgerEntries.forEach((item) => monthsSet.add(getMonthKey(item)));
+      const months = Array.from(monthsSet).sort().reverse();
+      select.innerHTML =
+        '<option value="all">လအားလုံး (All Months)</option>' +
+        months.map((m) => '<option value="' + m + '">' + m + "</option>").join("");
+      if (months.includes(currentVal)) select.value = currentVal;
+    }
+
+    function getFilteredReceiptEntries() {
+      const typeVal = document.getElementById("receiptTypeSelect").value;
+      const monthVal = document.getElementById("receiptMonthSelect").value;
+      return ledgerEntries.filter(function (item) {
+        const matchMonth = monthVal === "all" || getMonthKey(item) === monthVal;
+        const isMonkItem = item.category === "monk" || item.kind === "monk_in" || item.kind === "monk_out";
+        if (typeVal === "monk") {
+          return matchMonth && isMonkItem;
         }
-        const d = new Date(Number(item.createdAt || Date.now()));
-        const y = d.getFullYear();
-        const m = String(d.getMonth() + 1).padStart(2, "0");
-        return y + "-" + m;
+        if (isMonkItem) return false;
+
+        let matchType = true;
+        if (typeVal === "transfer") matchType = item.kind === "transfer";
+        else if (typeVal === "brothers") matchType = item.category === "brothers";
+        else if (typeVal === "household") matchType = item.category === "household";
+        return matchMonth && matchType;
+      });
+    }
+
+    function renderReceiptPreview() {
+      populateReceiptMonths();
+      const typeVal = document.getElementById("receiptTypeSelect").value;
+      const monthVal = document.getElementById("receiptMonthSelect").value;
+      const items = getFilteredReceiptEntries();
+      const isMonkReceipt = typeVal === "monk";
+
+      const todayStr = new Date().toISOString().slice(0, 10);
+      const typeLabel =
+        typeVal === "monk" ? "ဦးဇင်း အတွက် လစဉ်စုငွေ သီးသန့်" :
+        typeVal === "all" ? "ပင်မစာရင်း အပြည့်အစုံ" :
+        typeVal === "transfer" ? "ငွေလွှဲစာရင်း" :
+        typeVal === "brothers" ? "ညီနှစ်ယောက် စရိတ်" : "မိဘ/အိမ်သုံး စရိတ်";
+      const monthLabel = monthVal === "all" ? "လအားလုံး" : monthVal;
+
+      document.getElementById("rcOrgTitle").textContent = appSettings.orgName;
+      document.getElementById("rcSubTitle").textContent = isMonkReceipt
+        ? "🪷 ဦးဇင်း အတွက် လစဉ်စုငွေ (သီးသန့် ပြေစာ)"
+        : "🇲🇾 MY → 🇲🇲 MM ငွေစာရင်း ပြေစာ";
+      document.getElementById("rcMetaLine").textContent =
+        "ရက်စွဲ: " + todayStr + " • ကာလ: " + monthLabel + " • " + typeLabel;
+
+      const totals = computeTotals(items);
+      document.getElementById("rcBox1Label").textContent = isMonkReceipt ? "စုစုပေါင်း စုငွေ" : "စုစုပေါင်း လွှဲငွေ";
+      document.getElementById("rcBox2Label").textContent = isMonkReceipt ? "စုစုပေါင်း ထုတ်ငွေ" : "စုစုပေါင်း သုံးငွေ";
+      document.getElementById("rcBox3Label").textContent = isMonkReceipt ? "ဦးဇင်းစုငွေ လက်ကျန်" : "လက်ကျန်ငွေ";
+
+      document.getElementById("rcTotalSent").textContent = Number(isMonkReceipt ? totals.monkIn : totals.totalSent).toLocaleString("en-US");
+      document.getElementById("rcTotalExpense").textContent = Number(isMonkReceipt ? totals.monkOut : totals.totalExpense).toLocaleString("en-US");
+      document.getElementById("rcBalance").textContent = Number(isMonkReceipt ? totals.monkBalance : totals.balance).toLocaleString("en-US");
+
+      const tbody = document.getElementById("rcTableBody");
+      const tfoot = document.getElementById("rcTableFoot");
+
+      if (items.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="4" class="py-3 px-2 text-center text-slate-400">ရွေးချယ်ထားသော ကာလတွင် စာရင်းမရှိပါ။</td></tr>';
+        tfoot.innerHTML = "";
+        return;
       }
 
-      function populateReceiptMonths() {
-        const monthSel = document.getElementById("receiptMonthSelect");
-        if (!monthSel) return;
-        const prevVal = monthSel.value || "all";
-        const monthSet = {};
-        for (let i = 0; i < ledgerEntries.length; i++) {
-          monthSet[getMonthKey(ledgerEntries[i])] = true;
-        }
-        const months = Object.keys(monthSet).sort().reverse();
-        let html = '<option value="all">လအားလုံး (All Months)</option>';
-        for (let j = 0; j < months.length; j++) {
-          html += '<option value="' + escapeHtml(months[j]) + '">' + escapeHtml(months[j]) + "</option>";
-        }
-        monthSel.innerHTML = html;
-        monthSel.value = monthSet[prevVal] ? prevVal : "all";
-      }
+      tbody.innerHTML = items
+        .map(function (item, idx) {
+          const isPos = item.kind === "transfer" || item.kind === "monk_in";
+          const catText = item.category === "monk"
+            ? (item.kind === "monk_out" ? "ထုတ်ငွေ" : "စုငွေ")
+            : (item.kind === "transfer" ? "လွှဲငွေ" : (item.category === "brothers" ? "ညီစရိတ်" : "အိမ်သုံး"));
+          return (
+            '<tr class="' + (idx % 2 === 1 ? "bg-slate-50" : "bg-white") + '">' +
+              '<td class="py-1.5 px-2 font-semibold text-slate-600">' + (idx + 1) + "</td>" +
+              '<td class="py-1.5 px-2"><div class="font-bold text-slate-900">' + escapeHtml(item.note || "") + '</div><div class="text-[9px] text-slate-500">' + escapeHtml(item.entryDate || "") + "</div></td>" +
+              '<td class="py-1.5 px-2 text-slate-700">' + escapeHtml(catText) + "</td>" +
+              '<td class="py-1.5 px-2 text-right font-extrabold ' + (isPos ? "text-emerald-700" : "text-rose-700") + '">' +
+                (isPos ? "+" : "-") + Number(item.amount || 0).toLocaleString("en-US") +
+              "</td>" +
+            "</tr>"
+          );
+        })
+        .join("");
 
-      function getFilteredReceiptEntries() {
-        const typeVal = document.getElementById("receiptTypeSelect").value;
-        const monthVal = document.getElementById("receiptMonthSelect").value;
-        return ledgerEntries.filter(function (item) {
-          const matchMonth = monthVal === "all" || getMonthKey(item) === monthVal;
-          let matchType = true;
-          if (typeVal === "transfer") matchType = item.kind === "transfer";
-          else if (typeVal === "brothers") matchType = item.category === "brothers";
-          else if (typeVal === "household") matchType = item.category === "household";
-          return matchMonth && matchType;
-        });
-      }
+      tfoot.innerHTML =
+        '<tr>' +
+          '<td colspan="3" class="py-1.5 px-2 text-right">' + (isMonkReceipt ? "ဦးဇင်းစုငွေ လက်ကျန်:" : "လက်ကျန်စုစုပေါင်း:") + '</td>' +
+          '<td class="py-1.5 px-2 text-right text-indigo-950">' + formatKyat(isMonkReceipt ? totals.monkBalance : totals.balance) + "</td>" +
+        "</tr>";
+    }
 
-      function renderReceiptPreview() {
-        populateReceiptMonths();
-        const typeVal = document.getElementById("receiptTypeSelect").value;
-        const monthVal = document.getElementById("receiptMonthSelect").value;
-        const items = getFilteredReceiptEntries();
+    function buildReceiptPdfBlob() {
+      const typeVal = document.getElementById("receiptTypeSelect").value;
+      const monthVal = document.getElementById("receiptMonthSelect").value;
+      const isMonkReceipt = typeVal === "monk";
+      const items = getFilteredReceiptEntries();
+      const totals = computeTotals(items);
+      const todayStr = new Date().toISOString().slice(0, 10);
 
-        const todayStr = new Date().toISOString().slice(0, 10);
-        const typeLabel =
-          typeVal === "all" ? "အပြည့်အစုံ" :
-          typeVal === "transfer" ? "ငွေလွှဲစာရင်း" :
-          typeVal === "brothers" ? "ညီနှစ်ယောက် စရိတ်" : "မိဘ/အိမ်သုံး စရိတ်";
-        const monthLabel = monthVal === "all" ? "လအားလုံး" : monthVal;
+      const valIn = isMonkReceipt ? totals.monkIn : totals.totalSent;
+      const valOut = isMonkReceipt ? totals.monkOut : totals.totalExpense;
+      const valBal = isMonkReceipt ? totals.monkBalance : totals.balance;
 
-        document.getElementById("rcOrgTitle").textContent = appSettings.orgName;
-        document.getElementById("rcMetaLine").textContent =
-          "ရက်စွဲ: " + todayStr + " • ကာလ: " + monthLabel + " • " + typeLabel;
+      const rowHeight = 52;
+      const headerHeight = 250;
+      const footerHeight = 90;
+      const tableRows = Math.max(items.length, 1);
+      const canvasWidth = 930;
+      const canvasHeight = headerHeight + tableRows * rowHeight + footerHeight;
 
-        const totals = computeTotals(items);
-        document.getElementById("rcTotalSent").textContent = Number(totals.totalSent).toLocaleString("en-US");
-        document.getElementById("rcTotalExpense").textContent = Number(totals.totalExpense).toLocaleString("en-US");
-        document.getElementById("rcBalance").textContent = Number(totals.balance).toLocaleString("en-US");
+      const canvas = document.createElement("canvas");
+      canvas.width = canvasWidth;
+      canvas.height = canvasHeight;
+      const ctx = canvas.getContext("2d");
 
-        const tbody = document.getElementById("rcTableBody");
-        const tfoot = document.getElementById("rcTableFoot");
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, canvasWidth, canvasHeight);
 
-        if (items.length === 0) {
-          tbody.innerHTML = '<tr><td colspan="4" class="py-3 px-2 text-center text-slate-400">ရွေးချယ်ထားသော ကာလတွင် စာရင်းမရှိပါ။</td></tr>';
-          tfoot.innerHTML = "";
-          return;
-        }
+      ctx.fillStyle = "#0f172a";
+      ctx.font = "bold 28px 'Padauk', 'Inter', sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(appSettings.orgName, canvasWidth / 2, 50);
 
-        tbody.innerHTML = items
-          .map(function (item, idx) {
-            const isTr = item.kind === "transfer";
-            return (
-              '<tr class="' + (idx % 2 === 1 ? "bg-slate-50" : "bg-white") + '">' +
-                '<td class="py-1.5 px-2 font-semibold text-slate-600">' + (idx + 1) + "</td>" +
-                '<td class="py-1.5 px-2"><div class="font-bold text-slate-900">' + escapeHtml(item.note || "") + '</div><div class="text-[9px] text-slate-500">' + escapeHtml(item.entryDate || "") + "</div></td>" +
-                '<td class="py-1.5 px-2 text-slate-700">' + escapeHtml(item.kind === "transfer" ? "လွှဲငွေ" : (item.category === "brothers" ? "ညီစရိတ်" : "အိမ်သုံး")) + "</td>" +
-                '<td class="py-1.5 px-2 text-right font-extrabold ' + (isTr ? "text-emerald-700" : "text-rose-700") + '">' +
-                  (isTr ? "+" : "-") + Number(item.amount || 0).toLocaleString("en-US") +
-                "</td>" +
-              "</tr>"
-            );
-          })
-          .join("");
+      ctx.fillStyle = "#b45309";
+      ctx.font = "bold 17px 'Padauk', 'Inter', sans-serif";
+      ctx.fillText(
+        (isMonkReceipt ? "🪷 ဦးဇင်း အတွက် လစဉ်စုငွေ (သီးသန့်)" : "🇲🇾 MY → 🇲🇲 MM") +
+        " | ထုတ်သည့်ရက်: " + todayStr + " | စာရင်းကာလ: " + (monthVal === "all" ? "လအားလုံး" : monthVal),
+        canvasWidth / 2,
+        84
+      );
 
-        tfoot.innerHTML =
-          '<tr>' +
-            '<td colspan="3" class="py-1.5 px-2 text-right">လက်ကျန်စုစုပေါင်း:</td>' +
-            '<td class="py-1.5 px-2 text-right text-indigo-950">' + formatKyat(totals.balance) + "</td>" +
-          "</tr>";
-      }
+      const boxY = 102;
+      const boxW = 270;
+      const boxH = 66;
+      const gap = 24;
+      const startX = 36;
 
-      // Generate Crisp Table PDF Blob
-      function buildReceiptPdfBlob() {
-        const monthVal = document.getElementById("receiptMonthSelect").value;
-        const items = getFilteredReceiptEntries();
-        const totals = computeTotals(items);
-        const todayStr = new Date().toISOString().slice(0, 10);
+      const cards = [
+        { label: isMonkReceipt ? "စုစုပေါင်း စုငွေ" : "စုစုပေါင်း လွှဲပို့ငွေ", val: formatKyat(valIn), bg: "#ecfdf5", border: "#a7f3d0", color: "#047857" },
+        { label: isMonkReceipt ? "စုစုပေါင်း ထုတ်ငွေ" : "စုစုပေါင်း သုံးစွဲငွေ", val: formatKyat(valOut), bg: "#fff1f2", border: "#fecdd3", color: "#be123c" },
+        { label: isMonkReceipt ? "ဦးဇင်းစုငွေ လက်ကျန်" : "လက်ရှိ လက်ကျန်ငွေ", val: formatKyat(valBal), bg: "#fffbeb", border: "#fde68a", color: "#b45309" }
+      ];
 
-        const rowHeight = 56;
-        const headerHeight = 230;
-        const footerHeight = 90;
-        const canvasWidth = 900;
-        const canvasHeight = Math.max(520, headerHeight + Math.max(1, items.length) * rowHeight + footerHeight);
+      cards.forEach((c, idx) => {
+        const bx = startX + idx * (boxW + gap);
+        ctx.fillStyle = c.bg;
+        ctx.fillRect(bx, boxY, boxW, boxH);
+        ctx.strokeStyle = c.border;
+        ctx.lineWidth = 2;
+        ctx.strokeRect(bx, boxY, boxW, boxH);
 
-        const canvas = document.createElement("canvas");
-        canvas.width = canvasWidth;
-        canvas.height = canvasHeight;
-        const ctx = canvas.getContext("2d");
-
-        ctx.fillStyle = "#ffffff";
-        ctx.fillRect(0, 0, canvasWidth, canvasHeight);
-
-        // Top Banner
-        ctx.fillStyle = "#1e1b4b";
-        ctx.fillRect(0, 0, canvasWidth, 12);
-
-        ctx.fillStyle = "#0f172a";
-        ctx.font = "bold 28px 'Padauk', 'Inter', sans-serif";
+        ctx.fillStyle = "#475569";
+        ctx.font = "bold 13px 'Padauk', 'Inter', sans-serif";
         ctx.textAlign = "center";
-        ctx.fillText(appSettings.orgName + " — ငွေစာရင်း ပြေစာ", canvasWidth / 2, 54);
+        ctx.fillText(c.label, bx + boxW / 2, boxY + 24);
 
-        ctx.fillStyle = "#b45309";
-        ctx.font = "bold 17px 'Padauk', 'Inter', sans-serif";
-        ctx.fillText("🇲🇾 MY → 🇲🇲 MM | ထုတ်သည့်ရက်: " + todayStr + " | စာရင်းကာလ: " + (monthVal === "all" ? "လအားလုံး" : monthVal), canvasWidth / 2, 84);
+        ctx.fillStyle = c.color;
+        ctx.font = "bold 19px 'Padauk', 'Inter', sans-serif";
+        ctx.fillText(c.val, bx + boxW / 2, boxY + 50);
+      });
 
-        // 3 Summary Boxes
-        const boxY = 102;
-        const boxW = 270;
-        const boxH = 66;
-        const gap = 24;
-        const startX = 36;
+      const tblX = 36;
+      const tblW = canvasWidth - 72;
+      const tblHeaderY = 190;
+      ctx.fillStyle = "#1e293b";
+      ctx.fillRect(tblX, tblHeaderY, tblW, 42);
 
-        const cards = [
-          { label: "စုစုပေါင်း လွှဲပို့ငွေ", val: formatKyat(totals.totalSent), bg: "#ecfdf5", border: "#a7f3d0", color: "#047857" },
-          { label: "စုစုပေါင်း သုံးစွဲငွေ", val: formatKyat(totals.totalExpense), bg: "#fff1f2", border: "#fecdd3", color: "#be123c" },
-          { label: "လက်ရှိ လက်ကျန်ငွေ", val: formatKyat(totals.balance), bg: "#fffbeb", border: "#fde68a", color: "#b45309" }
-        ];
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "bold 15px 'Padauk', 'Inter', sans-serif";
+      ctx.textAlign = "left";
+      ctx.fillText("စဉ်", tblX + 14, tblHeaderY + 26);
+      ctx.fillText("အကြောင်းအရာ နှင့် ရက်စွဲ", tblX + 75, tblHeaderY + 26);
+      ctx.fillText("အမျိုးအစား", tblX + 515, tblHeaderY + 26);
+      ctx.textAlign = "right";
+      ctx.fillText("ပမာဏ (ကျပ်)", tblX + tblW - 14, tblHeaderY + 26);
 
-        cards.forEach(function (c, i) {
-          const x = startX + i * (boxW + gap);
-          ctx.fillStyle = c.bg;
-          ctx.fillRect(x, boxY, boxW, boxH);
-          ctx.strokeStyle = c.border;
-          ctx.lineWidth = 1.5;
-          ctx.strokeRect(x, boxY, boxW, boxH);
+      let curY = tblHeaderY + 42;
+      if (items.length === 0) {
+        ctx.fillStyle = "#64748b";
+        ctx.textAlign = "center";
+        ctx.fillText("စာရင်းမရှိပါ။", canvasWidth / 2, curY + 32);
+        curY += rowHeight;
+      } else {
+        items.forEach((item, idx) => {
+          ctx.fillStyle = idx % 2 === 1 ? "#f8fafc" : "#ffffff";
+          ctx.fillRect(tblX, curY, tblW, rowHeight);
+          ctx.strokeStyle = "#e2e8f0";
+          ctx.lineWidth = 1;
+          ctx.strokeRect(tblX, curY, tblW, rowHeight);
+
+          const isPos = item.kind === "transfer" || item.kind === "monk_in";
+          const dateText = item.entryDate || new Date(Number(item.createdAt || Date.now())).toISOString().slice(0, 10);
+          const catLabel = item.category === "monk"
+            ? (item.kind === "monk_out" ? "စုငွေထုတ်" : "ဦးဇင်းစုငွေ")
+            : (item.kind === "transfer" ? "ငွေလွှဲ" : (item.category === "brothers" ? "ညီစရိတ်" : "အိမ်သုံး"));
+
+          ctx.textAlign = "left";
+          ctx.fillStyle = "#475569";
+          ctx.font = "14px 'Padauk', 'Inter', sans-serif";
+          ctx.fillText(String(idx + 1), tblX + 14, curY + 33);
+
+          ctx.fillStyle = "#0f172a";
+          ctx.font = "bold 15px 'Padauk', 'Inter', sans-serif";
+          ctx.fillText((item.note || "").slice(0, 42), tblX + 75, curY + 23);
+
+          ctx.fillStyle = "#64748b";
+          ctx.font = "13px 'Padauk', 'Inter', sans-serif";
+          ctx.fillText("ရက်စွဲ: " + dateText, tblX + 75, curY + 44);
 
           ctx.fillStyle = "#334155";
-          ctx.font = "bold 14px 'Padauk', 'Inter', sans-serif";
-          ctx.textAlign = "center";
-          ctx.fillText(c.label, x + boxW / 2, boxY + 24);
+          ctx.font = "14px 'Padauk', 'Inter', sans-serif";
+          ctx.fillText(catLabel, tblX + 515, curY + 33);
 
-          ctx.fillStyle = c.color;
-          ctx.font = "bold 18px 'Padauk', 'Inter', sans-serif";
-          ctx.fillText(c.val, x + boxW / 2, boxY + 51);
-        });
+          ctx.textAlign = "right";
+          ctx.fillStyle = isPos ? "#047857" : "#be123c";
+          ctx.font = "bold 15px 'Padauk', 'Inter', sans-serif";
+          ctx.fillText((isPos ? "+" : "-") + formatKyat(item.amount), tblX + tblW - 14, curY + 33);
 
-        // Table Header
-        const tblX = 36;
-        const tblW = canvasWidth - 72;
-        const tblY = 188;
-        ctx.fillStyle = "#1e1b4b";
-        ctx.fillRect(tblX, tblY, tblW, 38);
-
-        ctx.fillStyle = "#ffffff";
-        ctx.font = "bold 15px 'Padauk', 'Inter', sans-serif";
-        ctx.textAlign = "left";
-        ctx.fillText("စဉ်", tblX + 12, tblY + 24);
-        ctx.fillText("ရက်စွဲ / အကြောင်းအရာ", tblX + 75, tblY + 24);
-        ctx.fillText("ကဏ္ဍ", tblX + 515, tblY + 24);
-        ctx.textAlign = "right";
-        ctx.fillText("ပမာဏ", tblX + tblW - 14, tblY + 24);
-
-        let curY = tblY + 38;
-        if (items.length === 0) {
-          ctx.fillStyle = "#64748b";
-          ctx.font = "15px 'Padauk', 'Inter', sans-serif";
-          ctx.textAlign = "center";
-          ctx.fillText("ရွေးချယ်ထားသော စာရင်းမှတ်တမ်း မရှိပါ။", canvasWidth / 2, curY + 28);
           curY += rowHeight;
-        } else {
-          items.forEach(function (item, idx) {
-            ctx.fillStyle = idx % 2 === 0 ? "#ffffff" : "#f8fafc";
-            ctx.fillRect(tblX, curY, tblW, rowHeight);
-            ctx.strokeStyle = "#e2e8f0";
-            ctx.lineWidth = 1;
-            ctx.strokeRect(tblX, curY, tblW, rowHeight);
-
-            const isTr = item.kind === "transfer";
-            const dateText = item.entryDate || new Date(Number(item.createdAt || Date.now())).toISOString().slice(0, 10);
-            ctx.textAlign = "left";
-            ctx.fillStyle = "#475569";
-            ctx.font = "14px 'Padauk', 'Inter', sans-serif";
-            ctx.fillText(String(idx + 1), tblX + 14, curY + 33);
-
-            ctx.fillStyle = "#0f172a";
-            ctx.font = "bold 15px 'Padauk', 'Inter', sans-serif";
-            ctx.fillText((item.note || "").slice(0, 42), tblX + 75, curY + 23);
-
-            ctx.fillStyle = "#64748b";
-            ctx.font = "13px 'Padauk', 'Inter', sans-serif";
-            ctx.fillText("ရက်စွဲ: " + dateText, tblX + 75, curY + 44);
-
-            ctx.fillStyle = "#334155";
-            ctx.font = "14px 'Padauk', 'Inter', sans-serif";
-            ctx.fillText(isTr ? "ငွေလွှဲ" : (item.category === "brothers" ? "ညီစရိတ်" : "အိမ်သုံး"), tblX + 515, curY + 33);
-
-            ctx.textAlign = "right";
-            ctx.fillStyle = isTr ? "#047857" : "#be123c";
-            ctx.font = "bold 15px 'Padauk', 'Inter', sans-serif";
-            ctx.fillText((isTr ? "+" : "-") + formatKyat(item.amount), tblX + tblW - 14, curY + 33);
-
-            curY += rowHeight;
-          });
-        }
-
-        // Total Footer Row
-        ctx.fillStyle = "#ecfdf5";
-        ctx.fillRect(tblX, curY, tblW, 42);
-        ctx.strokeStyle = "#10b981";
-        ctx.lineWidth = 1.5;
-        ctx.strokeRect(tblX, curY, tblW, 42);
-
-        ctx.fillStyle = "#064e3b";
-        ctx.font = "bold 16px 'Padauk', 'Inter', sans-serif";
-        ctx.textAlign = "left";
-        ctx.fillText("စုစုပေါင်း လက်ကျန်ငွေ (" + items.length + " ခု)", tblX + 14, curY + 27);
-        ctx.textAlign = "right";
-        ctx.fillText(formatKyat(totals.balance), tblX + tblW - 14, curY + 27);
-
-        const imgData = canvas.toDataURL("image/jpeg", 0.92);
-        const jsPDFCtor = (window.jspdf && window.jspdf.jsPDF) ? window.jspdf.jsPDF : null;
-        if (!jsPDFCtor) return null;
-
-        const pdf = new jsPDFCtor({ orientation: "portrait", unit: "pt", format: "a4" });
-        const pageW = pdf.internal.pageSize.getWidth();
-        const margin = 24;
-        const usableW = pageW - margin * 2;
-        const usableH = (canvasHeight / canvasWidth) * usableW;
-        pdf.addImage(imgData, "JPEG", margin, margin, usableW, usableH);
-        return pdf.output("blob");
-      }
-
-      async function handleSharePdf() {
-        const msgEl = document.getElementById("receiptStatusMsg");
-        msgEl.classList.add("hidden");
-
-        try {
-          const pdfBlob = buildReceiptPdfBlob();
-          if (!pdfBlob) {
-            msgEl.textContent = "PDF library load မပြီးသေးပါ။ ခဏစောင့်ပြီး ထပ်နှိပ်ပါ။";
-            msgEl.classList.remove("hidden");
-            return;
-          }
-
-          const monthVal = document.getElementById("receiptMonthSelect").value;
-          const fileName = "tz-ylh-receipt-" + (monthVal === "all" ? "all-months" : monthVal) + ".pdf";
-          const fileObj = new File([pdfBlob], fileName, { type: "application/pdf" });
-
-          if (navigator.share && (!navigator.canShare || navigator.canShare({ files: [fileObj] }))) {
-            await navigator.share({
-              files: [fileObj],
-              title: appSettings.orgName + " ပြေစာ",
-              text: appSettings.orgName + " ငွေစာရင်း PDF ပြေစာ"
-            });
-            msgEl.textContent = "PDF ဖိုင် Share လုပ်ပြီးပါပြီ။";
-            msgEl.classList.remove("hidden");
-          } else {
-            const url = URL.createObjectURL(pdfBlob);
-            const a = document.createElement("a");
-            a.href = url;
-            a.download = fileName;
-            document.body.appendChild(a);
-            a.click();
-            document.body.removeChild(a);
-            setTimeout(function () {
-              URL.revokeObjectURL(url);
-            }, 1500);
-            msgEl.textContent = "PDF ဖိုင် (" + fileName + ") အဆင်သင့်ဖြစ်ပါပြီ။ ဖိုင်ထဲမှ ရွေးချယ်ပို့နိုင်ပါသည်။";
-            msgEl.classList.remove("hidden");
-          }
-        } catch (err) {
-          msgEl.textContent = "PDF ပို့ခြင်း ပယ်ဖျက်လိုက်ပါသည် သို့မဟုတ် ပြန်လည်စမ်းသပ်ပါ။";
-          msgEl.classList.remove("hidden");
-        }
-      }
-
-      // Bind All UI Events
-      document.getElementById("togglePasswordBtn").addEventListener("click", function () {
-        const inp = document.getElementById("loginPassword");
-        inp.type = inp.type === "password" ? "text" : "password";
-      });
-
-      document.getElementById("loginForm").addEventListener("submit", function (event) {
-        event.preventDefault();
-        const u = document.getElementById("loginUsername").value.trim();
-        const p = document.getElementById("loginPassword").value.trim();
-        const errBox = document.getElementById("loginError");
-
-        if (u === appSettings.username && p === appSettings.password) {
-          errBox.classList.add("hidden");
-          currentRole = "admin";
-          showMainScreen();
-        } else if (u.length > 0 && p.length > 0) {
-          errBox.classList.add("hidden");
-          currentRole = "viewer";
-          showMainScreen();
-        } else {
-          errBox.textContent = "Username နှင့် Password ထည့်သွင်းပါ။";
-          errBox.classList.remove("hidden");
-        }
-      });
-
-      document.getElementById("viewerQuickBtn").addEventListener("click", function () {
-        document.getElementById("loginError").classList.add("hidden");
-        currentRole = "viewer";
-        showMainScreen();
-      });
-
-      document.getElementById("roleSwitchPill").addEventListener("click", function () {
-        if (currentRole === "viewer") showLoginScreen();
-        else {
-          currentRole = "viewer";
-          renderDashboard();
-        }
-      });
-
-      document.getElementById("langSelect").addEventListener("change", function (e) {
-        saveSettingsAndSync({ lang: e.target.value });
-        renderDashboard();
-      });
-
-      document.getElementById("viewDetailsBtn").addEventListener("click", function () {
-        activeCategory = "all";
-        document.getElementById("detailsHeading").textContent = "စာရင်းမှတ်တမ်းအားလုံး";
-        const sec = document.getElementById("detailsSection");
-        sec.classList.remove("hidden");
-        renderLedgerList();
-        sec.scrollIntoView({ behavior: "smooth", block: "nearest" });
-      });
-
-      document.getElementById("showAllEntriesBtn").addEventListener("click", function () {
-        activeCategory = "all";
-        document.getElementById("detailsHeading").textContent = "စာရင်းမှတ်တမ်းအားလုံး";
-        renderLedgerList();
-      });
-
-      document.querySelectorAll(".cat-filter-btn").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          const cat = btn.getAttribute("data-cat") || "all";
-          activeCategory = cat;
-          document.getElementById("detailsHeading").textContent = categoryName(cat);
-          const sec = document.getElementById("detailsSection");
-          sec.classList.remove("hidden");
-          renderLedgerList();
-          sec.scrollIntoView({ behavior: "smooth", block: "nearest" });
         });
-      });
+      }
 
-      document.getElementById("addTransferBtn").addEventListener("click", function () {
-        openAddOrEditModal("transfer", null);
-      });
+      ctx.fillStyle = "#ecfdf5";
+      ctx.fillRect(tblX, curY, tblW, 42);
+      ctx.strokeStyle = "#10b981";
+      ctx.lineWidth = 1.5;
+      ctx.strokeRect(tblX, curY, tblW, 42);
 
-      document.getElementById("addExpenseBtn").addEventListener("click", function () {
-        openAddOrEditModal("expense", null);
-      });
+      ctx.fillStyle = "#064e3b";
+      ctx.font = "bold 16px 'Padauk', 'Inter', sans-serif";
+      ctx.textAlign = "left";
+      ctx.fillText((isMonkReceipt ? "ဦးဇင်းစုငွေ လက်ကျန်စုစုပေါင်း (" : "စုစုပေါင်း လက်ကျန်ငွေ (") + items.length + " ခု)", tblX + 14, curY + 27);
+      ctx.textAlign = "right";
+      ctx.fillText(formatKyat(valBal), tblX + tblW - 14, curY + 27);
 
-      document.getElementById("closeAddEntryBtn").addEventListener("click", function () {
-        document.getElementById("addEntryModal").classList.add("hidden");
-      });
+      const jpegDataUrl = canvas.toDataURL("image/jpeg", 0.92);
+      const base64Str = jpegDataUrl.split(",")[1];
+      const jpegBytes = Uint8Array.from(atob(base64Str), (c) => c.charCodeAt(0));
 
-      document.getElementById("cancelAddEntryBtn").addEventListener("click", function () {
-        document.getElementById("addEntryModal").classList.add("hidden");
-      });
+      const pdfW = 595;
+      const pdfH = Math.max(400, Math.round((canvasHeight / canvasWidth) * pdfW));
+      const enc = new TextEncoder();
 
-      document.getElementById("entryForm").addEventListener("submit", function (event) {
-        event.preventDefault();
-        if (currentRole !== "admin") return;
+      const obj1 = enc.encode("1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj\n");
+      const obj2 = enc.encode("2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj\n");
+      const obj3 = enc.encode(
+        `3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 ${pdfW} ${pdfH}] /Contents 4 0 R /Resources << /XObject << /Im0 5 0 R >> >> >> endobj\n`
+      );
+      const streamCmd = `q ${pdfW} 0 0 ${pdfH} 0 0 cm /Im0 Do Q`;
+      const obj4 = enc.encode(`4 0 obj << /Length ${streamCmd.length} >> stream\n${streamCmd}\nendstream endobj\n`);
+      const obj5Head = enc.encode(
+        `5 0 obj << /Type /XObject /Subtype /Image /Width ${canvasWidth} /Height ${canvasHeight} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpegBytes.length} >> stream\n`
+      );
+      const obj5Tail = enc.encode("\nendstream endobj\n");
+      const header = enc.encode("%PDF-1.4\n");
 
-        const editId = document.getElementById("editingEntryId").value.trim();
-        const kind = document.getElementById("newEntryKind").value;
-        const category = kind === "transfer" ? "transfer" : "household";
-        const rawNote = document.getElementById("newEntryNote").value.trim();
-        const note = kind === "transfer" ? (rawNote || "ကိုကြီး လွဲငွေ") : rawNote;
-        const entryDate = document.getElementById("newEntryDate").value || new Date().toISOString().slice(0, 10);
-        const amount = Number(document.getElementById("newEntryAmount").value || 0);
+      const parts = [header, obj1, obj2, obj3, obj4, obj5Head, jpegBytes, obj5Tail];
+      let offset = header.length;
+      const xrefOffsets = [0];
+      xrefOffsets.push(offset); offset += obj1.length;
+      xrefOffsets.push(offset); offset += obj2.length;
+      xrefOffsets.push(offset); offset += obj3.length;
+      xrefOffsets.push(offset); offset += obj4.length;
+      xrefOffsets.push(offset); offset += obj5Head.length + jpegBytes.length + obj5Tail.length;
 
-        if (!note || amount <= 0) return;
+      let xrefStr = `xref\n0 ${xrefOffsets.length}\n0000000000 65535 f \n`;
+      for (let i = 1; i < xrefOffsets.length; i++) {
+        xrefStr += String(xrefOffsets[i]).padStart(10, "0") + " 00000 n \n";
+      }
+      xrefStr += `trailer << /Size ${xrefOffsets.length} /Root 1 0 R >>\nstartxref\n${offset}\n%%EOF`;
+      parts.push(enc.encode(xrefStr));
 
-        if (editId) {
-          ledgerEntries = ledgerEntries.map(function (item) {
-            if (item.id === editId) {
-              return Object.assign({}, item, {
-                kind: kind,
-                category: category,
-                note: note,
-                entryDate: entryDate,
-                amount: amount
-              });
-            }
-            return item;
-          });
-        } else {
-          const newItem = {
-            id: "local-" + Date.now(),
-            kind: kind,
-            category: category,
-            note: note,
-            entryDate: entryDate,
-            amount: amount,
-            createdAt: Date.now()
-          };
-          ledgerEntries = [newItem].concat(ledgerEntries);
-        }
+      return new Blob(parts, { type: "application/pdf" });
+    }
 
-        saveEntriesAndSync(ledgerEntries);
-        renderDashboard();
-        document.getElementById("addEntryModal").classList.add("hidden");
-        document.getElementById("detailsSection").classList.remove("hidden");
-      });
-
-      document.getElementById("ledgerList").addEventListener("click", function (event) {
-        if (currentRole !== "admin") return;
-        const editBtn = event.target.closest(".edit-entry-btn");
-        if (editBtn) {
-          const editId = editBtn.getAttribute("data-edit-id");
-          const found = ledgerEntries.find(function (x) {
-            return x.id === editId;
-          });
-          if (found) openAddOrEditModal(found.kind, found);
+    async function initCloudSync() {
+      try {
+        if (typeof __firebase_config === "undefined" || !__firebase_config) {
+          document.getElementById("loginStatusText").textContent = "Local Storage Ready • tz-ylh";
           return;
         }
+        const cfg = typeof __firebase_config === "string" ? JSON.parse(__firebase_config) : __firebase_config;
+        const app = initializeApp(cfg);
+        const auth = getAuth(app);
+        db = getFirestore(app);
 
-        const delBtn = event.target.closest(".del-entry-btn");
-        if (delBtn) {
-          const delId = delBtn.getAttribute("data-del-id");
-          const target = ledgerEntries.find(function (x) {
-            return x.id === delId;
-          });
-          if (!target) return;
-          pendingDeleteId = delId;
-          const sign = target.kind === "transfer" ? "+" : "-";
-          document.getElementById("deleteConfirmPreview").textContent =
-            (target.note || "") + " (" + sign + formatKyat(target.amount) + ")";
-          document.getElementById("deleteConfirmModal").classList.remove("hidden");
-        }
-      });
+        await signInAnonymously(auth);
+        onAuthStateChanged(auth, function (user) {
+          if (!user) return;
+          isCloudConnected = true;
+          document.getElementById("loginStatusDot").className = "w-2 h-2 rounded-full bg-emerald-400 inline-block";
+          document.getElementById("loginStatusText").textContent = "Cloud Live Connected • tz-ylh";
 
-      function closeDeleteModal() {
-        pendingDeleteId = null;
-        document.getElementById("deleteConfirmModal").classList.add("hidden");
-      }
-
-      document.getElementById("closeDeleteModalBtn").addEventListener("click", closeDeleteModal);
-      document.getElementById("cancelDeleteBtn").addEventListener("click", closeDeleteModal);
-      document.getElementById("confirmDeleteBtn").addEventListener("click", function () {
-        if (currentRole !== "admin" || !pendingDeleteId) return closeDeleteModal();
-        const idToRemove = pendingDeleteId;
-        closeDeleteModal();
-        ledgerEntries = ledgerEntries.filter(function (x) {
-          return x.id !== idToRemove;
-        });
-        saveEntriesAndSync(ledgerEntries);
-        renderDashboard();
-      });
-
-      // Settings Modal
-      document.getElementById("settingsGearBtn").addEventListener("click", function () {
-        document.getElementById("cfgOrgName").value = appSettings.orgName;
-        document.getElementById("cfgUsername").value = appSettings.username;
-        document.getElementById("cfgPassword").value = appSettings.password;
-        document.getElementById("settingsFeedback").classList.add("hidden");
-        document.getElementById("settingsModal").classList.remove("hidden");
-      });
-
-      document.getElementById("closeSettingsBtn").addEventListener("click", function () {
-        document.getElementById("settingsModal").classList.add("hidden");
-      });
-
-      document.getElementById("cancelSettingsBtn").addEventListener("click", function () {
-        document.getElementById("settingsModal").classList.add("hidden");
-      });
-
-      document.getElementById("saveSettingsBtn").addEventListener("click", function () {
-        const orgName = document.getElementById("cfgOrgName").value.trim() || DEFAULT_SETTINGS.orgName;
-        const username = document.getElementById("cfgUsername").value.trim() || DEFAULT_SETTINGS.username;
-        const password = document.getElementById("cfgPassword").value.trim() || DEFAULT_SETTINGS.password;
-        saveSettingsAndSync({ orgName: orgName, username: username, password: password });
-        renderDashboard();
-        const fb = document.getElementById("settingsFeedback");
-        fb.textContent = "ပြင်ဆင်ချက်များ သိမ်းဆည်းပြီးပါပြီ။";
-        fb.classList.remove("hidden");
-        setTimeout(function () {
-          document.getElementById("settingsModal").classList.add("hidden");
-        }, 400);
-      });
-
-      document.getElementById("exportBackupBtn").addEventListener("click", function () {
-        const payload = {
-          app: APP_NAMESPACE,
-          exportedAt: new Date().toISOString(),
-          settings: appSettings,
-          entries: ledgerEntries
-        };
-        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement("a");
-        a.href = url;
-        a.download = "tz-ylh-backup-" + Date.now() + ".json";
-        a.click();
-        URL.revokeObjectURL(url);
-        const fb = document.getElementById("settingsFeedback");
-        fb.textContent = "Backup JSON ဖိုင် ထုတ်သိမ်းပြီးပါပြီ။";
-        fb.classList.remove("hidden");
-      });
-
-      document.getElementById("importBackupInput").addEventListener("change", function (event) {
-        const file = event.target.files && event.target.files[0];
-        if (!file) return;
-        const reader = new FileReader();
-        reader.onload = function (e) {
-          try {
-            const parsed = JSON.parse(String(e.target.result || "{}"));
-            if (parsed.settings) saveSettingsAndSync(parsed.settings);
-            if (Array.isArray(parsed.entries)) {
-              ledgerEntries = parsed.entries;
-              saveEntriesAndSync(ledgerEntries);
+          const entriesCol = collection(db, "artifacts", "tz-ylh", "public", "data", "ledger_entries");
+          onSnapshot(entriesCol, function (snap) {
+            if (!snap.empty) {
+              const list = [];
+              snap.forEach((docSnap) => list.push({ id: docSnap.id, ...docSnap.data() }));
+              ledgerEntries = list;
+              saveLocalEntries();
+              renderDashboard();
             }
-            renderDashboard();
-            const fb = document.getElementById("settingsFeedback");
-            fb.textContent = "Backup စာရင်းများ ပြန်ထည့်ပြီးပါပြီ။";
-            fb.classList.remove("hidden");
-          } catch (err) {
-            const fb = document.getElementById("settingsFeedback");
-            fb.textContent = "Backup ဖိုင် ဖတ်မရပါ။";
-            fb.classList.remove("hidden");
-          }
-        };
-        reader.readAsText(file);
-      });
+          });
 
-      // Receipt Modal Events
-      document.getElementById("openReceiptBtn").addEventListener("click", function () {
-        document.getElementById("receiptStatusMsg").classList.add("hidden");
-        renderReceiptPreview();
-        document.getElementById("receiptModal").classList.remove("hidden");
-      });
+          const settingsDoc = doc(db, "artifacts", "tz-ylh", "public", "data", "settings", "main");
+          onSnapshot(settingsDoc, function (docSnap) {
+            if (docSnap.exists()) {
+              appSettings = { ...DEFAULT_SETTINGS, ...docSnap.data() };
+              saveLocalSettings();
+              renderDashboard();
+            }
+          });
+        });
+      } catch (err) {
+        console.warn("Cloud fallback to local:", err);
+      }
+    }
 
-      document.getElementById("closeReceiptBtn").addEventListener("click", function () {
-        document.getElementById("receiptModal").classList.add("hidden");
-      });
+    async function saveEntryToCloudOrLocal(entryObj) {
+      const idx = ledgerEntries.findIndex((e) => e.id === entryObj.id);
+      if (idx >= 0) ledgerEntries[idx] = entryObj;
+      else ledgerEntries.unshift(entryObj);
+      saveLocalEntries();
+      renderDashboard();
 
-      document.getElementById("receiptTypeSelect").addEventListener("change", renderReceiptPreview);
-      document.getElementById("receiptMonthSelect").addEventListener("change", renderReceiptPreview);
-      document.getElementById("sharePdfBtn").addEventListener("click", handleSharePdf);
+      if (db && isCloudConnected) {
+        try {
+          const ref = doc(db, "artifacts", "tz-ylh", "public", "data", "ledger_entries", entryObj.id);
+          await setDoc(ref, entryObj, { merge: true });
+        } catch (e) {}
+      }
+    }
 
-      // Bridge events from background Firebase module
-      window.addEventListener("tz-ylh-cloud-status", function (e) {
-        const d = e.detail || {};
-        setCloudStatusUi(d.mode || "local", d.text || "");
-      });
+    async function deleteEntryFromCloudOrLocal(entryId) {
+      ledgerEntries = ledgerEntries.filter((e) => e.id !== entryId);
+      saveLocalEntries();
+      renderDashboard();
 
-      window.addEventListener("tz-ylh-cloud-entries", function (e) {
-        const list = e.detail;
-        if (Array.isArray(list)) {
-          ledgerEntries = list;
-          saveEntriesLocal(ledgerEntries);
-          renderDashboard();
-          if (!document.getElementById("receiptModal").classList.contains("hidden")) {
-            renderReceiptPreview();
-          }
+      if (db && isCloudConnected) {
+        try {
+          const ref = doc(db, "artifacts", "tz-ylh", "public", "data", "ledger_entries", entryId);
+          await deleteDoc(ref);
+        } catch (e) {}
+      }
+    }
+
+    // Event Listeners
+    document.getElementById("togglePwdBtn").addEventListener("click", function () {
+      const pwdInp = document.getElementById("passwordInput");
+      pwdInp.type = pwdInp.type === "password" ? "text" : "password";
+    });
+
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const u = document.getElementById("usernameInput").value.trim();
+      const p = document.getElementById("passwordInput").value.trim();
+      const errEl = document.getElementById("loginErrorMsg");
+
+      if (u === appSettings.adminUser && p === appSettings.adminPass) {
+        errEl.classList.add("hidden");
+        currentRole = "admin";
+        localStorage.setItem(LOCAL_ROLE_KEY, "admin");
+        showMainScreen();
+      } else {
+        errEl.textContent = "Username သို့မဟုတ် Password မှားယွင်းနေပါသည်။";
+        errEl.classList.remove("hidden");
+      }
+    });
+
+    document.getElementById("viewerLoginBtn").addEventListener("click", function () {
+      currentRole = "viewer";
+      localStorage.setItem(LOCAL_ROLE_KEY, "viewer");
+      showMainScreen();
+    });
+
+    document.getElementById("roleLogoutBtn").addEventListener("click", function () {
+      showLoginScreen();
+    });
+
+    document.getElementById("langSelect").addEventListener("change", function (e) {
+      currentLang = e.target.value;
+      localStorage.setItem(LOCAL_LANG_KEY, currentLang);
+      renderDashboard();
+    });
+
+    document.querySelectorAll(".cat-filter-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activeCategory = btn.getAttribute("data-cat") || "all";
+        renderLedgerList();
+        const panel = document.getElementById("ledgerDetailsPanel");
+        if (window.innerWidth < 1024 && panel) {
+          panel.scrollIntoView({ behavior: "smooth", block: "start" });
         }
       });
+    });
 
-      window.addEventListener("tz-ylh-cloud-settings", function (e) {
-        const cfg = e.detail;
-        if (cfg && typeof cfg === "object") {
-          saveSettingsLocal(cfg);
-          renderDashboard();
-          if (!document.getElementById("receiptModal").classList.contains("hidden")) {
-            renderReceiptPreview();
-          }
-        }
-      });
+    document.getElementById("viewDetailsBtn").addEventListener("click", function () {
+      activeCategory = "all";
+      renderLedgerList();
+      document.getElementById("ledgerDetailsPanel").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
 
-      window.__TZ_YLH_STATE__ = {
-        getEntries: function () { return ledgerEntries.slice(); },
-        getSettings: function () { return Object.assign({}, appSettings); }
+    document.getElementById("addTransferBtn").addEventListener("click", function () {
+      openAddOrEditModal("transfer", null);
+    });
+
+    document.getElementById("addExpenseBtn").addEventListener("click", function () {
+      openAddOrEditModal("expense", null);
+    });
+
+    document.getElementById("addMonkInBtn").addEventListener("click", function () {
+      openAddOrEditModal("monk_in", null);
+    });
+
+    document.getElementById("addMonkOutBtn").addEventListener("click", function () {
+      openAddOrEditModal("monk_out", null);
+    });
+
+    document.getElementById("closeAddEntryBtn").addEventListener("click", function () {
+      document.getElementById("addEntryModal").classList.add("hidden");
+    });
+
+    document.getElementById("cancelAddEntryBtn").addEventListener("click", function () {
+      document.getElementById("addEntryModal").classList.add("hidden");
+    });
+
+    document.getElementById("newEntryAmount").addEventListener("input", function (e) {
+      e.target.value = e.target.value.replace(/[^0-9]/g, "");
+    });
+
+    document.getElementById("entryForm").addEventListener("submit", async function (event) {
+      event.preventDefault();
+      if (currentRole !== "admin") return;
+
+      const editId = document.getElementById("editingEntryId").value.trim();
+      const kind = document.getElementById("newEntryKind").value;
+      const isMonkKind = kind === "monk_in" || kind === "monk_out";
+      const category = isMonkKind ? "monk" : (kind === "transfer" ? "transfer" : "household");
+      const rawNote = document.getElementById("newEntryNote").value.trim();
+      const note = kind === "transfer"
+        ? (rawNote || "ကိုကြီး လွဲငွေ")
+        : (kind === "monk_in" ? (rawNote || "ဦးဇင်း လစဉ်စုငွေ") : rawNote);
+      const entryDate = document.getElementById("newEntryDate").value || new Date().toISOString().slice(0, 10);
+      const amount = Number(document.getElementById("newEntryAmount").value || 0);
+
+      if (!amount || amount <= 0) return;
+
+      const existing = editId ? ledgerEntries.find((x) => x.id === editId) : null;
+      const entryObj = {
+        id: editId || "entry_" + Date.now(),
+        kind,
+        category: existing ? existing.category : category,
+        note: note || "စာရင်းမှတ်တမ်း",
+        amount,
+        entryDate,
+        createdAt: existing ? existing.createdAt : Date.now()
       };
 
-      syncAppIconDataUrl();
-      ensureInitialAutoSave();
+      await saveEntryToCloudOrLocal(entryObj);
+      document.getElementById("addEntryModal").classList.add("hidden");
+    });
+
+    document.getElementById("ledgerEntriesList").addEventListener("click", function (e) {
+      const editBtn = e.target.closest(".edit-entry-btn");
+      if (editBtn) {
+        const id = editBtn.getAttribute("data-edit-id");
+        const target = ledgerEntries.find((x) => x.id === id);
+        if (target) openAddOrEditModal(target.kind, target);
+        return;
+      }
+
+      const delBtn = e.target.closest(".del-entry-btn");
+      if (delBtn) {
+        const delId = delBtn.getAttribute("data-del-id");
+        const target = ledgerEntries.find((x) => x.id === delId);
+        if (!target) return;
+        pendingDeleteId = delId;
+        const sign = (target.kind === "transfer" || target.kind === "monk_in") ? "+" : "-";
+        document.getElementById("deleteConfirmPreview").textContent =
+          (target.note || "") + " (" + sign + formatKyat(target.amount) + ")";
+        document.getElementById("deleteConfirmModal").classList.remove("hidden");
+      }
+    });
+
+    document.getElementById("cancelDeleteBtn").addEventListener("click", function () {
+      pendingDeleteId = "";
+      document.getElementById("deleteConfirmModal").classList.add("hidden");
+    });
+
+    document.getElementById("confirmDeleteBtn").addEventListener("click", async function () {
+      if (pendingDeleteId) {
+        await deleteEntryFromCloudOrLocal(pendingDeleteId);
+        pendingDeleteId = "";
+      }
+      document.getElementById("deleteConfirmModal").classList.add("hidden");
+    });
+
+    document.getElementById("openSettingsBtn").addEventListener("click", function () {
+      document.getElementById("settingOrgName").value = appSettings.orgName;
+      document.getElementById("settingAdminUser").value = appSettings.adminUser;
+      document.getElementById("settingAdminPass").value = appSettings.adminPass;
+      document.getElementById("settingsModal").classList.remove("hidden");
+    });
+
+    document.getElementById("closeSettingsBtn").addEventListener("click", function () {
+      document.getElementById("settingsModal").classList.add("hidden");
+    });
+
+    document.getElementById("cancelSettingsBtn").addEventListener("click", function () {
+      document.getElementById("settingsModal").classList.add("hidden");
+    });
+
+    document.getElementById("settingsForm").addEventListener("submit", async function (e) {
+      e.preventDefault();
+      appSettings.orgName = document.getElementById("settingOrgName").value.trim() || DEFAULT_SETTINGS.orgName;
+      appSettings.adminUser = document.getElementById("settingAdminUser").value.trim() || DEFAULT_SETTINGS.adminUser;
+      appSettings.adminPass = document.getElementById("settingAdminPass").value.trim() || DEFAULT_SETTINGS.adminPass;
+      saveLocalSettings();
       renderDashboard();
-    })();
-  </script>
 
-  <!-- Background Firebase Firestore Real-Time Sync Module -->
-  <script type="module">
-    const APP_NAMESPACE = "tz-ylh";
-    const FIREBASE_CONFIG = {
-      projectId: "tz-ylh",
-      apiKey: "AIzaSyAFJ7DzNSm15HuflokOr1qCR4dWT-HDswE",
-      appId: "1:905663488864:web:2b4071bcda3f3c30fab405",
-      authDomain: "tz-ylh.firebaseapp.com",
-      storageBucket: "tz-ylh.firebasestorage.app",
-      messagingSenderId: "905663488864"
-    };
+      if (db && isCloudConnected) {
+        try {
+          const settingsDoc = doc(db, "artifacts", "tz-ylh", "public", "data", "settings", "main");
+          await setDoc(settingsDoc, appSettings, { merge: true });
+        } catch (err) {}
+      }
+      document.getElementById("settingsModal").classList.add("hidden");
+    });
 
-    function emitStatus(mode, text) {
-      window.dispatchEvent(new CustomEvent("tz-ylh-cloud-status", { detail: { mode: mode, text: text } }));
+    // Receipt Modal Handlers
+    document.getElementById("openReceiptBtn").addEventListener("click", function () {
+      document.getElementById("receiptFeedbackMsg").classList.add("hidden");
+      renderReceiptPreview();
+      document.getElementById("receiptModal").classList.remove("hidden");
+    });
+
+    document.getElementById("closeReceiptBtn").addEventListener("click", function () {
+      document.getElementById("receiptModal").classList.add("hidden");
+    });
+
+    document.getElementById("receiptTypeSelect").addEventListener("change", renderReceiptPreview);
+    document.getElementById("receiptMonthSelect").addEventListener("change", renderReceiptPreview);
+
+    document.getElementById("downloadReceiptPdfBtn").addEventListener("click", function () {
+      const blob = buildReceiptPdfBlob();
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "tz-ylh-receipt-" + new Date().toISOString().slice(0, 10) + ".pdf";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+      const fb = document.getElementById("receiptFeedbackMsg");
+      fb.textContent = "✅ PDF ပြေစာဖိုင် သိမ်းဆည်းပြီးပါပြီ။";
+      fb.classList.remove("hidden");
+    });
+
+    document.getElementById("shareReceiptPdfBtn").addEventListener("click", async function () {
+      const blob = buildReceiptPdfBlob();
+      const fileName = "tz-ylh-receipt-" + new Date().toISOString().slice(0, 10) + ".pdf";
+      const file = new File([blob], fileName, { type: "application/pdf" });
+      const fb = document.getElementById("receiptFeedbackMsg");
+
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        try {
+          await navigator.share({
+            files: [file],
+            title: appSettings.orgName + " ပြေစာ",
+            text: "ငွေစာရင်း ပြေစာ (PDF)"
+          });
+          fb.textContent = "✅ PDF ပြေစာ ပေးပို့ပြီးပါပြီ။";
+          fb.classList.remove("hidden");
+          return;
+        } catch (err) {}
+      }
+
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = fileName;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+      fb.textContent = "📥 PDF ဖိုင် ဒေါင်းလုဒ်ဆွဲပြီးပါပြီ — Viber / Messenger မှ ပေးပို့နိုင်ပါသည်။";
+      fb.classList.remove("hidden");
+    });
+
+    // Init
+    if (currentRole === "admin" || currentRole === "viewer") {
+      showMainScreen();
+    } else {
+      document.getElementById("loginAppTitlePill").textContent = appSettings.orgName;
     }
-
-    try {
-      emitStatus("syncing", "Connecting Cloud Live • tz-ylh");
-      const [{ initializeApp }, { getAuth, signInAnonymously }, { getFirestore, doc, setDoc, onSnapshot }] = await Promise.all([
-        import("https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js"),
-        import("https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js"),
-        import("https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js")
-      ]);
-
-      const app = initializeApp(FIREBASE_CONFIG, "tz-ylh-bg-sync");
-      const auth = getAuth(app);
-      try {
-        await signInAnonymously(auth);
-      } catch (e) {}
-
-      const db = getFirestore(app);
-      const ledgerRef = doc(db, "artifacts", APP_NAMESPACE, "public", "data", "ledger_state", "main");
-      const settingsRef = doc(db, "artifacts", APP_NAMESPACE, "public", "data", "app_settings", "main");
-
-      window.addEventListener("tz-ylh-push-entries", function (event) {
-        const entries = Array.isArray(event.detail) ? event.detail : [];
-        emitStatus("syncing", "Syncing Entries...");
-        setDoc(ledgerRef, { entries: entries, updatedAt: Date.now() })
-          .then(function () { emitStatus("live", "Cloud Live Connected • tz-ylh"); })
-          .catch(function () { emitStatus("local", "Auto-Save Local • tz-ylh"); });
-      });
-
-      window.addEventListener("tz-ylh-push-settings", function (event) {
-        const settings = event.detail || {};
-        emitStatus("syncing", "Syncing Settings...");
-        setDoc(settingsRef, { settings: settings, updatedAt: Date.now() })
-          .then(function () { emitStatus("live", "Cloud Live Connected • tz-ylh"); })
-          .catch(function () { emitStatus("local", "Auto-Save Local • tz-ylh"); });
-      });
-
-      onSnapshot(
-        ledgerRef,
-        function (snap) {
-          if (snap && snap.exists()) {
-            const data = snap.data() || {};
-            if (Array.isArray(data.entries)) {
-              window.dispatchEvent(new CustomEvent("tz-ylh-cloud-entries", { detail: data.entries }));
-            }
-          } else if (window.__TZ_YLH_STATE__) {
-            setDoc(ledgerRef, { entries: window.__TZ_YLH_STATE__.getEntries(), updatedAt: Date.now() }).catch(function () {});
-          }
-          emitStatus("live", "Cloud Live Connected • tz-ylh");
-        },
-        function () {
-          emitStatus("local", "Auto-Save Local • tz-ylh");
-        }
-      );
-
-      onSnapshot(
-        settingsRef,
-        function (snap) {
-          if (snap && snap.exists()) {
-            const data = snap.data() || {};
-            if (data.settings) {
-              window.dispatchEvent(new CustomEvent("tz-ylh-cloud-settings", { detail: data.settings }));
-            }
-          } else if (window.__TZ_YLH_STATE__) {
-            setDoc(settingsRef, { settings: window.__TZ_YLH_STATE__.getSettings(), updatedAt: Date.now() }).catch(function () {});
-          }
-          emitStatus("live", "Cloud Live Connected • tz-ylh");
-        },
-        function () {
-          emitStatus("local", "Auto-Save Local • tz-ylh");
-        }
-      );
-    } catch (err) {
-      emitStatus("local", "Auto-Save Local • tz-ylh");
-    }
+    initCloudSync();
   </script>
 </body>
 </html>
