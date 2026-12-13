@@ -231,22 +231,59 @@
                 </div>
               </div>
 
-              <!-- Dedicated Separate Monk Monthly Savings Card -->
-              <div class="mt-3 rounded-xl bg-gradient-to-r from-amber-950/65 via-[#2a241b] to-amber-950/50 border border-amber-500/35 p-3 flex items-center justify-between gap-2">
-                <div class="min-w-0">
-                  <p class="text-[11px] font-bold text-amber-300 flex items-center gap-1.5">
-                    <span>🪷</span>
-                    <span>ဦးဇင်း အတွက် လစဉ်စုငွေ (သီးသန့်)</span>
-                  </p>
-                  <p id="heroMonkFundText" class="text-base sm:text-lg font-extrabold text-amber-200 mt-0.5">0 ကျပ်</p>
-                </div>
-                <button
+              <!-- Dedicated Separate Monk & Younger Brother Allowance Cards -->
+              <div class="mt-3 space-y-2.5">
+                <!-- Monk Separate Savings Card (2-Box Green/Red Style) -->
+                <div
                   id="viewMonkFundBtn"
-                  type="button"
-                  class="px-3 py-1.5 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/40 text-amber-200 text-[11px] font-bold shrink-0 transition"
+                  role="button"
+                  tabindex="0"
+                  class="rounded-xl bg-gradient-to-r from-amber-950/65 via-[#2a241b] to-amber-950/50 border border-amber-500/35 hover:border-amber-400/60 p-3 cursor-pointer transition"
                 >
-                  စာရင်းကြည့် →
-                </button>
+                  <div class="flex items-center justify-between gap-2 mb-2">
+                    <p class="text-[11px] font-bold text-amber-300 flex items-center gap-1.5">
+                      <span>🪷</span>
+                      <span>ဦးဇင်း အတွက် လစဉ်စုငွေ (သီးသန့်)</span>
+                    </p>
+                    <span class="text-[10px] text-amber-300/80 font-semibold">စာရင်းကြည့် →</span>
+                  </div>
+                  <div class="grid grid-cols-2 gap-2">
+                    <div class="rounded-lg bg-[#181d29] border border-emerald-500/30 p-2.5">
+                      <p class="text-[10px] text-slate-400">လက်ကျန်ငွေ</p>
+                      <p id="heroMonkFundText" class="text-sm sm:text-base font-extrabold text-emerald-400 mt-0.5">0 ကျပ်</p>
+                    </div>
+                    <div class="rounded-lg bg-[#181d29] border border-rose-500/30 p-2.5">
+                      <p class="text-[10px] text-slate-400">ထုတ်ယူသုံးစွဲငွေ</p>
+                      <p id="heroMonkOutText" class="text-sm sm:text-base font-extrabold text-rose-400 mt-0.5">0 ကျပ်</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Younger Brother Separate Allowance Card (2-Box Green/Red Style) -->
+                <div
+                  id="viewBrotherFundBtn"
+                  role="button"
+                  tabindex="0"
+                  class="rounded-xl bg-gradient-to-r from-sky-950/70 via-[#1d2738] to-sky-950/55 border border-sky-500/35 hover:border-sky-400/60 p-3 cursor-pointer transition"
+                >
+                  <div class="flex items-center justify-between gap-2 mb-2">
+                    <p class="text-[11px] font-bold text-sky-300 flex items-center gap-1.5">
+                      <span>👦</span>
+                      <span>ညီငယ်လေးမုန့်ဖိုး (သီးသန့်)</span>
+                    </p>
+                    <span class="text-[10px] text-sky-300/80 font-semibold">စာရင်းကြည့် →</span>
+                  </div>
+                  <div class="grid grid-cols-2 gap-2">
+                    <div class="rounded-lg bg-[#181d29] border border-emerald-500/30 p-2.5">
+                      <p class="text-[10px] text-slate-400">လက်ကျန်ငွေ</p>
+                      <p id="heroBrotherFundText" class="text-sm sm:text-base font-extrabold text-emerald-400 mt-0.5">0 ကျပ်</p>
+                    </div>
+                    <div class="rounded-lg bg-[#181d29] border border-rose-500/30 p-2.5">
+                      <p class="text-[10px] text-slate-400">ထုတ်ယူသုံးစွဲငွေ</p>
+                      <p id="heroBrotherOutText" class="text-sm sm:text-base font-extrabold text-rose-400 mt-0.5">0 ကျပ်</p>
+                    </div>
+                  </div>
+                </div>
               </div>
 
               <button
@@ -313,6 +350,22 @@
                   <span>-</span>
                   <span>ဦးဇင်းစုငွေ ထုတ်ရန်</span>
                 </button>
+                <button
+                  id="addBrotherInBtn"
+                  type="button"
+                  class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-sky-500/30 text-sky-300 font-bold text-xs flex items-center justify-center gap-1.5 transition"
+                >
+                  <span>+</span>
+                  <span>ညီငယ်လေးမုန့်ဖိုး ထည့်ရန်</span>
+                </button>
+                <button
+                  id="addBrotherOutBtn"
+                  type="button"
+                  class="py-2.5 px-3 rounded-xl bg-[#181d2a] hover:bg-[#1f2637] border border-cyan-500/30 text-cyan-300 font-bold text-xs flex items-center justify-center gap-1.5 transition"
+                >
+                  <span>-</span>
+                  <span>ညီငယ်လေးမုန့်ဖိုး ထုတ်ရန်</span>
+                </button>
               </div>
             </div>
 
@@ -337,6 +390,23 @@
 
               <button
                 type="button"
+                data-cat="brothers"
+                class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-sky-500/35 p-3.5 flex items-center justify-between gap-3 transition"
+              >
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-11 h-11 rounded-xl bg-sky-950/80 border border-sky-500/35 text-sky-300 font-extrabold text-sm flex items-center justify-center shrink-0">
+                    👦
+                  </div>
+                  <div class="min-w-0">
+                    <p id="catTitleBrothers" class="text-sm font-bold text-sky-300 truncate">ညီငယ်လေး မုန့်ဖိုး</p>
+                    <p id="catDescBrothers" class="text-[11px] text-slate-400 truncate mt-0.5">သီးသန့် မုန့်ဖိုး အဝင်/အထွက် နှင့် လက်ကျန်မှတ်တမ်း</p>
+                  </div>
+                </div>
+                <span class="text-sky-300 text-lg font-bold shrink-0">→</span>
+              </button>
+
+              <button
+                type="button"
                 data-cat="transfer"
                 class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
               >
@@ -350,23 +420,6 @@
                   </div>
                 </div>
                 <span class="text-emerald-400 text-lg font-bold shrink-0">→</span>
-              </button>
-
-              <button
-                type="button"
-                data-cat="brothers"
-                class="cat-filter-btn w-full text-left rounded-2xl bg-[#242b3d] hover:bg-[#2a3247] border border-slate-700/70 p-3.5 flex items-center justify-between gap-3 transition"
-              >
-                <div class="flex items-center gap-3 min-w-0">
-                  <div class="w-11 h-11 rounded-xl bg-sky-950/80 border border-sky-500/30 text-sky-400 font-extrabold text-sm flex items-center justify-center shrink-0">
-                    BR
-                  </div>
-                  <div class="min-w-0">
-                    <p id="catTitleBrothers" class="text-sm font-bold text-sky-400 truncate">ညီနှစ်ယောက် မုန့်ဖိုး နှင့် အသုံးစရိတ်</p>
-                    <p id="catDescBrothers" class="text-[11px] text-slate-400 truncate mt-0.5">မုန့်ဖိုးနှင့် ဝယ်ပေးရသည့် အသုံးစရိတ် ခွဲခြမ်းစိတ်ဖြာချက်</p>
-                  </div>
-                </div>
-                <span class="text-sky-400 text-lg font-bold shrink-0">→</span>
               </button>
 
               <button
@@ -564,8 +617,8 @@
           <select id="receiptTypeSelect" class="w-full rounded-xl bg-[#121722] border border-slate-700 px-2.5 py-2 text-xs text-white focus:border-amber-400 focus:outline-none">
             <option value="all">စာရင်းအပြည့်အစုံ (Full)</option>
             <option value="monk">ဦးဇင်းစုငွေ သီးသန့်</option>
+            <option value="brothers">ညီငယ်လေး မုန့်ဖိုး သီးသန့်</option>
             <option value="transfer">ငွေလွှဲမှတ်တမ်း သီးသန့်</option>
-            <option value="brothers">ညီနှစ်ယောက် စရိတ်</option>
             <option value="household">မိဘ/အိမ်သုံး စရိတ်</option>
           </select>
         </div>
@@ -831,12 +884,27 @@
         let totalExpense = 0;
         let monkIn = 0;
         let monkOut = 0;
+        let brotherIn = 0;
+        let brotherOut = 0;
         for (let i = 0; i < source.length; i++) {
           const item = source[i];
           const amt = Number(item.amount || 0);
           if (item.category === "monk" || item.kind === "monk_in" || item.kind === "monk_out") {
-            if (item.kind === "monk_out") monkOut += amt;
-            else monkIn += amt;
+            if (item.kind === "monk_out") {
+              monkOut += amt;
+            } else {
+              monkIn += amt;
+              // Deduct from Main Balance when allocating into Monk's separate savings
+              totalExpense += amt;
+            }
+          } else if (item.kind === "brother_in" || item.kind === "brother_out") {
+            if (item.kind === "brother_out") {
+              brotherOut += amt;
+            } else {
+              brotherIn += amt;
+              // Deduct from Main Balance when allocating into Younger Brother's allowance fund
+              totalExpense += amt;
+            }
           } else if (item.kind === "transfer") {
             totalSent += amt;
           } else {
@@ -849,14 +917,17 @@
           totalExpense,
           monkBalance: monkIn - monkOut,
           monkIn,
-          monkOut
+          monkOut,
+          brotherBalance: brotherIn - brotherOut,
+          brotherIn,
+          brotherOut
         };
       }
 
       function categoryName(cat) {
         if (cat === "monk") return "ဦးဇင်း အတွက် လစဉ်စုငွေ";
         if (cat === "transfer") return "မလေးရှားမှ ငွေလွှဲမှတ်တမ်းများ";
-        if (cat === "brothers") return "ညီနှစ်ယောက် မုန့်ဖိုး နှင့် အသုံးစရိတ်";
+        if (cat === "brothers") return "ညီငယ်လေး မုန့်ဖိုး";
         if (cat === "household") return "မိဘ နှင့် အိမ်သုံး အသုံးစရိတ်ချုပ်";
         return "အထွေထွေ";
       }
@@ -931,6 +1002,12 @@
         document.getElementById("heroExpenseText").textContent = formatKyat(totals.totalExpense);
         const monkTextEl = document.getElementById("heroMonkFundText");
         if (monkTextEl) monkTextEl.textContent = formatKyat(totals.monkBalance);
+        const monkOutEl = document.getElementById("heroMonkOutText");
+        if (monkOutEl) monkOutEl.textContent = formatKyat(totals.monkOut);
+        const brotherTextEl = document.getElementById("heroBrotherFundText");
+        if (brotherTextEl) brotherTextEl.textContent = formatKyat(totals.brotherBalance);
+        const brotherOutEl = document.getElementById("heroBrotherOutText");
+        if (brotherOutEl) brotherOutEl.textContent = formatKyat(totals.brotherOut);
         document.getElementById("loginAppTitlePill").textContent = appSettings.orgName;
         document.getElementById("headerOrgName").textContent = appSettings.orgName;
         document.title = appSettings.orgName + " — tz-ylh";
@@ -962,11 +1039,17 @@
         const isAdmin = currentRole === "admin";
         listEl.innerHTML = filtered
           .map(function (item) {
-            const isPositive = item.kind === "transfer" || item.kind === "monk_in";
+            const isPositive = item.kind === "transfer" || item.kind === "monk_in" || item.kind === "brother_in";
             const isMonk = item.category === "monk" || item.kind === "monk_in" || item.kind === "monk_out";
+            const isBrotherFund = item.kind === "brother_in" || item.kind === "brother_out";
             const colorClass = isMonk
               ? (isPositive ? "text-amber-300" : "text-orange-400")
-              : (isPositive ? "text-emerald-400" : "text-rose-400");
+              : (isBrotherFund
+                  ? (isPositive ? "text-sky-300" : "text-cyan-400")
+                  : (isPositive ? "text-emerald-400" : "text-rose-400"));
+            const borderClass = isMonk
+              ? "border-amber-500/30"
+              : (isBrotherFund ? "border-sky-500/30" : "border-slate-800");
             const actionButtons = isAdmin
               ? '<div class="flex items-center gap-1 mt-1.5">' +
                   '<button type="button" data-edit-id="' + escapeHtml(item.id) + '" class="edit-entry-btn text-[10px] font-bold px-2.5 py-1 rounded-lg bg-sky-950/90 hover:bg-sky-900 text-sky-300 border border-sky-600/50 transition">ပြင်မည်</button>' +
@@ -974,7 +1057,7 @@
                 "</div>"
               : "";
             return (
-              '<div class="flex items-center justify-between gap-2.5 rounded-xl bg-[#181d29] border ' + (isMonk ? "border-amber-500/30" : "border-slate-800") + ' px-3.5 py-2.5">' +
+              '<div class="flex items-center justify-between gap-2.5 rounded-xl bg-[#181d29] border ' + borderClass + ' px-3.5 py-2.5">' +
                 '<div class="min-w-0">' +
                   '<p class="text-xs font-bold text-white truncate">' + escapeHtml(item.note || "") + "</p>" +
                   '<p class="text-[10px] text-slate-400 mt-0.5">' +
@@ -1034,6 +1117,12 @@
           } else if (existingItem.kind === "monk_out") {
             noteLabel.textContent = "ဦးဇင်းစုငွေ ထုတ်ပေးမှု အကြောင်းအရာ";
             titleEl.textContent = "✏️ ဦးဇင်းစုငွေ အထွက် ပြင်ဆင်ရန်";
+          } else if (existingItem.kind === "brother_in") {
+            noteLabel.textContent = "ညီငယ်လေးမုန့်ဖိုး အကြောင်းအရာ";
+            titleEl.textContent = "✏️ ညီငယ်လေးမုန့်ဖိုး အဝင် ပြင်ဆင်ရန်";
+          } else if (existingItem.kind === "brother_out") {
+            noteLabel.textContent = "ညီငယ်လေးမုန့်ဖိုး ထုတ်သုံးမှု အကြောင်းအရာ";
+            titleEl.textContent = "✏️ ညီငယ်လေးမုန့်ဖိုး အထွက် ပြင်ဆင်ရန်";
           } else {
             noteLabel.textContent = "အသုံးစရိတ် အကြောင်းအရာ";
             titleEl.textContent = "✏️ အသုံးစရိတ်စာရင်း ပြင်ဆင်ရန်";
@@ -1055,18 +1144,29 @@
           kindInp.value = "monk_in";
           noteLabel.textContent = "ဦးဇင်း လစဉ်စုငွေ အကြောင်းအရာ";
           noteInp.value = "ဦးဇင်း လစဉ်စုငွေ";
-          titleEl.textContent = "🪷 + ဦးဇင်းစုငွေ ထည့်ရန်";
+          titleEl.textContent = "🪷 + ဦးဇင်းစုငွေ ထည့်ရန် (Main Balance မှ နုတ်မည်)";
         } else if (presetKind === "monk_out") {
           kindInp.value = "monk_out";
           noteLabel.textContent = "ဦးဇင်းစုငွေ ထုတ်ပေးမှု အကြောင်းအရာ";
           noteInp.value = "";
           noteInp.placeholder = "ဥပမာ - သင်္ကန်း/ဆွမ်း/ဆေးဖိုး";
           titleEl.textContent = "🪷 - ဦးဇင်းစုငွေ ထုတ်ရန်";
+        } else if (presetKind === "brother_in") {
+          kindInp.value = "brother_in";
+          noteLabel.textContent = "ညီငယ်လေးမုန့်ဖိုး အကြောင်းအရာ";
+          noteInp.value = "ညီငယ်လေး မုန့်ဖိုး";
+          titleEl.textContent = "👦 + ညီငယ်လေးမုန့်ဖိုး ထည့်ရန် (Main Balance မှ နုတ်မည်)";
+        } else if (presetKind === "brother_out") {
+          kindInp.value = "brother_out";
+          noteLabel.textContent = "ညီငယ်လေးမုန့်ဖိုး ထုတ်သုံးမှု အကြောင်းအရာ";
+          noteInp.value = "";
+          noteInp.placeholder = "ဥပမာ - မုန့်ဖိုးထုတ်သုံး / စာအုပ်ဝယ်";
+          titleEl.textContent = "👦 - ညီငယ်လေးမုန့်ဖိုး ထုတ်ရန်";
         } else {
           kindInp.value = "expense";
           noteLabel.textContent = "အသုံးစရိတ် အကြောင်းအရာ";
           noteInp.value = "";
-          noteInp.placeholder = "ဥပမာ - ညီလေး မုန့်ဖိုး / ဆန်ဝယ်";
+          noteInp.placeholder = "ဥပမာ - ဆန်ဝယ် / အိမ်သုံးစရိတ်";
           titleEl.textContent = "🧾 အသုံးစရိတ်ထည့်ရန်";
         }
         modal.classList.remove("hidden");
@@ -1124,7 +1224,7 @@
           typeVal === "all" ? "အပြည့်အစုံ" :
           typeVal === "monk" ? "ဦးဇင်းစုငွေ သီးသန့်" :
           typeVal === "transfer" ? "ငွေလွှဲစာရင်း" :
-          typeVal === "brothers" ? "ညီနှစ်ယောက် စရိတ်" : "မိဘ/အိမ်သုံး စရိတ်";
+          typeVal === "brothers" ? "ညီငယ်လေး မုန့်ဖိုး သီးသန့်" : "မိဘ/အိမ်သုံး စရိတ်";
         const monthLabel = monthVal === "all" ? "လအားလုံး" : monthVal;
 
         document.getElementById("rcOrgTitle").textContent = appSettings.orgName;
@@ -1133,9 +1233,10 @@
 
         const totals = computeTotals(items);
         const isMonkOnly = typeVal === "monk";
-        const displayIn = isMonkOnly ? totals.monkIn : totals.totalSent;
-        const displayOut = isMonkOnly ? totals.monkOut : totals.totalExpense;
-        const displayBal = isMonkOnly ? totals.monkBalance : totals.balance;
+        const isBrotherOnly = typeVal === "brothers";
+        const displayIn = isMonkOnly ? totals.monkIn : (isBrotherOnly ? totals.brotherIn : totals.totalSent);
+        const displayOut = isMonkOnly ? totals.monkOut : (isBrotherOnly ? totals.brotherOut : totals.totalExpense);
+        const displayBal = isMonkOnly ? totals.monkBalance : (isBrotherOnly ? totals.brotherBalance : totals.balance);
 
         document.getElementById("rcTotalSent").textContent = Number(displayIn).toLocaleString("en-US");
         document.getElementById("rcTotalExpense").textContent = Number(displayOut).toLocaleString("en-US");
@@ -1152,10 +1253,10 @@
 
         tbody.innerHTML = items
           .map(function (item, idx) {
-            const isPos = item.kind === "transfer" || item.kind === "monk_in";
+            const isPos = item.kind === "transfer" || item.kind === "monk_in" || item.kind === "brother_in";
             const catShort = item.kind === "transfer" ? "လွှဲငွေ" :
               (item.category === "monk" || item.kind === "monk_in" || item.kind === "monk_out") ? "ဦးဇင်း" :
-              (item.category === "brothers" ? "ညီစရိတ်" : "အိမ်သုံး");
+              (item.category === "brothers" ? "ညီငယ်လေး" : "အိမ်သုံး");
             return (
               '<tr class="' + (idx % 2 === 1 ? "bg-slate-50" : "bg-white") + '">' +
                 '<td class="py-1.5 px-2 font-semibold text-slate-600">' + (idx + 1) + "</td>" +
@@ -1182,9 +1283,10 @@
         const items = getFilteredReceiptEntries();
         const totals = computeTotals(items);
         const isMonkOnly = typeVal === "monk";
-        const displayIn = isMonkOnly ? totals.monkIn : totals.totalSent;
-        const displayOut = isMonkOnly ? totals.monkOut : totals.totalExpense;
-        const displayBal = isMonkOnly ? totals.monkBalance : totals.balance;
+        const isBrotherOnly = typeVal === "brothers";
+        const displayIn = isMonkOnly ? totals.monkIn : (isBrotherOnly ? totals.brotherIn : totals.totalSent);
+        const displayOut = isMonkOnly ? totals.monkOut : (isBrotherOnly ? totals.brotherOut : totals.totalExpense);
+        const displayBal = isMonkOnly ? totals.monkBalance : (isBrotherOnly ? totals.brotherBalance : totals.balance);
         const todayStr = new Date().toISOString().slice(0, 10);
 
         const rowHeight = 56;
@@ -1273,7 +1375,7 @@
             ctx.lineWidth = 1;
             ctx.strokeRect(tblX, curY, tblW, rowHeight);
 
-            const isPos = item.kind === "transfer" || item.kind === "monk_in";
+            const isPos = item.kind === "transfer" || item.kind === "monk_in" || item.kind === "brother_in";
             const dateText = item.entryDate || new Date(Number(item.createdAt || Date.now())).toISOString().slice(0, 10);
             ctx.textAlign = "left";
             ctx.fillStyle = "#475569";
@@ -1292,7 +1394,7 @@
             ctx.font = "14px 'Padauk', 'Inter', sans-serif";
             const catLabel = item.kind === "transfer" ? "ငွေလွှဲ" :
               (item.category === "monk" || item.kind === "monk_in" || item.kind === "monk_out") ? "ဦးဇင်း" :
-              (item.category === "brothers" ? "ညီစရိတ်" : "အိမ်သုံး");
+              (item.category === "brothers" ? "ညီငယ်လေး" : "အိမ်သုံး");
             ctx.fillText(catLabel, tblX + 515, curY + 33);
 
             ctx.textAlign = "right";
@@ -1433,6 +1535,24 @@
         openCategoryDetails("monk");
       });
 
+      document.getElementById("viewMonkFundBtn").addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openCategoryDetails("monk");
+        }
+      });
+
+      document.getElementById("viewBrotherFundBtn").addEventListener("click", function () {
+        openCategoryDetails("brothers");
+      });
+
+      document.getElementById("viewBrotherFundBtn").addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openCategoryDetails("brothers");
+        }
+      });
+
       document.getElementById("showAllEntriesBtn").addEventListener("click", function () {
         openCategoryDetails("all");
       });
@@ -1459,6 +1579,14 @@
         openAddOrEditModal("monk_out", null);
       });
 
+      document.getElementById("addBrotherInBtn").addEventListener("click", function () {
+        openAddOrEditModal("brother_in", null);
+      });
+
+      document.getElementById("addBrotherOutBtn").addEventListener("click", function () {
+        openAddOrEditModal("brother_out", null);
+      });
+
       document.getElementById("closeAddEntryBtn").addEventListener("click", function () {
         document.getElementById("addEntryModal").classList.add("hidden");
       });
@@ -1474,11 +1602,14 @@
         const editId = document.getElementById("editingEntryId").value.trim();
         const kind = document.getElementById("newEntryKind").value;
         const isMonkKind = kind === "monk_in" || kind === "monk_out";
-        const category = isMonkKind ? "monk" : (kind === "transfer" ? "transfer" : "household");
+        const isBrotherKind = kind === "brother_in" || kind === "brother_out";
+        const category = isMonkKind ? "monk" : (isBrotherKind ? "brothers" : (kind === "transfer" ? "transfer" : "household"));
         const rawNote = document.getElementById("newEntryNote").value.trim();
         const note = kind === "transfer"
           ? (rawNote || "ကိုကြီး လွဲငွေ")
-          : (kind === "monk_in" ? (rawNote || "ဦးဇင်း လစဉ်စုငွေ") : rawNote);
+          : (kind === "monk_in"
+              ? (rawNote || "ဦးဇင်း လစဉ်စုငွေ")
+              : (kind === "brother_in" ? (rawNote || "ညီငယ်လေး မုန့်ဖိုး") : rawNote));
         const entryDate = document.getElementById("newEntryDate").value || new Date().toISOString().slice(0, 10);
         const amount = Number(document.getElementById("newEntryAmount").value || 0);
 
@@ -1537,7 +1668,7 @@
           });
           if (!target) return;
           pendingDeleteId = delId;
-          const isPos = target.kind === "transfer" || target.kind === "monk_in";
+          const isPos = target.kind === "transfer" || target.kind === "monk_in" || target.kind === "brother_in";
           document.getElementById("deleteConfirmPreview").textContent =
             (target.note || "") + " (" + (isPos ? "+" : "-") + formatKyat(target.amount) + ")";
           document.getElementById("deleteConfirmModal").classList.remove("hidden");
