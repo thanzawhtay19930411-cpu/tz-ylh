@@ -967,23 +967,26 @@
             const colorClass = isMonk
               ? (isPositive ? "text-amber-300" : "text-orange-400")
               : (isPositive ? "text-emerald-400" : "text-rose-400");
+            const actionButtons = isAdmin
+              ? '<div class="flex items-center gap-1 mt-1.5">' +
+                  '<button type="button" data-edit-id="' + escapeHtml(item.id) + '" class="edit-entry-btn text-[10px] font-bold px-2.5 py-1 rounded-lg bg-sky-950/90 hover:bg-sky-900 text-sky-300 border border-sky-600/50 transition">ပြင်မည်</button>' +
+                  '<button type="button" data-del-id="' + escapeHtml(item.id) + '" class="del-entry-btn text-[10px] font-bold px-2.5 py-1 rounded-lg bg-rose-950/90 hover:bg-rose-900 text-rose-300 border border-rose-600/50 transition">ဖျက်မည်</button>' +
+                "</div>"
+              : "";
             return (
-              '<div class="flex items-center justify-between gap-2 rounded-xl bg-[#181d29] border ' + (isMonk ? "border-amber-500/30" : "border-slate-800") + ' px-3.5 py-2.5">' +
+              '<div class="flex items-center justify-between gap-2.5 rounded-xl bg-[#181d29] border ' + (isMonk ? "border-amber-500/30" : "border-slate-800") + ' px-3.5 py-2.5">' +
                 '<div class="min-w-0">' +
                   '<p class="text-xs font-bold text-white truncate">' + escapeHtml(item.note || "") + "</p>" +
-                  '<p class="text-[10px] text-slate-400">' +
+                  '<p class="text-[10px] text-slate-400 mt-0.5">' +
                     (item.entryDate ? escapeHtml(item.entryDate) + " • " : "") +
                     escapeHtml(categoryName(item.category)) +
                   "</p>" +
                 "</div>" +
-                '<div class="flex items-center gap-1.5 shrink-0">' +
+                '<div class="flex flex-col items-end shrink-0">' +
                   '<span class="text-xs font-extrabold ' + colorClass + '">' +
                     (isPositive ? "+" : "-") + formatKyat(item.amount) +
                   "</span>" +
-                  (isAdmin
-                    ? '<button type="button" data-edit-id="' + escapeHtml(item.id) + '" class="edit-entry-btn text-[10px] px-2 py-1 rounded bg-sky-950/80 text-sky-300 border border-sky-700/40">ပြင်</button>' +
-                      '<button type="button" data-del-id="' + escapeHtml(item.id) + '" class="del-entry-btn text-[10px] px-2 py-1 rounded bg-rose-950/80 text-rose-300 border border-rose-700/40">ဖျက်</button>'
-                    : "") +
+                  actionButtons +
                 "</div>" +
               "</div>"
             );
