@@ -38,6 +38,34 @@
     .gold-btn:hover {
       background: linear-gradient(180deg, #fbbf24 0%, #f59e0b 100%);
     }
+    @keyframes logoBlinkGlow {
+      0%, 100% {
+        box-shadow: 0 0 12px rgba(245, 158, 11, 0.35), 0 0 24px rgba(56, 189, 248, 0.12);
+        border-color: rgba(245, 158, 11, 0.55);
+        filter: brightness(0.95);
+      }
+      50% {
+        box-shadow: 0 0 28px rgba(251, 191, 36, 0.9), 0 0 46px rgba(56, 189, 248, 0.45);
+        border-color: rgba(253, 224, 71, 1);
+        filter: brightness(1.16);
+      }
+    }
+    .logo-blink-card {
+      animation: logoBlinkGlow 1.9s ease-in-out infinite;
+    }
+    @keyframes headerLogoBlink {
+      0%, 100% {
+        box-shadow: 0 0 6px rgba(245, 158, 11, 0.3);
+        filter: brightness(0.96);
+      }
+      50% {
+        box-shadow: 0 0 16px rgba(251, 191, 36, 0.85);
+        filter: brightness(1.15);
+      }
+    }
+    .header-logo-blink {
+      animation: headerLogoBlink 1.9s ease-in-out infinite;
+    }
   </style>
 </head>
 <body class="min-h-screen flex flex-col items-center justify-center py-0 md:py-4 lg:py-6 px-0 md:px-4 lg:px-6">
@@ -66,7 +94,7 @@
         </div>
 
         <div class="flex justify-center mb-5">
-          <div id="brandLogoCard" class="w-28 h-28 rounded-2xl bg-[#121620] border border-amber-500/50 shadow-[0_0_25px_rgba(245,158,11,0.22)] overflow-hidden flex items-center justify-center p-1">
+          <div id="brandLogoCard" class="logo-blink-card w-28 h-28 rounded-2xl bg-[#121620] border border-amber-500/50 overflow-hidden flex items-center justify-center p-1">
             <img
               src="logo.JPEG"
               alt="TY ညီအစ်ကို ငွေစာရင်း Logo"
@@ -150,7 +178,7 @@
     <div id="mainScreen" class="hidden flex-1 flex flex-col bg-[#1b202d]">
       <header class="px-3.5 md:px-6 py-2.5 md:py-3.5 bg-[#151924] border-b border-slate-800/90 flex items-center justify-between gap-2 sticky top-0 z-20">
         <div class="flex items-center gap-2.5 min-w-0">
-          <div id="headerLogoBox" class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-[#1e2536] border border-amber-500/40 overflow-hidden flex items-center justify-center shrink-0">
+          <div id="headerLogoBox" class="header-logo-blink w-9 h-9 md:w-10 md:h-10 rounded-xl bg-[#1e2536] border border-amber-500/40 overflow-hidden flex items-center justify-center shrink-0">
             <img src="logo.JPEG" alt="TY Logo" class="w-full h-full object-cover" />
           </div>
           <div class="min-w-0">
