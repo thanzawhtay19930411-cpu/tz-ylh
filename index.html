@@ -45,61 +45,55 @@
   <div class="w-full md:max-w-4xl lg:max-w-6xl xl:max-w-7xl min-h-screen md:min-h-[calc(100vh-3rem)] bg-[#1e2433] md:rounded-[28px] shadow-2xl border border-slate-800/80 overflow-hidden flex flex-col">
 
     <!-- ==================== LOGIN SCREEN ==================== -->
-    <div id="loginScreen" class="flex-1 flex flex-col justify-between px-6 py-8 md:px-10 md:py-10 bg-gradient-to-b from-[#232a3b] via-[#1f2534] to-[#191e2b]">
-      <div class="w-full max-w-[440px] mx-auto my-auto">
-        <div class="flex justify-center mb-6">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#2a3142] border border-amber-500/30 text-amber-300 text-xs font-semibold shadow-sm">
-            <span class="text-amber-400 font-bold">◈</span>
+    <div id="loginScreen" class="flex-1 flex flex-col justify-between px-4 py-8 md:px-10 md:py-10 bg-[#0d111a]">
+      <div class="w-full max-w-[420px] mx-auto my-auto rounded-2xl bg-[#181d29] border border-slate-700/70 px-5 py-6 shadow-2xl">
+        <div class="flex justify-end mb-3">
+          <select
+            id="loginLangSelect"
+            aria-label="Language"
+            class="bg-[#121620] border border-slate-700 text-slate-200 text-xs font-semibold rounded-xl px-3 py-1.5 focus:outline-none focus:border-amber-400"
+          >
+            <option value="my">🇲🇲 မြန်မာ</option>
+            <option value="en">🇬🇧 EN</option>
+          </select>
+        </div>
+
+        <div class="flex justify-center mb-4">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#2a2315] border border-amber-500/40 text-amber-300 text-xs font-bold shadow-sm">
+            <span>📊</span>
             <span id="loginAppTitlePill">ညီအစ်ကို ငွေစာရင်း</span>
           </div>
         </div>
 
         <div class="flex justify-center mb-5">
-          <div id="brandLogoCard" class="w-24 h-24 rounded-2xl bg-[#181d29] border border-amber-500/40 shadow-[0_0_25px_rgba(245,158,11,0.18)] flex flex-col items-center justify-center p-2">
-            <svg viewBox="0 0 64 64" class="w-11 h-11 mb-1 drop-shadow" aria-hidden="true">
-              <defs>
-                <linearGradient id="goldBagGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stop-color="#fde047" />
-                  <stop offset="55%" stop-color="#f59e0b" />
-                  <stop offset="100%" stop-color="#b45309" />
-                </linearGradient>
-              </defs>
-              <path d="M23 9 L41 9 L37 18 L27 18 Z" fill="#f59e0b" />
-              <rect x="25" y="17" width="14" height="4" rx="2" fill="#92400e" />
-              <path d="M26 21 C13 26 10 45 17 53 C22 57 42 57 47 53 C54 45 51 26 38 21 Z" fill="url(#goldBagGrad)" stroke="#d97706" stroke-width="1.5" />
-              <text x="32" y="45" text-anchor="middle" fill="#78350f" font-family="sans-serif" font-size="18" font-weight="900">$</text>
-            </svg>
-            <span class="text-[9px] font-extrabold tracking-wider uppercase px-2 py-0.5 rounded bg-sky-950 text-sky-300 border border-sky-500/40">
-              THAN ZAW
-            </span>
+          <div id="brandLogoCard" class="w-28 h-28 rounded-2xl bg-[#121620] border border-amber-500/50 shadow-[0_0_25px_rgba(245,158,11,0.22)] overflow-hidden flex items-center justify-center p-1">
+            <img
+              src="logo.JPEG"
+              alt="TY ညီအစ်ကို ငွေစာရင်း Logo"
+              class="w-full h-full object-cover rounded-xl"
+            />
           </div>
-        </div>
-
-        <div class="text-center mb-6">
-          <h1 id="loginTitleText" class="text-2xl font-bold text-white tracking-tight">စနစ်သို့ ဝင်ရောက်ရန်</h1>
-          <p id="loginSubtitleText" class="text-xs text-slate-400 mt-1.5">Admin အဖြစ် ပြင်ဆင်ရန် Username နှင့် Password ထည့်ပါ</p>
         </div>
 
         <div id="loginError" class="hidden mb-4 text-xs text-rose-300 bg-rose-950/70 border border-rose-700/60 rounded-xl px-3.5 py-2.5"></div>
 
-        <form id="loginForm" class="space-y-4">
+        <form id="loginForm" class="space-y-3.5">
           <div>
-            <label id="loginUsernameLabel" class="block text-xs font-medium text-slate-300 mb-1.5">Username</label>
+            <label id="loginUsernameLabel" class="block text-xs font-medium text-slate-300 mb-1">Username</label>
             <div class="relative flex items-center">
-              <span class="absolute left-3.5 text-sky-400 text-sm pointer-events-none">👤</span>
+              <span class="absolute left-3.5 text-slate-400 text-sm pointer-events-none">👤</span>
               <input
                 id="loginUsername"
                 type="text"
                 value=""
                 autocomplete="off"
-                placeholder="Username ရိုက်ထည့်ပါ"
-                class="w-full rounded-xl bg-[#141923] border border-slate-700/90 focus:border-amber-400 focus:outline-none pl-10 pr-4 py-3 text-sm text-white placeholder-slate-500"
+                class="w-full rounded-xl bg-[#121620] border border-slate-700/90 focus:border-amber-400 focus:outline-none pl-10 pr-4 py-3 text-sm text-white"
               />
             </div>
           </div>
 
           <div>
-            <label id="loginPasswordLabel" class="block text-xs font-medium text-slate-300 mb-1.5">Password</label>
+            <label id="loginPasswordLabel" class="block text-xs font-medium text-slate-300 mb-1">Password</label>
             <div class="relative flex items-center">
               <span class="absolute left-3.5 text-amber-400 text-sm pointer-events-none">🔑</span>
               <input
@@ -107,14 +101,13 @@
                 type="password"
                 value=""
                 autocomplete="new-password"
-                placeholder="Password ရိုက်ထည့်ပါ"
-                class="w-full rounded-xl bg-[#141923] border border-slate-700/90 focus:border-amber-400 focus:outline-none pl-10 pr-11 py-3 text-sm text-white placeholder-slate-500"
+                class="w-full rounded-xl bg-[#121620] border border-slate-700/90 focus:border-amber-400 focus:outline-none pl-10 pr-11 py-3 text-sm text-white"
               />
               <button
                 id="togglePasswordBtn"
                 type="button"
                 aria-label="Toggle Password"
-                class="absolute right-3 text-slate-400 hover:text-slate-200 text-sm px-1"
+                class="absolute right-3 text-amber-300/80 hover:text-amber-200 text-sm px-1"
               >
                 👁
               </button>
@@ -126,7 +119,7 @@
             type="submit"
             class="w-full py-3.5 rounded-xl gold-btn text-slate-950 font-extrabold text-sm flex items-center justify-center gap-2 transition active:scale-[0.99] mt-2"
           >
-            <span id="loginBtnText">Admin ဝင်ရောက်မည် (Login)</span>
+            <span id="loginBtnText">ဝင်ရောက်မည် (Login)</span>
             <span>→</span>
           </button>
         </form>
@@ -134,17 +127,21 @@
         <button
           id="viewerQuickBtn"
           type="button"
-          class="mt-3.5 w-full py-3 rounded-xl bg-[#161b26] hover:bg-[#1c2331] border border-slate-700/80 text-emerald-400 font-bold text-xs flex items-center justify-center gap-2 transition"
+          class="mt-3 w-full py-3 rounded-xl bg-[#121620] hover:bg-[#1a2030] border border-slate-700/80 text-slate-200 font-bold text-xs flex items-center justify-center gap-2 transition"
         >
-          <span>◉</span>
-          <span id="viewerQuickBtnText">ကိုကြီးကြည့်ရန် (Live Viewer)</span>
+          <span>👀</span>
+          <span id="viewerQuickBtnText">ကိုကြီးကြည့်ရန်</span>
+          <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-950 border border-emerald-500/50 text-emerald-400 text-[10px] font-bold">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>Live</span>
+          </span>
         </button>
-      </div>
 
-      <div class="pt-6 text-center">
-        <div id="loginSyncFooter" class="inline-flex items-center gap-1.5 text-xs text-slate-400">
-          <span id="loginSyncDot" class="w-2 h-2 rounded-full bg-amber-400"></span>
-          <span id="loginSyncText">Auto-Save Ready • tz-ylh</span>
+        <div class="pt-4 text-center">
+          <div id="loginSyncFooter" class="inline-flex items-center gap-1.5 text-[11px] text-slate-400">
+            <span id="loginSyncDot" class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            <span id="loginSyncText">Real-Time Cloud Sync • tz-ylh</span>
+          </div>
         </div>
       </div>
     </div>
@@ -153,14 +150,8 @@
     <div id="mainScreen" class="hidden flex-1 flex flex-col bg-[#1b202d]">
       <header class="px-3.5 md:px-6 py-2.5 md:py-3.5 bg-[#151924] border-b border-slate-800/90 flex items-center justify-between gap-2 sticky top-0 z-20">
         <div class="flex items-center gap-2.5 min-w-0">
-          <div id="headerLogoBox" class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-[#1e2536] border border-amber-500/40 flex flex-col items-center justify-center shrink-0 p-0.5">
-            <svg viewBox="0 0 64 64" class="w-5 h-5" aria-hidden="true">
-              <path d="M23 9 L41 9 L37 18 L27 18 Z" fill="#f59e0b" />
-              <rect x="25" y="17" width="14" height="4" rx="2" fill="#92400e" />
-              <path d="M26 21 C13 26 10 45 17 53 C22 57 42 57 47 53 C54 45 51 26 38 21 Z" fill="#fbbf24" />
-              <text x="32" y="45" text-anchor="middle" fill="#78350f" font-family="sans-serif" font-size="18" font-weight="900">$</text>
-            </svg>
-            <span class="text-[5.5px] font-bold text-sky-300 leading-none mt-0.5">THAN ZAW</span>
+          <div id="headerLogoBox" class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-[#1e2536] border border-amber-500/40 overflow-hidden flex items-center justify-center shrink-0">
+            <img src="logo.JPEG" alt="TY Logo" class="w-full h-full object-cover" />
           </div>
           <div class="min-w-0">
             <p id="headerOrgName" class="text-xs md:text-sm font-bold text-amber-300 truncate">ညီအစ်ကို ငွေစာရင်း</p>
@@ -894,7 +885,6 @@
               monkOut += amt;
             } else {
               monkIn += amt;
-              // Deduct from Main Balance when allocating into Monk's separate savings
               totalExpense += amt;
             }
           } else if (item.kind === "brother_in" || item.kind === "brother_out") {
@@ -902,7 +892,6 @@
               brotherOut += amt;
             } else {
               brotherIn += amt;
-              // Deduct from Main Balance when allocating into Younger Brother's allowance fund
               totalExpense += amt;
             }
           } else if (item.kind === "transfer") {
@@ -971,14 +960,12 @@
       function applyLanguageLabels() {
         const isEn = appSettings.lang === "en";
         const langSel = document.getElementById("langSelect");
+        const loginLangSel = document.getElementById("loginLangSelect");
         if (langSel && langSel.value !== appSettings.lang) langSel.value = appSettings.lang;
+        if (loginLangSel && loginLangSel.value !== appSettings.lang) loginLangSel.value = appSettings.lang;
 
-        document.getElementById("loginTitleText").textContent = isEn ? "Sign In to System" : "စနစ်သို့ ဝင်ရောက်ရန်";
-        document.getElementById("loginSubtitleText").textContent = isEn
-          ? "Enter Admin Username & Password to edit"
-          : "Admin အဖြစ် ပြင်ဆင်ရန် Username နှင့် Password ထည့်ပါ";
-        document.getElementById("loginBtnText").textContent = isEn ? "Admin Login" : "Admin ဝင်ရောက်မည် (Login)";
-        document.getElementById("viewerQuickBtnText").textContent = isEn ? "Viewer Mode (Live Watch)" : "ကိုကြီးကြည့်ရန် (Live Viewer)";
+        document.getElementById("loginBtnText").textContent = isEn ? "Login" : "ဝင်ရောက်မည် (Login)";
+        document.getElementById("viewerQuickBtnText").textContent = isEn ? "Live Viewer" : "ကိုကြီးကြည့်ရန်";
         document.getElementById("headerRouteText").textContent = isEn ? "Malaysia → Myanmar" : "မလေးရှား → မြန်မာ";
         document.getElementById("viewerLiveHintText").textContent = isEn
           ? "Live updates when Admin edits"
@@ -1514,6 +1501,12 @@
       document.getElementById("langSelect").addEventListener("change", function (e) {
         saveSettingsAndSync({ lang: e.target.value });
         renderDashboard();
+        showSaveToast("ဘာသာစကား သိမ်းဆည်းပြီးပါပြီ။");
+      });
+
+      document.getElementById("loginLangSelect").addEventListener("change", function (e) {
+        saveSettingsAndSync({ lang: e.target.value });
+        applyLanguageLabels();
         showSaveToast("ဘာသာစကား သိမ်းဆည်းပြီးပါပြီ။");
       });
 
